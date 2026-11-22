@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing",
+    "overview": {
+      "executive_summary": "The most consequential verified candidates include breaches exposing cloud secrets, tenant data, enterprise customer information, and AI prompts; active exploitation of critical software flaws; an AI-assisted zero-day attack; and large-scale Android botnet activity.",
+      "sections": [
+        {
+          "heading": "Rackspace Spot breach",
+          "what_happened": "Hackers used compromised credentials to breach Rackspace Spot, deploy unauthorized workloads, and access Kubernetes secrets in customer clusters.",
+          "why_it_matters": "Exposed Kubernetes secrets can provide access to customer environments and workloads.",
+          "recommended_attention": "Review Rackspace Spot credentials, workloads, and Kubernetes secrets for unauthorized activity."
+        },
+        {
+          "heading": "Microsoft Entra Connect Health breach",
+          "what_happened": "Attackers exploited a vulnerability in Microsoft Entra Connect Health to access administrator email addresses and tenant configuration information.",
+          "why_it_matters": "Tenant configuration and administrator information can support further targeting of organizations.",
+          "recommended_attention": "Review Entra Connect Health exposure and monitor administrator accounts and tenant changes."
+        },
+        {
+          "heading": "BADBOX botnet activity",
+          "what_happened": "BADBOX malware on generic Android TV boxes returned to large-scale ad fraud, generating a reported 40 billion daily ad requests.",
+          "why_it_matters": "The scale demonstrates continued abuse of inexpensive connected devices.",
+          "recommended_attention": "Assess generic Android TV devices for BADBOX-related activity and abnormal traffic."
+        },
+        {
+          "heading": "Reported FBI and NCIC breach",
+          "what_happened": "FBI systems were reportedly breached again, with the latest incident targeting the National Crime Information Center, which shares information among law-enforcement agencies.",
+          "why_it_matters": "The reported targeting involves a system used across local, state, and federal law enforcement.",
+          "recommended_attention": "Track verified updates and review access to systems connected to shared law-enforcement information."
+        },
+        {
+          "heading": "Bell Canada enterprise data breach",
+          "what_happened": "Bell Canada confirmed that an agentic threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a telecommunications circuit-ordering and provisioning system.",
+          "why_it_matters": "The incident affected enterprise customer information and operational provisioning data.",
+          "recommended_attention": "Review enterprise customer records and provisioning systems for unauthorized access or changes."
+        },
+        {
+          "heading": "AI agents find medical-imaging zero-day",
+          "what_happened": "Suspected China-linked hackers used autonomous artificial intelligence agents to find a previously unknown flaw in MONAI Label and gain root access to a university server.",
+          "why_it_matters": "The incident shows autonomous tools being used to discover and exploit a zero-day vulnerability in medical-imaging software.",
+          "recommended_attention": "Check MONAI Label deployments, especially version 0.8.5 and earlier in the default setup, and investigate unauthorized file writes or root access."
+        },
+        {
+          "heading": "Third-party vendor breach exposes financial customer data",
+          "what_happened": "A cyberattack at a third-party service provider exposed personal information and marketing data connected to customers of J.P. Morgan Chase, Visa, and Mastercard.",
+          "why_it_matters": "A single vendor incident affected information associated with multiple major financial brands.",
+          "recommended_attention": "Review vendor exposure, affected customer records, and downstream notification and monitoring requirements."
+        },
+        {
+          "heading": "N-able security breach causes service outage",
+          "what_happened": "N-able said attackers breached one of its servers and caused a major worldwide outage affecting Mail Assure and SpamExperts Hosted Cloud services.",
+          "why_it_matters": "The breach disrupted security and email-related services across multiple regions.",
+          "recommended_attention": "Assess service dependency, continuity plans, and indicators of compromise associated with the affected services."
+        },
+        {
+          "heading": "Prompt theft at AI inference providers",
+          "what_happened": "Attackers stole data from three AI inference providers for months, including some requests marked as Zero Data Retention, before researchers notified the providers. OpenRouter dropped the three providers.",
+          "why_it_matters": "The incident undermines expectations that prompts marked for no retention would not be stored or exposed.",
+          "recommended_attention": "Review AI provider arrangements, prompt sensitivity, retention controls, and provider access logs."
+        },
+        {
+          "heading": "Ghostscript sandbox escape",
+          "what_happened": "A now-patched Ghostscript flaw allowed crafted files to escape the security sandbox and run commands on servers processing uploaded PDFs, PostScript files, and images.",
+          "why_it_matters": "Applications that process ordinary uploads may expose servers to command execution through a commonly used component.",
+          "recommended_attention": "Update Ghostscript and review applications that process untrusted document or image uploads."
+        },
+        {
+          "heading": "Critical GPGME flaw",
+          "what_happened": "A malicious OpenPGP key with an unusually long user ID could trigger a critical memory bug in GPGME and potentially expose application data. Fixed versions were released, and affected software includes versions before 2.3.0.",
+          "why_it_matters": "Applications using the standard GnuPG library could be exposed when processing malicious keys.",
+          "recommended_attention": "Update GPGME-dependent software to fixed versions and treat untrusted OpenPGP keys cautiously."
+        },
+        {
+          "heading": "Active exploitation of critical enterprise flaws",
+          "what_happened": "CISA added four flaws affecting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities catalog, citing active exploitation.",
+          "why_it_matters": "The affected enterprise products are being exploited in attacks, including emerging espionage activity.",
+          "recommended_attention": "Prioritize patching and exposure review for the affected Apache, Cisco, SAP, and VMware systems."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+        "published_at": "2026-11-21T22:59:58+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
+        "category": "Cloud security breach",
+        "summary": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing unauthorized workloads and access to Kubernetes secrets in customer clusters.",
+        "why_it_matters": "Exposed Kubernetes secrets can provide access to customer environments and workloads."
+      },
+      {
+        "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
+        "published_at": "2026-11-21T18:01:58+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
+        "category": "Identity security breach",
+        "summary": "Attackers exploited a vulnerability in Microsoft Entra Connect Health to access administrator email addresses and tenant configuration information.",
+        "why_it_matters": "Tenant configuration and administrator information can support further targeting of organizations."
+      },
+      {
+        "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
+        "published_at": "2026-11-21T15:17:27+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
+        "category": "Botnet",
+        "summary": "BADBOX malware found in generic Android TV boxes returned to large-scale ad-fraud operations, generating a reported 40 billion daily ad requests.",
+        "why_it_matters": "The scale demonstrates continued abuse of inexpensive connected devices."
+      },
+      {
+        "title": "FBI reportedly hacked again, this time targeting nationwide police database",
+        "published_at": "2026-11-21T14:26:04+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
+        "category": "Government breach",
+        "summary": "FBI systems were reportedly breached again, with the latest incident targeting the National Crime Information Center, which shares information among local, state, and federal law-enforcement agencies.",
+        "why_it_matters": "The reported targeting involves a system used across local, state, and federal law enforcement."
+      },
+      {
+        "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
+        "published_at": "2026-11-20T18:51:43+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
+        "category": "Telecommunications breach",
+        "summary": "Bell Canada confirmed that an agentic threat actor breached its systems on November 17, 2026, and stole enterprise customer data, including information from a system used to order and provision telecommunications circuits.",
+        "why_it_matters": "The incident affected enterprise customer information and operational provisioning data."
+      },
+      {
+        "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
+        "published_at": "2026-11-21T11:03:17+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
+        "category": "AI-assisted attack",
+        "summary": "Suspected China-linked hackers used autonomous artificial intelligence agents to find a previously unknown flaw in MONAI Label and gain root access to a university server.",
+        "why_it_matters": "The incident shows autonomous tools being used to discover and exploit a zero-day vulnerability in medical-imaging software."
+      },
+      {
+        "title": "Vendor data breach exposes Chase, Visa, Mastercard customer info",
+        "published_at": "2026-11-20T15:58:06+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/",
+        "category": "Third-party breach",
+        "summary": "A cyberattack at a third-party service provider exposed personal information and marketing data connected to customers of J.P. Morgan Chase, Visa, and Mastercard.",
+        "why_it_matters": "A single vendor incident affected information associated with multiple major financial brands."
+      },
+      {
+        "title": "N-able says recent security breach led to major service outage",
+        "published_at": "2026-11-20T13:18:36+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/",
+        "category": "Service provider breach",
+        "summary": "N-able said attackers breached one of its servers and caused a major worldwide outage affecting Mail Assure and SpamExperts Hosted Cloud services.",
+        "why_it_matters": "The breach disrupted security and email-related services across multiple regions."
+      },
+      {
+        "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
+        "published_at": "2026-11-22T05:06:55+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+        "category": "AI data exposure",
+        "summary": "Attackers stole data from three AI inference providers for months, including some requests marked as Zero Data Retention, before researchers notified the providers. OpenRouter dropped the three providers.",
+        "why_it_matters": "The incident undermines expectations that prompts marked for no retention would not be stored or exposed."
+      },
+      {
+        "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
+        "published_at": "2026-11-22T05:03:41+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
+        "category": "Software vulnerability",
+        "summary": "A now-patched Ghostscript flaw allowed crafted files to escape the security sandbox and run commands on servers processing uploaded PDFs, PostScript files, and images.",
+        "why_it_matters": "Applications that process ordinary uploads may expose servers to command execution through a commonly used component."
+      },
+      {
+        "title": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
+        "published_at": "2026-11-21T11:05:53+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
+        "category": "Cryptographic software vulnerability",
+        "summary": "A malicious OpenPGP key with an unusually long user ID could trigger a critical memory bug in GPGME and potentially expose application data. Fixed versions were released, and affected software includes versions before 2.3.0.",
+        "why_it_matters": "Applications using the standard GnuPG library could be exposed when processing malicious keys."
+      },
+      {
+        "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
+        "published_at": "2026-11-21T08:49:13+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
+        "category": "Active exploitation",
+        "summary": "CISA added four flaws affecting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities catalog, citing active exploitation.",
+        "why_it_matters": "The affected enterprise products are being exploited in attacks, including emerging espionage activity."
+      }
+    ],
+    "generated_at": "2026-11-22T13:00:05.332398+00:00",
+    "window_start": "2026-11-20T13:00:05.332398+00:00",
+    "window_end": "2026-11-22T13:00:05.332398+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity briefing. Rackspace warned that compromised credentials let attackers access Kubernetes secrets in customer clusters. Microsoft said attackers exploited an Entra Connect Health flaw to reach administrator email addresses and tenant configuration data. BADBOX malware on generic Android TV boxes returned at major scale, generating a reported 40 billion daily ad requests. The FBI was reportedly breached again, this time involving the National Crime Information Center. Bell Canada confirmed an enterprise data theft incident involving an agentic threat actor. Separately, suspected China-linked hackers used autonomous artificial intelligence agents to find a zero-day in medical-imaging software and gain root access. A third-party breach exposed customer information linked to Chase, Visa, and Mastercard, while an N-able breach caused a worldwide service outage. Researchers also reported months of prompt theft at three artificial intelligence inference providers, including requests marked Zero Data Retention. Finally, organizations should prioritize patches for Ghostscript, GPGME, and four actively exploited flaws affecting Apache, Cisco, SAP, and VMware products."
+  }
+}
