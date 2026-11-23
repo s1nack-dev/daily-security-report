@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — November 23, 2026",
+    "overview": {
+      "executive_summary": "The most consequential verified stories involve active exploitation of critical vulnerabilities, breaches exposing cloud and tenant data, large-scale botnet activity, AI-assisted financial attacks, and theft of sensitive payment or AI prompt data.",
+      "sections": [
+        {
+          "heading": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
+          "what_happened": "CISA warned that attackers are exploiting a recently patched critical Cisco Expressway vulnerability in the wild.",
+          "why_it_matters": "Active exploitation increases the risk to organizations using Cisco Expressway.",
+          "recommended_attention": "Prioritize patching and review affected systems for signs of exploitation."
+        },
+        {
+          "heading": "Hackers exploit critical ScreenConnect flaw against MSP technician PCs",
+          "what_happened": "Threat actors exploited a patched critical ConnectWise ScreenConnect client flaw that can let a guest transfer and execute a malicious payload on a connecting technician's host.",
+          "why_it_matters": "Managed service providers could provide attackers with access to technician systems and downstream environments.",
+          "recommended_attention": "Verify that ScreenConnect systems are patched and investigate unexpected payload transfers."
+        },
+        {
+          "heading": "Hackers exploit critical ASP.NET anti-CSRF library flaw",
+          "what_happened": "Researchers reported in-the-wild exploitation of a critical vulnerability in the legacy Idunno.AntiCsrf library that can allow unauthenticated remote code execution.",
+          "why_it_matters": "Affected applications may be exposed to remote compromise without requiring authentication.",
+          "recommended_attention": "Discontinue use of affected library versions and assess exposed applications."
+        },
+        {
+          "heading": "GL.iNet cloud flaw used to install malware on routers and KVM devices",
+          "what_happened": "Hackers exploited a vulnerability in GL.iNet's GoodCloud remote management service to install malware on some customer routers and KVM devices.",
+          "why_it_matters": "Compromised network and remote-access devices can provide attackers with persistent access to connected environments.",
+          "recommended_attention": "Check affected devices, apply available fixes, and look for backdoors or reverse shells."
+        },
+        {
+          "heading": "Rackspace Spot breach exposed customer Kubernetes secrets",
+          "what_happened": "Attackers used compromised credentials to breach Rackspace Spot, deploy unauthorized workloads, and access Kubernetes secrets in customer clusters.",
+          "why_it_matters": "Exposed Kubernetes secrets can affect workloads and credentials beyond the breached cloud platform.",
+          "recommended_attention": "Rotate potentially exposed secrets and review cluster activity and unauthorized workloads."
+        },
+        {
+          "heading": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
+          "what_happened": "Microsoft warned that attackers exploited a vulnerability in Entra Connect Health to access administrator email addresses and tenant configuration information.",
+          "why_it_matters": "Tenant configuration and administrator information can support further targeting of organizations.",
+          "recommended_attention": "Review Microsoft guidance, examine tenant activity, and protect administrator accounts."
+        },
+        {
+          "heading": "AI-assisted attacks trigger unauthorized payments at Indian banks and fintech firms",
+          "what_happened": "India's Computer Emergency Response Team warned that AI-assisted attacks targeting information and communication technology assets resulted in unauthorized financial transactions at banks, financial services entities, and technology providers.",
+          "why_it_matters": "The activity connects AI-assisted intrusion techniques with direct financial losses.",
+          "recommended_attention": "Review payment controls, monitor ICT assets, and investigate anomalous transactions."
+        },
+        {
+          "heading": "OpenRouter drops providers after months of prompt theft",
+          "what_happened": "Researchers reported that attackers stole data from three AI inference providers for months, including some requests marked for zero data retention.",
+          "why_it_matters": "Prompt theft can expose sensitive customer information and undermine assurances that prompts are not stored.",
+          "recommended_attention": "Review AI provider exposure, retention settings, and potentially compromised prompts."
+        },
+        {
+          "heading": "BADBOX botnet returns with record-breaking ad requests",
+          "what_happened": "The BADBOX malware affecting generic Android TV boxes returned to large-scale advertising fraud, generating 40 billion daily ad requests.",
+          "why_it_matters": "The scale indicates continued abuse of consumer devices for distributed malicious activity.",
+          "recommended_attention": "Assess generic Android TV devices and remove or isolate affected hardware."
+        },
+        {
+          "heading": "Cleverbridge breach exposed payment card numbers and CVVs",
+          "what_happened": "Cleverbridge warned that hackers breached its systems and stole customers' credit card numbers and CVV security codes.",
+          "why_it_matters": "The exposed data could enable payment-card fraud.",
+          "recommended_attention": "Monitor accounts, review affected transactions, and follow the company's notification guidance."
+        },
+        {
+          "heading": "FBI systems reportedly breached in attack on nationwide police database",
+          "what_happened": "FBI systems were reportedly breached again, this time targeting the National Crime Information Center, which shares information among law-enforcement agencies.",
+          "why_it_matters": "A breach involving a nationwide law-enforcement information system could affect sensitive operational data.",
+          "recommended_attention": "Treat the report as a high-priority incident and assess access to connected law-enforcement systems."
+        },
+        {
+          "heading": "Call center operator sentenced for government-impersonation fraud",
+          "what_happened": "A Peruvian call center operator received an eight-year prison sentence for helping steal millions of dollars from more than 30,000 Spanish-speaking United States residents.",
+          "why_it_matters": "The case illustrates the scale and human impact of organized impersonation fraud.",
+          "recommended_attention": "Reinforce verification procedures and awareness against government-impersonation scams."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
+        "published_at": "2026-11-23T07:44:19+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
+        "category": "Vulnerability",
+        "summary": "CISA warned federal agencies that attackers are exploiting a recently patched critical Cisco Expressway vulnerability in the wild.",
+        "why_it_matters": "Active exploitation makes patching and exposure checks urgent for Cisco Expressway users."
+      },
+      {
+        "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
+        "published_at": "2026-11-23T12:41:04+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
+        "category": "Vulnerability",
+        "summary": "Threat actors are exploiting a patched critical ConnectWise ScreenConnect client flaw that allows a guest to transfer and execute a malicious payload on a connecting technician's host.",
+        "why_it_matters": "The flaw creates a high-impact risk for managed service providers and their customers."
+      },
+      {
+        "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
+        "published_at": "2026-11-23T09:11:56+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
+        "category": "Vulnerability",
+        "summary": "Researchers urged users to stop using the legacy Idunno.AntiCsrf library after a critical, in-the-wild exploited flaw was identified in affected versions.",
+        "why_it_matters": "Unauthenticated remote code execution can expose applications to direct compromise."
+      },
+      {
+        "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
+        "published_at": "2026-11-23T09:04:08+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
+        "category": "Device Security",
+        "summary": "Hackers exploited a vulnerability in GL.iNet's GoodCloud remote management service to install malware on some customer routers and KVM devices.",
+        "why_it_matters": "Network and remote-access devices can provide persistent access to connected environments."
+      },
+      {
+        "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+        "published_at": "2026-11-21T22:59:58+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
+        "category": "Cloud Security",
+        "summary": "Attackers used compromised credentials to breach Rackspace Spot, deploy unauthorized workloads, and access Kubernetes secrets in customer clusters.",
+        "why_it_matters": "Exposed secrets can affect customer workloads and credentials beyond the breached platform."
+      },
+      {
+        "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
+        "published_at": "2026-11-21T18:01:58+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
+        "category": "Identity Security",
+        "summary": "Microsoft warned that attackers exploited a vulnerability in Entra Connect Health to access administrator email addresses and tenant configuration information.",
+        "why_it_matters": "The stolen information could support further targeting of organizations and administrators."
+      },
+      {
+        "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
+        "published_at": "2026-11-23T08:24:15+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
+        "category": "Financial Cybercrime",
+        "summary": "India's Computer Emergency Response Team warned that AI-assisted attacks targeting information and communication technology assets resulted in unauthorized financial transactions.",
+        "why_it_matters": "The activity links AI-assisted attacks to direct financial losses across banks, financial services entities, and technology providers."
+      },
+      {
+        "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
+        "published_at": "2026-11-22T05:06:55+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+        "category": "AI Security",
+        "summary": "Researchers reported that attackers stole data from three AI inference providers for months, including some requests marked for zero data retention.",
+        "why_it_matters": "Prompt theft can expose sensitive customer information and undermine retention assurances."
+      },
+      {
+        "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
+        "published_at": "2026-11-21T15:17:27+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
+        "category": "Botnet",
+        "summary": "The BADBOX malware affecting generic Android TV boxes returned to large-scale advertising fraud, generating 40 billion daily ad requests.",
+        "why_it_matters": "The scale shows continued abuse of consumer devices for distributed malicious activity."
+      },
+      {
+        "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
+        "published_at": "2026-11-22T15:43:04+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
+        "category": "Data Breach",
+        "summary": "Cleverbridge warned that hackers breached its systems and stole customers' credit card numbers and CVV security codes.",
+        "why_it_matters": "The exposed payment data could enable fraud."
+      },
+      {
+        "title": "FBI reportedly hacked again, this time targeting nationwide police database",
+        "published_at": "2026-11-21T14:26:04+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
+        "category": "Government Security",
+        "summary": "FBI systems were reportedly breached again, this time targeting the National Crime Information Center, which shares information among law-enforcement agencies.",
+        "why_it_matters": "The incident involves a nationwide law-enforcement information system and potentially sensitive operational data."
+      },
+      {
+        "title": "Call center operator gets 8 years for helping scam 30,000 Americans",
+        "published_at": "2026-11-23T12:02:23+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/call-center-operator-gets-8-years-for-helping-scam-30-000-americans/",
+        "category": "Fraud",
+        "summary": "A Peruvian call center operator was sentenced to eight years in prison for helping steal millions of dollars from more than 30,000 Spanish-speaking United States residents in a government-impersonation scheme.",
+        "why_it_matters": "The case demonstrates the scale and human impact of organized impersonation fraud."
+      }
+    ],
+    "generated_at": "2026-11-23T13:00:03.304037+00:00",
+    "window_start": "2026-11-21T13:00:03.304037+00:00",
+    "window_end": "2026-11-23T13:00:03.304037+00:00"
+  },
+  "tts": {
+    "text": "Here is today’s cybersecurity briefing. First, CISA says attackers are actively exploiting a critical Cisco Expressway flaw, so organizations using it should prioritize patching and check for signs of compromise. Managed service providers face another urgent risk: a critical ScreenConnect flaw can let a guest execute a payload on a technician’s computer. Researchers also reported in-the-wild exploitation of a legacy ASP.NET anti-cross-site request forgery library, with potential for unauthenticated remote code execution. GL.iNet routers and KVM devices were targeted through a cloud management flaw, while a Rackspace Spot breach exposed Kubernetes secrets. Microsoft also warned that an Entra Connect Health flaw exposed administrator email addresses and tenant configuration data. In India, the Computer Emergency Response Team linked artificial-intelligence-assisted attacks to unauthorized payments at banks and technology providers. Separately, attackers stole prompts from three artificial-intelligence inference providers, including some marked for zero data retention. The BADBOX botnet returned with 40 billion daily ad requests. Finally, Cleverbridge reported stolen payment-card data, and an alleged breach targeted the FBI’s nationwide police database."
+  }
+}
