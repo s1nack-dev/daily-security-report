@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — November 24, 2026",
+    "overview": {
+      "executive_summary": "The most consequential verified stories involve active exploitation of enterprise software, exposed customer and payment data, malware targeting network devices, and emerging risks from artificial intelligence and software supply chains.",
+      "sections": [
+        {
+          "heading": "Azure API Management flaw",
+          "what_happened": "Microsoft fixed a flaw in Azure API Management Classic tiers after an actor targeted stored API credentials, secrets, and named values at multiple businesses, including energy companies in Norway.",
+          "why_it_matters": "Compromised credentials can provide access to connected services and business systems.",
+          "recommended_attention": "Review Azure API Management Classic deployments, stored secrets, and access activity."
+        },
+        {
+          "heading": "CISA adds two vulnerabilities to KEV",
+          "what_happened": "The Cybersecurity and Infrastructure Security Agency added vulnerabilities in Project MONAI MONAI Label and N-able Mail Assure to its Known Exploited Vulnerabilities catalog, citing evidence of active exploitation.",
+          "why_it_matters": "The catalog identifies vulnerabilities being exploited and prioritizes rapid remediation for affected federal systems.",
+          "recommended_attention": "Check for the listed products and prioritize remediation and compromise checks."
+        },
+        {
+          "heading": "KEPCO data breach",
+          "what_happened": "Korea Electric Power Corporation confirmed that a threat actor breached its internal network and accessed two systems containing customer, employee, and contractor data affecting 1.5 million people.",
+          "why_it_matters": "The incident combines internal network compromise with exposure of data across several stakeholder groups.",
+          "recommended_attention": "Assess exposure for affected individuals and review internal network access controls."
+        },
+        {
+          "heading": "GL.iNet cloud flaw exploited",
+          "what_happened": "Hackers exploited a vulnerability in GL.iNet’s GoodCloud remote management service to install malware on some customer routers and KVM devices, including reported backdoors and reverse shells.",
+          "why_it_matters": "Compromised remote-management devices can provide attackers with persistent access to networks and systems.",
+          "recommended_attention": "Check GL.iNet devices, apply vendor fixes, and investigate unusual remote access."
+        },
+        {
+          "heading": "ScreenConnect flaw used against MSPs",
+          "what_happened": "Threat actors exploited a patched critical ConnectWise ScreenConnect flaw to target managed service provider servers and execute a malicious payload on a connecting technician’s host.",
+          "why_it_matters": "A compromise of an MSP environment can affect technicians and the organizations they support.",
+          "recommended_attention": "Confirm patching and review ScreenConnect activity and technician endpoints."
+        },
+        {
+          "heading": "Idunno.AntiCsrf exploitation",
+          "what_happened": "Researchers urged users to stop using the legacy ASP.NET Idunno.AntiCsrf library after attackers exploited a critical vulnerability allowing unauthenticated remote code execution.",
+          "why_it_matters": "Unauthenticated code execution can give attackers control without requiring a login.",
+          "recommended_attention": "Identify affected versions and discontinue use as advised."
+        },
+        {
+          "heading": "WHMCS SQL injection",
+          "what_happened": "A flaw in the WHMCS shopping cart, billing, and automation platform could allow anyone on the internet to retrieve customer records and administrator password hashes without logging in.",
+          "why_it_matters": "Exposed customer records and password hashes could create follow-on account and data risks.",
+          "recommended_attention": "Check affected installations, apply the released fixes, and protect exposed administrative data."
+        },
+        {
+          "heading": "Cleverbridge payment-card breach",
+          "what_happened": "E-commerce platform Cleverbridge warned that hackers breached its systems and stole customer credit card numbers and CVV security codes.",
+          "why_it_matters": "Payment-card data and security codes can enable fraudulent transactions and increase customer exposure.",
+          "recommended_attention": "Assess affected transactions and coordinate customer payment-card protections."
+        },
+        {
+          "heading": "LaLiga personal-data breach",
+          "what_happened": "Spain’s top men’s football league confirmed that hackers stole personal information belonging to users of its services and those of affiliated clubs.",
+          "why_it_matters": "The breach affects users across a major sports service and affiliated organizations.",
+          "recommended_attention": "Determine which users and affiliated services were affected and review notification obligations."
+        },
+        {
+          "heading": "AI-assisted attacks on Indian financial organizations",
+          "what_happened": "India’s Computer Emergency Response Team warned that artificial-intelligence-assisted attacks targeting information and communications technology assets had resulted in unauthorized financial transactions at banks, financial services entities, and technology providers.",
+          "why_it_matters": "The warning links AI-assisted activity to direct financial impact across critical business sectors.",
+          "recommended_attention": "Review transaction monitoring, technology-provider access, and suspicious activity controls."
+        },
+        {
+          "heading": "Webworm modifies SoftEther VPN",
+          "what_happened": "The China-aligned threat actor Webworm is suspected of modifying the open-source SoftEther VPN Bridge tool to evade detection, disguise it as network-monitoring software, and establish covert remote access.",
+          "why_it_matters": "Modified trusted software can make remote access harder for defenders to identify.",
+          "recommended_attention": "Review VPN Bridge deployments and look for unexpected modifications or monitoring-tool disguises."
+        },
+        {
+          "heading": "Binary-parser code-injection flaw",
+          "what_happened": "A critical flaw in the binary-parser library could allow arbitrary code execution when an attacker controls parser definitions; versions before 2.3.1 are affected.",
+          "why_it_matters": "Libraries that process attacker-controlled definitions can become a path to code execution in applications.",
+          "recommended_attention": "Identify binary-parser versions in use and update affected deployments."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
+        "published_at": "2026-11-24T10:44:49+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
+        "category": "Cloud security",
+        "summary": "Microsoft fixed a flaw in Azure API Management Classic tiers after an actor targeted stored API credentials, secrets, and named values at multiple businesses, including energy companies in Norway.",
+        "why_it_matters": "Compromised credentials can provide access to connected services and business systems."
+      },
+      {
+        "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+        "published_at": "2026-11-23T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "category": "Vulnerability management",
+        "summary": "CISA added vulnerabilities in Project MONAI MONAI Label and N-able Mail Assure to its Known Exploited Vulnerabilities catalog, citing evidence of active exploitation.",
+        "why_it_matters": "The catalog identifies vulnerabilities being exploited and prioritizes rapid remediation for affected federal systems."
+      },
+      {
+        "title": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
+        "published_at": "2026-11-23T20:54:51+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
+        "category": "Data breach",
+        "summary": "KEPCO confirmed that a threat actor breached its internal network and accessed two systems containing customer, employee, and contractor data affecting 1.5 million people.",
+        "why_it_matters": "The incident combines internal network compromise with exposure of data across several stakeholder groups."
+      },
+      {
+        "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
+        "published_at": "2026-11-23T09:04:08+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
+        "category": "Network security",
+        "summary": "Hackers exploited a vulnerability in GL.iNet’s GoodCloud remote management service to install malware on some customer routers and KVM devices, including reported backdoors and reverse shells.",
+        "why_it_matters": "Compromised remote-management devices can provide attackers with persistent access to networks and systems."
+      },
+      {
+        "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
+        "published_at": "2026-11-23T12:41:04+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
+        "category": "Managed service providers",
+        "summary": "Threat actors exploited a patched critical ConnectWise ScreenConnect flaw to target managed service provider servers and execute a malicious payload on a connecting technician’s host.",
+        "why_it_matters": "A compromise of an MSP environment can affect technicians and the organizations they support."
+      },
+      {
+        "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
+        "published_at": "2026-11-23T09:11:56+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
+        "category": "Application security",
+        "summary": "Researchers urged users to stop using the legacy ASP.NET Idunno.AntiCsrf library after attackers exploited a critical vulnerability allowing unauthenticated remote code execution.",
+        "why_it_matters": "Unauthenticated code execution can give attackers control without requiring a login."
+      },
+      {
+        "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
+        "published_at": "2026-11-24T08:34:20+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
+        "category": "Web application security",
+        "summary": "A flaw in the WHMCS shopping cart, billing, and automation platform could allow anyone on the internet to retrieve customer records and administrator password hashes without logging in.",
+        "why_it_matters": "Exposed customer records and password hashes could create follow-on account and data risks."
+      },
+      {
+        "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
+        "published_at": "2026-11-22T15:43:04+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
+        "category": "Payment security",
+        "summary": "E-commerce platform Cleverbridge warned that hackers breached its systems and stole customer credit card numbers and CVV security codes.",
+        "why_it_matters": "Payment-card data and security codes can enable fraudulent transactions and increase customer exposure."
+      },
+      {
+        "title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
+        "published_at": "2026-11-23T18:38:40+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
+        "category": "Data breach",
+        "summary": "LaLiga confirmed that hackers stole personal information belonging to users of its services and those of affiliated clubs.",
+        "why_it_matters": "The breach affects users across a major sports service and affiliated organizations."
+      },
+      {
+        "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
+        "published_at": "2026-11-23T08:24:15+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
+        "category": "Financial cybercrime",
+        "summary": "India’s Computer Emergency Response Team warned that artificial-intelligence-assisted attacks targeting information and communications technology assets had resulted in unauthorized financial transactions at banks, financial services entities, and technology providers.",
+        "why_it_matters": "The warning links AI-assisted activity to direct financial impact across critical business sectors."
+      },
+      {
+        "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
+        "published_at": "2026-11-23T17:45:15+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
+        "category": "Threat activity",
+        "summary": "The China-aligned threat actor Webworm is suspected of modifying the open-source SoftEther VPN Bridge tool to evade detection, disguise it as network-monitoring software, and establish covert remote access.",
+        "why_it_matters": "Modified trusted software can make remote access harder for defenders to identify."
+      },
+      {
+        "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
+        "published_at": "2026-11-23T13:22:20+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
+        "category": "Software supply chain",
+        "summary": "A critical flaw in the binary-parser library could allow arbitrary code execution when an attacker controls parser definitions; versions before 2.3.1 are affected.",
+        "why_it_matters": "Libraries that process attacker-controlled definitions can become a path to code execution in applications."
+      }
+    ],
+    "generated_at": "2026-11-24T13:00:03.413805+00:00",
+    "window_start": "2026-11-22T13:00:03.413805+00:00",
+    "window_end": "2026-11-24T13:00:03.413805+00:00"
+  },
+  "tts": {
+    "text": "Here’s today’s cybersecurity briefing. The biggest concern is active exploitation of enterprise and infrastructure software. Microsoft fixed an Azure API Management flaw after an actor targeted stored credentials and secrets at businesses, including energy companies in Norway. CISA also added vulnerabilities in Project MONAI and N-able Mail Assure to its Known Exploited Vulnerabilities catalog. Separately, attackers exploited a GL.iNet cloud flaw to install malware on routers and KVM devices, while a ScreenConnect flaw was used against managed service providers. Data exposure is another major theme: KEPCO confirmed a breach affecting 1.5 million people, and Cleverbridge warned that payment-card numbers and security codes were stolen. India’s Computer Emergency Response Team reported artificial-intelligence-assisted attacks linked to unauthorized financial transactions. Finally, defenders should watch for modified VPN software used to hide access and a critical binary-parser flaw that can enable code execution. Prioritize patching, credential review, and investigation of affected systems."
+  }
+}
