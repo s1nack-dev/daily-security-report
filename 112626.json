@@ -1,0 +1,168 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — November 26, 2026",
+    "overview": {
+      "executive_summary": "The most consequential developments include active exploitation of critical vulnerabilities, breaches affecting customer and cloud data, supply-chain threats, and increasingly automated or socially engineered attacks.",
+      "sections": [
+        {
+          "heading": "CISA adds 10 vulnerabilities to KEV catalog",
+          "what_happened": "CISA added 10 vulnerabilities affecting Danfoss, Juniper, Mitel, and Vates products to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation.",
+          "why_it_matters": "The affected products include industrial controllers, network infrastructure, collaboration software, and virtualization tooling.",
+          "recommended_attention": "Organizations using these products should prioritize vendor guidance and remediation."
+        },
+        {
+          "heading": "Drupal flaw exploited in the wild",
+          "what_happened": "Drupal warned of a highly critical core vulnerability, tracked as CVE-2026-136716, that has been exploited in the wild and can enable site takeover.",
+          "why_it_matters": "Unpatched Drupal sites may be exposed to active attacks.",
+          "recommended_attention": "Drupal administrators should review the security warning and apply available fixes."
+        },
+        {
+          "heading": "1Password reports backend breach",
+          "what_happened": "An employee’s corporate GitHub account was compromised and used to deploy malicious code to backend services, exposing some customer information and source code. Password vaults and other secrets were not accessed.",
+          "why_it_matters": "The incident affected a major password-management provider and involved customer data and backend systems.",
+          "recommended_attention": "Customers should follow 1Password’s incident guidance and monitor relevant accounts."
+        },
+        {
+          "heading": "Rackspace shuts down Spot after breach",
+          "what_happened": "Rackspace is shutting down its Spot cloud platform after attackers accessed customer Kubernetes clusters and secrets. Customers have until December 8 to migrate services and download data.",
+          "why_it_matters": "The incident affects cloud workloads, secrets, and a fixed migration deadline.",
+          "recommended_attention": "Spot customers should prioritize migration and data retrieval before the deadline."
+        },
+        {
+          "heading": "Radware breach exposes cloud access keys",
+          "what_happened": "Attackers accessed customer account details and cloud access keys through an unsecured internal Cloud Web Application Firewall management API exposed online.",
+          "why_it_matters": "Exposed cloud access keys can create downstream risk for affected customer environments.",
+          "recommended_attention": "Affected customers should review account details and cloud credentials and follow Radware’s response guidance."
+        },
+        {
+          "heading": "FinCEN takes systems offline after intrusion",
+          "what_happened": "The Financial Crimes Enforcement Network reported unauthorized access to a limited subset of systems and took some systems offline as a precaution.",
+          "why_it_matters": "The bureau collects suspicious activity reports and other Bank Secrecy Act filings from financial institutions.",
+          "recommended_attention": "Financial organizations should monitor official updates and account for possible service disruption."
+        },
+        {
+          "heading": "GeoServer flaws actively exploited",
+          "what_happened": "Threat actors are exploiting two newly patched GeoServer vulnerabilities, including an arbitrary file-read flaw and unauthenticated remote-code-execution chains.",
+          "why_it_matters": "GeoServer systems may be exposed to attacks that access local files or execute commands.",
+          "recommended_attention": "Organizations running GeoServer should prioritize patching and review exposed instances."
+        },
+        {
+          "heading": "Hex.pm production servers compromised",
+          "what_happened": "An attacker used a critical remote-code-execution flaw to run operating-system commands on six Hex.pm production servers. The service was patched within about 15 minutes of the first malicious request.",
+          "why_it_matters": "The incident affected a package registry used by Elixir and Erlang developers and demonstrates direct compromise of production infrastructure.",
+          "recommended_attention": "Users of the registry should review the incident details and assess dependent systems."
+        },
+        {
+          "heading": "AI-driven campaign targets Check Point servers",
+          "what_happened": "An unknown threat actor used artificial-intelligence-driven offensive tooling in a campaign targeting Check Point Security Management servers across 22 organizations.",
+          "why_it_matters": "The campaign affected organizations in financial services, energy, and government sectors.",
+          "recommended_attention": "Check Point administrators should review exposed management servers and relevant security telemetry."
+        },
+        {
+          "heading": "SYS01 malware targets email through browser management",
+          "what_happened": "A new SYS01 infostealer campaign delivered through Meta ads enrolls browsers into enterprise-style management and forces installation of an extension that steals Gmail and Outlook emails.",
+          "why_it_matters": "The campaign targets sensitive communications by abusing browser-management controls.",
+          "recommended_attention": "Organizations should review browser-management policies and monitor for unauthorized extensions."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+        "published_at": "2026-11-25T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "category": "Vulnerability management",
+        "summary": "CISA added 10 vulnerabilities affecting Danfoss AK-SM 800A controllers, Juniper Session Smart products, Mitel MiCollab, and Vates Xen Orchestra to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation.",
+        "why_it_matters": "The affected products span industrial control, networking, collaboration, and virtualization environments and pose significant risks to the federal enterprise."
+      },
+      {
+        "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+        "published_at": "2026-11-26T07:02:34+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+        "category": "Web application security",
+        "summary": "Drupal warned of a highly critical core flaw, CVE-2026-136716, described as improper checking for unusual or exceptional conditions and exploited in the wild.",
+        "why_it_matters": "The flaw can enable attackers to take over unpatched Drupal sites."
+      },
+      {
+        "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
+        "published_at": "2026-11-26T10:57:25+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+        "category": "Data breach",
+        "summary": "1Password disclosed unauthorized access to backend systems after an employee’s GitHub account was compromised and used to deploy malicious code. Some customer information and source code were accessed, while password vaults and other secrets were not.",
+        "why_it_matters": "The breach affected a major password-management provider and involved customer data and backend systems."
+      },
+      {
+        "title": "Rackspace shuts down Spot cloud platform after security breach",
+        "published_at": "2026-11-24T21:37:30+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
+        "category": "Cloud security",
+        "summary": "Rackspace is shutting down its Spot cloud platform after a breach allowed attackers to access customer Kubernetes clusters and secrets. Customers have until December 8 to migrate services and download data.",
+        "why_it_matters": "The incident creates an urgent migration requirement for customers running cloud workloads through Spot."
+      },
+      {
+        "title": "Radware discloses breach exposing customer cloud access keys",
+        "published_at": "2026-11-24T17:49:05+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
+        "category": "Cloud security",
+        "summary": "Radware said attackers accessed customer account details and cloud access keys through an unsecured internal Cloud Web Application Firewall management API exposed online.",
+        "why_it_matters": "Cloud access keys can provide access to customer environments and require prompt review and remediation."
+      },
+      {
+        "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
+        "published_at": "2026-11-25T12:30:08+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
+        "category": "Government security",
+        "summary": "The Financial Crimes Enforcement Network reported unauthorized access to a limited subset of its systems and took some systems offline as a precaution.",
+        "why_it_matters": "FinCEN collects suspicious activity reports and other Bank Secrecy Act filings from banks and other financial institutions."
+      },
+      {
+        "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+        "published_at": "2026-11-25T12:48:54+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+        "category": "Vulnerability exploitation",
+        "summary": "Threat actors are actively exploiting two newly patched GeoServer flaws, including an arbitrary file-read vulnerability and unauthenticated remote-code-execution chains.",
+        "why_it_matters": "Exploitation could allow access to local files or command execution on affected GeoServer systems."
+      },
+      {
+        "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+        "published_at": "2026-11-25T09:06:59+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+        "category": "Supply-chain security",
+        "summary": "An attacker ran operating-system commands on six production Hex.pm servers using a critical remote-code-execution flaw. The maintainers had every server on a patched build within about 15 minutes of the first malicious request.",
+        "why_it_matters": "Hex.pm is a package registry used by Elixir and Erlang developers, making the incident relevant to software supply-chain security."
+      },
+      {
+        "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+        "published_at": "2026-11-25T06:50:19+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
+        "category": "Threat activity",
+        "summary": "An unknown threat actor used artificial-intelligence-driven offensive tooling against Check Point Security Management servers, affecting 22 organizations worldwide.",
+        "why_it_matters": "The targeted organizations include financial services, energy, and government entities."
+      },
+      {
+        "title": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
+        "published_at": "2026-11-26T11:50:17+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
+        "category": "Malware",
+        "summary": "A new SYS01 infostealer campaign delivered through Meta ads enrolls browsers into enterprise-style management and forces installation of an extension that steals Gmail and Outlook emails.",
+        "why_it_matters": "The malware abuses browser-management controls to target sensitive email data."
+      }
+    ],
+    "generated_at": "2026-11-26T13:00:03.975857+00:00",
+    "window_start": "2026-11-24T13:00:03.975857+00:00",
+    "window_end": "2026-11-26T13:00:03.975857+00:00"
+  },
+  "tts": {
+    "text": "Here is your cybersecurity briefing for November 26, 2026. CISA added ten actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog, affecting Danfoss, Juniper, Mitel, and Vates products. Drupal also warned that a highly critical core flaw is being exploited in the wild and can enable site takeover. In breach news, 1Password reported unauthorized access to backend systems after an employee’s GitHub account was compromised. Rackspace is shutting down its Spot cloud platform after attackers accessed customer Kubernetes clusters and secrets, with customers facing a December eighth migration deadline. Radware disclosed that an exposed internal Web Application Firewall management interface led to the exposure of customer account details and cloud access keys. The Financial Crimes Enforcement Network, or FinCEN, took some systems offline after unauthorized access to a limited subset of systems. Threat actors are exploiting two GeoServer flaws involving file access and unauthenticated remote code execution. Hex dot P M reported operating-system command execution on six production servers. A suspected artificial-intelligence-driven campaign targeted Check Point management servers, while SYS01 malware abused browser management to steal Gmail and Outlook emails. Prioritize exposed systems, cloud credentials, and urgent vendor fixes."
+  }
+}
