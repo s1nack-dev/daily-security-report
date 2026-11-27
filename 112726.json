@@ -1,0 +1,183 @@
+{
+  "summary": {
+    "title": "Top Cybersecurity Stories",
+    "overview": {
+      "executive_summary": "This cycle’s most consequential developments include actively exploited vulnerabilities, software supply-chain compromises, major breaches, and confirmed AI-assisted intrusions against critical infrastructure.",
+      "sections": [
+        {
+          "heading": "Drupal site takeover flaw",
+          "what_happened": "Drupal warned that a highly critical core vulnerability is being exploited in the wild and can enable site takeover.",
+          "why_it_matters": "Unpatched Drupal sites may be exposed to active attacks.",
+          "recommended_attention": "Prioritize Drupal updates and review affected installations for compromise."
+        },
+        {
+          "heading": "SAP security incident",
+          "what_happened": "SAP confirmed suspicious activity in its IT environment and took urgent action to protect customers.",
+          "why_it_matters": "The incident involves a major enterprise software provider and customer-protection measures.",
+          "recommended_attention": "Monitor SAP updates and review related enterprise activity."
+        },
+        {
+          "heading": "NFS2ROOT Linux flaw",
+          "what_happened": "A 12-year-old critical Linux kernel vulnerability in the Network File System server can allow remote attackers to gain root privileges.",
+          "why_it_matters": "Root access can provide extensive control over affected systems.",
+          "recommended_attention": "Identify exposed NFS services and apply available mitigations or updates."
+        },
+        {
+          "heading": "Palo Alto Networks attacks",
+          "what_happened": "Threat actors are chaining the PHP2Shell and Fragnesia vulnerabilities against Palo Alto Networks devices with internet-exposed management interfaces.",
+          "why_it_matters": "Internet-facing security appliances are being targeted through chained exploits.",
+          "recommended_attention": "Restrict management interfaces and investigate exposed PAN-OS devices."
+        },
+        {
+          "heading": "Q-Dir and DesktopOK supply-chain attack",
+          "what_happened": "Attackers tampered with Q-Dir and DesktopOK installers distributed through the official SoftwareOK website, including during updates.",
+          "why_it_matters": "Compromised official downloads can affect users who trust legitimate software sources.",
+          "recommended_attention": "Verify installer integrity and review recent installations and updates."
+        },
+        {
+          "heading": "AI-assisted attacks in Switzerland",
+          "what_happened": "Switzerland’s cybersecurity agency said AI agents were used in four confirmed attacks, including successful intrusions against critical infrastructure operators.",
+          "why_it_matters": "The incidents demonstrate confirmed AI-assisted attacks against sensitive organizations.",
+          "recommended_attention": "Review controls for automated intrusion activity and critical-infrastructure exposure."
+        },
+        {
+          "heading": "1Password customer-data breach",
+          "what_happened": "An attacker used a compromised employee GitHub account to access backend systems and customer information; customer password vaults and other secrets were not accessed.",
+          "why_it_matters": "The incident shows how a developer-account compromise can reach production systems and customer data.",
+          "recommended_attention": "Review GitHub access, backend deployment controls, and incident-specific customer guidance."
+        },
+        {
+          "heading": "Cacti zero-day",
+          "what_happened": "An unpatched Cacti vulnerability can reportedly lead from an unauthenticated HTTP session to command execution as the Cacti server.",
+          "why_it_matters": "Unauthenticated remote code execution creates a serious risk for exposed monitoring systems.",
+          "recommended_attention": "Restrict Cacti access and monitor for exploitation until a fix is available."
+        },
+        {
+          "heading": "PolinRider GitHub campaign",
+          "what_happened": "A North Korea-linked campaign compromised more than 7,600 GitHub repositories and planted Python loaders in some cases.",
+          "why_it_matters": "Poisoned repositories can spread malware through trusted developer ecosystems.",
+          "recommended_attention": "Audit repository changes, dependencies, and developer-account activity."
+        },
+        {
+          "heading": "Malicious NuGet packages",
+          "what_happened": "Researchers found 13 malicious NuGet packages disguised as .NET job-assessment components and designed to deliver malware.",
+          "why_it_matters": "The campaign targets developers through a credible hiring workflow and software packages.",
+          "recommended_attention": "Inspect job-assessment dependencies and validate NuGet package provenance."
+        },
+        {
+          "heading": "Windows Server emergency hotpatch",
+          "what_happened": "Microsoft released an emergency hotpatch to address Windows Server 2025 crashes caused by a recent security hotpatch update.",
+          "why_it_matters": "The issue affects server stability after a security update.",
+          "recommended_attention": "Check affected Windows Server 2025 systems and apply Microsoft’s emergency update."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+        "published_at": "2026-11-26T07:02:34+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+        "category": "Vulnerability",
+        "summary": "Drupal warned that a highly critical core flaw, CVE-2026-136716, has been exploited in the wild and relates to remaining vulnerable installation states.",
+        "why_it_matters": "Active exploitation means unpatched Drupal sites face an immediate site-takeover risk."
+      },
+      {
+        "title": "SAP confirms security incident after suspicious GitHub activity",
+        "published_at": "2026-11-27T09:56:36+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+        "category": "Breach",
+        "summary": "SAP confirmed suspicious activity in its IT environment and said it took urgent action to protect customers.",
+        "why_it_matters": "A security incident at a major enterprise software provider can affect customer trust and defensive priorities."
+      },
+      {
+        "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+        "published_at": "2026-11-27T08:06:58+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+        "category": "Vulnerability",
+        "summary": "A 12-year-old critical vulnerability in the Linux kernel’s Network File System server allows remote attackers to gain root privileges.",
+        "why_it_matters": "Remote root access could give attackers extensive control of affected Linux systems."
+      },
+      {
+        "title": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",
+        "published_at": "2026-11-25T22:05:09+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
+        "category": "Vulnerability",
+        "summary": "Threat actors are chaining PHP2Shell and Fragnesia exploits against Palo Alto Networks devices with management interfaces exposed to the internet.",
+        "why_it_matters": "Internet-facing security appliances are being actively targeted through chained vulnerabilities."
+      },
+      {
+        "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+        "published_at": "2026-11-27T09:29:30+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+        "category": "Supply Chain",
+        "summary": "Attackers tampered with Q-Dir and DesktopOK installation files distributed through the official SoftwareOK website, including during updates.",
+        "why_it_matters": "Compromised official downloads can turn trusted software channels into malware-delivery mechanisms."
+      },
+      {
+        "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+        "published_at": "2026-11-27T06:04:20+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+        "category": "Threat Activity",
+        "summary": "Switzerland’s cybersecurity agency said AI agents were used in four confirmed attacks, with three targeting critical infrastructure operators and two succeeding.",
+        "why_it_matters": "The cases provide confirmed examples of AI-assisted intrusions against critical infrastructure."
+      },
+      {
+        "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
+        "published_at": "2026-11-26T10:57:25+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+        "category": "Breach",
+        "summary": "1Password disclosed unauthorized access to backend systems after an employee’s corporate GitHub account was compromised; customer password vaults and other secrets were not accessed.",
+        "why_it_matters": "The incident highlights the production impact of compromised developer accounts."
+      },
+      {
+        "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+        "published_at": "2026-11-27T05:48:20+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+        "category": "Vulnerability",
+        "summary": "An unpatched Cacti vulnerability reportedly enables remote code execution from a fresh, unauthenticated HTTP session.",
+        "why_it_matters": "Unauthenticated command execution creates a serious risk for exposed network-monitoring systems."
+      },
+      {
+        "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+        "published_at": "2026-11-26T15:13:41+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+        "category": "Supply Chain",
+        "summary": "The PolinRider campaign compromised more than 7,600 GitHub repositories and planted Python loaders in some repositories.",
+        "why_it_matters": "Poisoned repositories can spread malware through trusted developer ecosystems."
+      },
+      {
+        "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
+        "published_at": "2026-11-26T03:48:52+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/13-malicious.html",
+        "category": "Supply Chain",
+        "summary": "Researchers discovered 13 malicious NuGet packages disguised as .NET job-assessment components and designed to deliver malware.",
+        "why_it_matters": "The campaign combines a credible hiring workflow with malicious software packages to target developers."
+      },
+      {
+        "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
+        "published_at": "2026-11-27T09:08:16+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
+        "category": "Patch",
+        "summary": "Microsoft released an emergency hotpatch to address Windows Server 2025 crashes triggered by a recent security hotpatch update.",
+        "why_it_matters": "Affected servers may experience stability problems after installing the earlier update."
+      }
+    ],
+    "generated_at": "2026-11-27T13:00:02.878688+00:00",
+    "window_start": "2026-11-25T13:00:02.878688+00:00",
+    "window_end": "2026-11-27T13:00:02.878688+00:00"
+  },
+  "tts": {
+    "text": "Here’s today’s cybersecurity briefing. Drupal has warned that a highly critical site-takeover flaw is being exploited in the wild, so administrators should prioritize updates and check for compromise. SAP confirmed suspicious activity in its environment and took urgent steps to protect customers. A long-standing Linux Network File System flaw can allow remote attackers to gain root privileges. Palo Alto Networks devices with internet-exposed management interfaces are also being targeted through chained exploits. In the supply-chain space, attackers tampered with official Q-Dir and DesktopOK downloads, while the PolinRider campaign compromised more than 7,600 GitHub repositories. Researchers also found 13 malicious NuGet packages disguised as .NET job-assessment components. Switzerland confirmed four attacks involving artificial intelligence agents, including successful intrusions against critical infrastructure operators. Separately, 1Password reported backend access after an employee’s GitHub account was compromised, while customer password vaults were not accessed. Finally, an unpatched Cacti flaw may enable remote code execution from an unauthenticated session, and Microsoft released an emergency hotpatch for Windows Server crashes."
+  }
+}
