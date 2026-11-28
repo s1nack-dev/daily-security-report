@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — November 28, 2026",
+    "overview": {
+      "executive_summary": "Today’s most consequential developments include actively exploited vulnerabilities, a password-manager cyberattack, major supply-chain compromises, credential-theft campaigns, and intrusions affecting government and critical-infrastructure organizations.",
+      "sections": [
+        {
+          "heading": "CISA adds three vulnerabilities to the KEV Catalog",
+          "what_happened": "CISA added two OSGeo GeoServer vulnerabilities and one Drupal Core vulnerability to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation.",
+          "why_it_matters": "The catalog identifies vulnerabilities that pose significant risks and require prioritized remediation for federal agencies.",
+          "recommended_attention": "Prioritize assessment and remediation of the three listed vulnerabilities, especially on publicly exposed assets."
+        },
+        {
+          "heading": "pCloud Pass confirms cyberattack",
+          "what_happened": "pCloud confirmed that its pCloud Pass password manager was targeted after users reported unknown devices connecting to their accounts, including accounts with two-factor authentication enabled.",
+          "why_it_matters": "The incident involves a security product used to protect credentials and reportedly included email-address exposure and login attempts.",
+          "recommended_attention": "Review pCloud Pass account activity and investigate unexpected device connections or login alerts."
+        },
+        {
+          "heading": "Boston Scientific reports data breach",
+          "what_happened": "Boston Scientific began notifying individuals affected by a cyberattack that exposed personal and medical information.",
+          "why_it_matters": "The incident affects sensitive health-related data and may create privacy and identity risks for impacted individuals.",
+          "recommended_attention": "Monitor for breach notifications and assess exposure of personal or medical information."
+        },
+        {
+          "heading": "Cacti zero-day enables remote code execution",
+          "what_happened": "A publicly disclosed, unpatched Cacti vulnerability has a proof-of-concept exploit that can let unauthenticated attackers execute commands on vulnerable servers.",
+          "why_it_matters": "The flaw can provide remote control of network-monitoring systems without requiring authentication.",
+          "recommended_attention": "Identify exposed Cacti systems, restrict access, and follow vendor remediation guidance when available."
+        },
+        {
+          "heading": "US Air Force Cloud One reportedly breached",
+          "what_happened": "Hackers reportedly breached the US Air Force’s Cloud One computing platform amid a recent wave of attacks affecting US government agencies.",
+          "why_it_matters": "The reported intrusion involves a federal cloud platform and raises concerns about government-system exposure.",
+          "recommended_attention": "Review relevant cloud access, authentication, and incident-response telemetry."
+        },
+        {
+          "heading": "SAP confirms security incident",
+          "what_happened": "SAP confirmed suspicious activity in its information-technology environment and said it took urgent action to protect customers.",
+          "why_it_matters": "A security incident at a major enterprise-software provider can have implications for customer trust and potential downstream exposure.",
+          "recommended_attention": "Monitor SAP communications and review customer environments for unusual activity associated with the incident."
+        },
+        {
+          "heading": "NFS2ROOT Linux flaw enables root privileges",
+          "what_happened": "A 12-year-old critical vulnerability in the Linux Network File System server, tracked as CVE-2026-99362, can allow remote attackers to gain root privileges.",
+          "why_it_matters": "Root access can give attackers extensive control over affected systems, and the issue concerns a widely used operating-system service.",
+          "recommended_attention": "Inventory systems running the affected NFS server functionality and prioritize patching or access restriction."
+        },
+        {
+          "heading": "GoodGuys campaign targets corporate credentials",
+          "what_happened": "A phishing campaign impersonating Google, Nvidia, Accenture, SpaceX, and other brands uses fake paid expert interviews and webinars to steal corporate Google and Okta credentials.",
+          "why_it_matters": "The campaign targets business identity systems and uses credible brand impersonation to increase victim engagement.",
+          "recommended_attention": "Warn employees about unsolicited interview invitations and strengthen phishing-resistant authentication."
+        },
+        {
+          "heading": "Remus malware steals Gmail messages",
+          "what_happened": "The Remus infostealer is using a malicious Chrome extension disguised as a Google Sheets extension to steal Gmail messages.",
+          "why_it_matters": "Email theft can expose sensitive communications and provide attackers with information for follow-on abuse.",
+          "recommended_attention": "Audit browser extensions, remove unapproved add-ons, and review Gmail access and session activity."
+        },
+        {
+          "heading": "Vietnam-linked group targets Southeast Asian organizations",
+          "what_happened": "A suspected Vietnam-sponsored group called WeaveLotus targeted military, government, and legislative organizations in Southeast Asia to gather intelligence on South China Sea defense and military agreements.",
+          "why_it_matters": "The campaign targets sensitive government and defense-related organizations and involves regional espionage activity.",
+          "recommended_attention": "Relevant organizations should review targeted accounts, endpoint activity, and intelligence-related systems for intrusion indicators."
+        },
+        {
+          "heading": "Official Q-Dir and DesktopOK downloads were trojanized",
+          "what_happened": "Attackers tampered with Q-Dir and DesktopOK installation files distributed through the official SoftwareOK website, including during updates of previously installed programs.",
+          "why_it_matters": "Compromised software distribution can affect users who trust official download and update channels.",
+          "recommended_attention": "Verify installers and updates, review recent software deployments, and investigate unexpected remote-access activity."
+        },
+        {
+          "heading": "PolinRider poisons thousands of GitHub repositories",
+          "what_happened": "A North Korea-linked campaign compromised more than 7,600 GitHub repositories, sometimes planting a Python loader capable of delivering additional payloads.",
+          "why_it_matters": "Repository compromise can spread malicious code through trusted developer ecosystems and affect genuine developer accounts.",
+          "recommended_attention": "Audit repositories, commits, workflows, and dependencies for unauthorized changes or suspicious Python loaders."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "published_at": "2026-11-27T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "category": "Vulnerability management",
+        "summary": "CISA added two OSGeo GeoServer vulnerabilities and one Drupal Core vulnerability to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation.",
+        "why_it_matters": "The catalog identifies vulnerabilities that pose significant risks and require prioritized remediation for federal agencies."
+      },
+      {
+        "title": "pCloud confirms password manager hack after suspicious login alerts",
+        "published_at": "2026-11-27T19:26:04+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+        "category": "Data breach",
+        "summary": "pCloud confirmed that its pCloud Pass password manager was targeted after users reported unknown devices connecting to their accounts, including accounts with two-factor authentication enabled.",
+        "why_it_matters": "The incident involves a security product used to protect credentials and reportedly included email-address exposure and login attempts."
+      },
+      {
+        "title": "New Boston Scientific data breach exposes personal, medical info",
+        "published_at": "2026-11-27T18:57:42+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+        "category": "Healthcare breach",
+        "summary": "Boston Scientific began notifying individuals affected by a cyberattack that exposed personal and medical information.",
+        "why_it_matters": "The incident affects sensitive health-related data and may create privacy and identity risks for impacted individuals."
+      },
+      {
+        "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+        "published_at": "2026-11-27T17:06:13+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+        "category": "Zero-day",
+        "summary": "A publicly disclosed, unpatched Cacti vulnerability has a proof-of-concept exploit that can let unauthenticated attackers execute commands on vulnerable servers.",
+        "why_it_matters": "The flaw can provide remote control of network-monitoring systems without requiring authentication."
+      },
+      {
+        "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+        "published_at": "2026-11-27T15:09:40+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+        "category": "Government security",
+        "summary": "Hackers reportedly breached the US Air Force’s Cloud One computing platform amid a recent wave of attacks affecting US government agencies.",
+        "why_it_matters": "The reported intrusion involves a federal cloud platform and raises concerns about government-system exposure."
+      },
+      {
+        "title": "SAP confirms security incident after suspicious GitHub activity",
+        "published_at": "2026-11-27T09:56:36+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+        "category": "Enterprise security",
+        "summary": "SAP confirmed suspicious activity in its information-technology environment and said it took urgent action to protect customers.",
+        "why_it_matters": "A security incident at a major enterprise-software provider can have implications for customer trust and potential downstream exposure."
+      },
+      {
+        "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
+        "published_at": "2026-11-27T08:06:58+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
+        "category": "Linux vulnerability",
+        "summary": "A 12-year-old critical vulnerability in the Linux Network File System server, tracked as CVE-2026-99362, can allow remote attackers to gain root privileges.",
+        "why_it_matters": "Root access can give attackers extensive control over affected systems, and the issue concerns a widely used operating-system service."
+      },
+      {
+        "title": "Fake paid expert interviews impersonate brands to steal Google logins",
+        "published_at": "2026-11-26T17:15:27+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
+        "category": "Phishing",
+        "summary": "A campaign called GoodGuys impersonates major brands to steal corporate Google and Okta credentials through fake invitations to paid expert interviews and webinars.",
+        "why_it_matters": "The campaign targets business identity systems and uses credible brand impersonation to increase victim engagement."
+      },
+      {
+        "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
+        "published_at": "2026-11-26T15:23:28+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
+        "category": "Infostealer",
+        "summary": "The Remus infostealer is using a malicious Chrome extension disguised as a Google Sheets extension to steal Gmail messages.",
+        "why_it_matters": "Email theft can expose sensitive communications and provide attackers with information for follow-on abuse."
+      },
+      {
+        "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+        "published_at": "2026-11-27T16:36:11+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+        "category": "Cyber espionage",
+        "summary": "A suspected Vietnam-sponsored group called WeaveLotus targeted military, government, and legislative organizations in Southeast Asia to gather intelligence on South China Sea defense and military agreements.",
+        "why_it_matters": "The campaign targets sensitive government and defense-related organizations and involves regional espionage activity."
+      },
+      {
+        "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+        "published_at": "2026-11-27T09:29:30+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+        "category": "Supply-chain attack",
+        "summary": "Attackers tampered with Q-Dir and DesktopOK installation files distributed through the official SoftwareOK website, including during updates of previously installed programs.",
+        "why_it_matters": "Compromised software distribution can affect users who trust official download and update channels."
+      },
+      {
+        "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+        "published_at": "2026-11-26T15:13:41+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+        "category": "Developer ecosystem",
+        "summary": "A North Korea-linked campaign compromised more than 7,600 GitHub repositories, sometimes planting a Python loader capable of delivering additional payloads.",
+        "why_it_matters": "Repository compromise can spread malicious code through trusted developer ecosystems and affect genuine developer accounts."
+      }
+    ],
+    "generated_at": "2026-11-28T13:00:02.891149+00:00",
+    "window_start": "2026-11-26T13:00:02.891149+00:00",
+    "window_end": "2026-11-28T13:00:02.891149+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity briefing for November twenty-eighth, twenty twenty-six. CISA added three vulnerabilities to its Known Exploited Vulnerabilities Catalog, including flaws in GeoServer and Drupal, based on evidence of active exploitation. A separate Cacti zero-day now has a public proof-of-concept that can enable unauthenticated remote code execution. pCloud confirmed a cyberattack on its password manager after users saw unknown devices connecting to accounts, even with two-factor authentication enabled. Boston Scientific is notifying people whose personal and medical information was exposed in a cyberattack. Other major developments include a reported breach of the US Air Force Cloud One platform and a security incident confirmed by SAP. Attackers are also targeting credentials through fake expert-interview invitations and stealing Gmail messages with a malicious Chrome extension. In the supply-chain space, trojanized Q-Dir and DesktopOK downloads were distributed through official channels, while the PolinRider campaign compromised more than seven thousand six hundred GitHub repositories. Finally, a suspected Vietnam-linked group targeted Southeast Asian government and military organizations for intelligence gathering."
+  }
+}
