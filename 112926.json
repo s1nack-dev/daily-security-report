@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing",
+    "overview": {
+      "executive_summary": "Seven consequential cybersecurity stories cover confirmed breaches, a software supply-chain compromise, an actively exploitable vulnerability, a reported federal intrusion, and an international espionage campaign. The pCloud reports describe the same incident and are consolidated.",
+      "sections": [
+        {
+          "heading": "College Board breach",
+          "what_happened": "College Board confirmed a data breach after unauthorized password changes, saying threat actors accessed account registration and financial aid application systems.",
+          "why_it_matters": "The incident involves student-facing systems and financial aid information.",
+          "recommended_attention": "Monitor affected accounts and await further details from College Board."
+        },
+        {
+          "heading": "Trojanized Windows utilities",
+          "what_happened": "Official distribution channels for Q-Dir and DesktopOK were compromised to deliver installers containing Python-based remote access malware.",
+          "why_it_matters": "Trusted software distribution channels were used to distribute malware.",
+          "recommended_attention": "Review recent installations of both utilities and validate installer integrity."
+        },
+        {
+          "heading": "pCloud Pass cyberattack",
+          "what_happened": "pCloud Pass confirmed a cyberattack after users reported unknown devices connecting to accounts, including accounts protected by two-factor authentication, or 2FA.",
+          "why_it_matters": "The incident affects a password manager and involved unauthorized account access and email address exposure.",
+          "recommended_attention": "Review account sessions and follow pCloud's security guidance."
+        },
+        {
+          "heading": "Boston Scientific breach",
+          "what_happened": "Boston Scientific reported a cyberattack affecting individuals and began sending breach notices involving personal and medical information.",
+          "why_it_matters": "Medical information is highly sensitive and the affected organization is a medical technology company.",
+          "recommended_attention": "Watch for breach notices and assess exposure of personal and medical data."
+        },
+        {
+          "heading": "Cacti zero-day",
+          "what_happened": "An unpatched zero-day in the Cacti network monitoring platform was publicly disclosed with a proof-of-concept exploit enabling unauthenticated command execution.",
+          "why_it_matters": "Public exploit code and remote code execution create immediate risk for vulnerable servers.",
+          "recommended_attention": "Identify exposed Cacti systems and prioritize mitigation or isolation."
+        },
+        {
+          "heading": "US Air Force Cloud One intrusion",
+          "what_happened": "Hackers reportedly breached the US Air Force's Cloud One computing platform, amid a recent wave of attacks affecting US government agencies.",
+          "why_it_matters": "The reported intrusion concerns a federal cloud platform and may indicate broader government targeting.",
+          "recommended_attention": "Follow official updates and review access to related cloud environments."
+        },
+        {
+          "heading": "South China Sea espionage campaign",
+          "what_happened": "A suspected Vietnam-sponsored group called WeaveLotus reportedly targeted Southeast Asian military, government, and legislative organizations to gather intelligence on South China Sea defense and military agreements.",
+          "why_it_matters": "The campaign targets government and military organizations across multiple countries and focuses on strategic intelligence.",
+          "recommended_attention": "Relevant organizations should review indicators and monitor targeted environments."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "published_at": "2026-11-28T17:45:59+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "category": "Data breach",
+        "summary": "College Board confirmed a data breach after students reported unexpected password changes. The organization said threat actors accessed its account registration and financial aid application systems.",
+        "why_it_matters": "The breach affects systems connected to students and financial aid applications."
+      },
+      {
+        "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+        "published_at": "2026-11-28T15:32:49+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "category": "Supply-chain compromise",
+        "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised, delivering trojanized installers containing Python-based remote access malware.",
+        "why_it_matters": "Users obtaining software through official channels could have received malware."
+      },
+      {
+        "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+        "published_at": "2026-11-28T08:08:11+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+        "category": "Account compromise",
+        "summary": "pCloud Pass confirmed it was targeted by a cyberattack after users reported unknown devices connected to their accounts, including accounts with two-factor authentication enabled. The incident involved email address exposure and login attempts.",
+        "why_it_matters": "A cyberattack against a password manager can affect users' confidence in account security and session control."
+      },
+      {
+        "title": "New Boston Scientific data breach exposes personal, medical info",
+        "published_at": "2026-11-27T18:57:42+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+        "category": "Healthcare data breach",
+        "summary": "Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the company.",
+        "why_it_matters": "The exposed information includes personal and medical data."
+      },
+      {
+        "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+        "published_at": "2026-11-27T17:06:13+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+        "category": "Vulnerability",
+        "summary": "A zero-day vulnerability in Cacti was publicly disclosed with proof-of-concept exploit code that lets unauthenticated attackers execute commands on vulnerable servers.",
+        "why_it_matters": "Unauthenticated remote code execution combined with public exploit code creates urgent exposure for unpatched systems."
+      },
+      {
+        "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+        "published_at": "2026-11-27T15:09:40+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+        "category": "Government breach",
+        "summary": "Hackers reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies.",
+        "why_it_matters": "The reported incident involves a federal cloud platform."
+      },
+      {
+        "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+        "published_at": "2026-11-27T16:36:11+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+        "category": "Cyberespionage",
+        "summary": "A suspected Vietnam-sponsored group, codenamed WeaveLotus, reportedly targeted Southeast Asian military, government, and legislative organizations to gather intelligence on South China Sea defense and military agreements.",
+        "why_it_matters": "The campaign spans multiple countries and targets organizations involved in military, government, and legislative activity."
+      }
+    ],
+    "generated_at": "2026-11-29T13:00:06.023371+00:00",
+    "window_start": "2026-11-27T13:00:06.023371+00:00",
+    "window_end": "2026-11-29T13:00:06.023371+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity briefing. First, the College Board confirmed a data breach after students reported unexpected password changes. Threat actors reportedly accessed account registration and financial aid application systems. Next, official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised, sending users trojanized installers with Python-based remote access malware. The pCloud Pass password manager also confirmed a cyberattack after users saw unknown devices connect to accounts, including accounts protected by two-factor authentication, or 2FA. The incident involved email address exposure and login attempts. Boston Scientific is notifying people affected by a breach involving personal and medical information. A serious Cacti zero-day was publicly disclosed with proof-of-concept code enabling unauthenticated remote code execution, making vulnerable servers a priority for mitigation. Separately, hackers reportedly breached the US Air Force Cloud One platform. Finally, suspected Vietnam-sponsored hackers targeted Southeast Asian military, government, and legislative organizations in an espionage campaign focused on South China Sea defense agreements. That’s the latest verified roundup."
+  }
+}
