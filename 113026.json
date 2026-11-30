@@ -1,0 +1,138 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing",
+    "overview": {
+      "executive_summary": "Today’s most consequential stories span large-scale credential theft, critical software vulnerabilities, supply-chain compromise, banking malware, and major data breaches.",
+      "sections": [
+        {
+          "heading": "AI-powered React2Keys campaign",
+          "what_happened": "An automated AI-powered credential theft campaign stole over 50,000 credentials from 19,000 hosts across 400 organizations.",
+          "why_it_matters": "The campaign demonstrates broad, automated theft at significant scale.",
+          "recommended_attention": "Review exposed credentials, investigate affected hosts, and rotate secrets where necessary."
+        },
+        {
+          "heading": "Critical RubyGems flaw",
+          "what_happened": "RubyGems.org fixed a critical flaw that could allow an account with a push-capable API key to submit an attacker-controlled regular expression. Maintainers reached remote code execution in local testing by chaining it with a Ruby regular-expression compiler memory-corruption bug.",
+          "why_it_matters": "A registry vulnerability could affect software publishing and code execution across the Ruby ecosystem.",
+          "recommended_attention": "Review RubyGems API keys and apply the registry’s fixes and guidance."
+        },
+        {
+          "heading": "Critical Erlang/OTP TLS flaw",
+          "what_happened": "A critical Erlang/Open Telecom Platform Transport Layer Security client flaw could let attackers impersonate legitimate servers and intercept encrypted communication. It is tracked as CVE-2026-124286 and has a CVSS score of 9.1.",
+          "why_it_matters": "The flaw threatens server authentication and confidentiality for affected encrypted connections.",
+          "recommended_attention": "Identify affected Erlang/OTP TLS clients and prioritize remediation."
+        },
+        {
+          "heading": "Godfather Tech Android malware",
+          "what_happened": "Godfather Tech is an Android banking and cryptocurrency malware operation designed to impersonate 182 banks across 56 countries and territories, along with 38 crypto and payment platforms. It uses artificial intelligence to find victims with the most money.",
+          "why_it_matters": "The malware targets financial accounts across a broad international footprint.",
+          "recommended_attention": "Review mobile threat defenses and monitor banking and cryptocurrency applications for suspicious activity."
+        },
+        {
+          "heading": "Q-Dir and DesktopOK supply-chain compromise",
+          "what_happened": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing a Python-based remote access trojan.",
+          "why_it_matters": "Trusted software distribution channels were used to deliver malware.",
+          "recommended_attention": "Verify installed versions and investigate systems that obtained the utilities through affected channels."
+        },
+        {
+          "heading": "College Board breach",
+          "what_happened": "College Board confirmed a data breach after unauthorized password changes. Threat actors gained access to account registration and financial aid application systems.",
+          "why_it_matters": "The incident affects systems containing account and financial aid application information.",
+          "recommended_attention": "Review account activity, reset credentials where appropriate, and monitor affected systems."
+        },
+        {
+          "heading": "easyDNS breach",
+          "what_happened": "easyDNS said attackers breached its Amazon Web Services account and stole some customers’ personal information and AWS keys.",
+          "why_it_matters": "Exposed cloud credentials can create further risk for affected accounts and services.",
+          "recommended_attention": "Rotate exposed AWS keys and review cloud activity and customer notifications."
+        },
+        {
+          "heading": "New Balance Japan breach",
+          "what_happened": "New Balance Japan announced a third-party data breach exposing 3.74 million customer records from its online store.",
+          "why_it_matters": "The incident involves a large volume of customer records and a third-party environment.",
+          "recommended_attention": "Assess third-party exposure and monitor potentially affected customer accounts."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+        "published_at": "2026-11-30T12:39:54+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+        "category": "Credential theft",
+        "summary": "An automated AI-powered credential theft campaign dubbed React2Keys stole over 50,000 credentials from 19,000 hosts across 400 organizations.",
+        "why_it_matters": "The scale of the campaign indicates widespread exposure of credentials and secrets."
+      },
+      {
+        "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+        "published_at": "2026-11-30T10:43:14+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+        "category": "Software vulnerability",
+        "summary": "RubyGems.org fixed a critical flaw involving attacker-controlled regular expressions in gem metadata; maintainers reached remote code execution in local testing by chaining it with a Ruby regular-expression compiler memory-corruption bug.",
+        "why_it_matters": "A vulnerability in a central package registry could threaten software publishing and code execution."
+      },
+      {
+        "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+        "published_at": "2026-11-30T05:46:07+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+        "category": "Software vulnerability",
+        "summary": "A critical Erlang/Open Telecom Platform TLS client flaw could enable server impersonation and interception of encrypted traffic. The issue is tracked as CVE-2026-124286 and has a CVSS score of 9.1.",
+        "why_it_matters": "Affected clients may not reliably authenticate legitimate servers or protect encrypted communications."
+      },
+      {
+        "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+        "published_at": "2026-11-30T08:51:11+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+        "category": "Mobile malware",
+        "summary": "Godfather Tech is Android banking and cryptocurrency malware designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.",
+        "why_it_matters": "The malware combines broad financial targeting with victim selection based on available funds."
+      },
+      {
+        "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+        "published_at": "2026-11-28T15:32:49+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "category": "Supply-chain compromise",
+        "summary": "Official distribution channels for Q-Dir and DesktopOK were compromised to deliver trojanized installers containing a Python-based remote access trojan.",
+        "why_it_matters": "Attackers abused trusted software channels to distribute malware."
+      },
+      {
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "published_at": "2026-11-28T17:45:59+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "category": "Data breach",
+        "summary": "College Board confirmed a breach after students reported unexpected password changes, saying threat actors accessed account registration and financial aid application systems.",
+        "why_it_matters": "The affected systems contain account and financial aid application information."
+      },
+      {
+        "title": "easyDNS data breach exposes customer personal info, AWS keys",
+        "published_at": "2026-11-30T08:53:56+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+        "category": "Cloud breach",
+        "summary": "easyDNS said attackers breached its AWS account and stole some customers’ personal information and AWS keys.",
+        "why_it_matters": "The incident combines customer data exposure with potentially reusable cloud credentials."
+      },
+      {
+        "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+        "published_at": "2026-11-29T15:16:42+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+        "category": "Data breach",
+        "summary": "New Balance Japan announced a third-party breach exposing 3.74 million customer records from its online store.",
+        "why_it_matters": "The breach involves millions of customer records held in a third-party environment."
+      }
+    ],
+    "generated_at": "2026-11-30T13:00:03.086813+00:00",
+    "window_start": "2026-11-28T13:00:03.086813+00:00",
+    "window_end": "2026-11-30T13:00:03.086813+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity briefing. The biggest story is React2Keys, an artificial intelligence-powered credential theft campaign that reportedly stole more than 50,000 credentials from 19,000 hosts across 400 organizations. RubyGems fixed a critical registry flaw that could have enabled code execution, while a separate Erlang and Open Telecom Platform Transport Layer Security flaw could let attackers impersonate servers and intercept encrypted traffic. Android malware called Godfather Tech is targeting 182 banks, 38 cryptocurrency and payment platforms, and victims with the most money. In supply-chain news, compromised Q-Dir and DesktopOK distribution channels delivered a Python remote access trojan. College Board confirmed unauthorized access to account registration and financial aid systems. easyDNS reported stolen customer information and Amazon Web Services keys, and New Balance Japan disclosed a third-party breach affecting 3.74 million customer records. Priorities are credential rotation, software remediation, cloud-key review, and checking systems that received compromised utilities."
+  }
+}
