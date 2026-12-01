@@ -1,0 +1,183 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 1, 2026",
+    "overview": {
+      "executive_summary": "The most consequential developments include active exploitation of critical software flaws, large-scale credential theft, AI-assisted cyber operations, and major data breaches. Organizations should prioritize exposed systems, compromised credentials, and security controls surrounding AI-enabled attacks.",
+      "sections": [
+        {
+          "heading": "CISA adds two vulnerabilities to KEV catalog",
+          "what_happened": "CISA added vulnerabilities affecting Rejetto HTTP File Server and TYPO3 CMS to its Known Exploited Vulnerabilities catalog, citing active exploitation.",
+          "why_it_matters": "The vulnerabilities are being actively exploited and pose significant risks to federal and other exposed environments.",
+          "recommended_attention": "Check for affected products, prioritize remediation, and assess systems for possible compromise."
+        },
+        {
+          "heading": "Agentic offensive frameworks accelerate attacks",
+          "what_happened": "CISA reported that threat actors are using agentic offensive frameworks, including ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to automate offensive cyber activities.",
+          "why_it_matters": "These tools increase the speed, scale, and variety of attack paths used against government and critical infrastructure organizations.",
+          "recommended_attention": "Maintain defense-in-depth controls and review defenses against rapidly scaled intrusion activity."
+        },
+        {
+          "heading": "WP Rocket flaw actively exploited",
+          "what_happened": "Threat actors are exploiting CVE-2026-125812, a critical vulnerability in the WP Rocket WordPress caching plugin that can enable unauthenticated remote code execution.",
+          "why_it_matters": "The flaw is rated 9.8 and affects plugin versions before 3.24.2.",
+          "recommended_attention": "Update affected WordPress installations and investigate for unauthorized code or access."
+        },
+        {
+          "heading": "easyDNS breach exposes AWS keys",
+          "what_happened": "Attackers breached easyDNS's AWS account and stole customer personal information, stored AWS keys, and easyMail password hashes. Misuse of stored keys was reported.",
+          "why_it_matters": "Exposed cloud credentials can enable unauthorized access to customer environments and services.",
+          "recommended_attention": "Rotate affected AWS keys immediately and review cloud activity for unauthorized use."
+        },
+        {
+          "heading": "React2Keys campaign steals credentials",
+          "what_happened": "The AI-powered React2Keys campaign stole more than 50,000 credentials from 19,000 hosts across 400 organizations.",
+          "why_it_matters": "The scale of the campaign indicates broad exposure across organizations and endpoints.",
+          "recommended_attention": "Review credential theft indicators, reset exposed credentials, and strengthen authentication controls."
+        },
+        {
+          "heading": "Canada's military export permit system breached",
+          "what_happened": "Hackers breached Canada's New Export Controls Online system during weeks of unauthorized activity on federal networks. The government suspected AI-enabled tools were involved.",
+          "why_it_matters": "The affected system supports military and strategic export permits, making the incident significant for government operations.",
+          "recommended_attention": "Monitor related accounts and systems for follow-on unauthorized activity."
+        },
+        {
+          "heading": "Turnitin confirms student data exposure",
+          "what_happened": "Turnitin confirmed that threat actors gained unauthorized access to certain systems between October 1 and November 23 during a cyberattack.",
+          "why_it_matters": "The incident involved an education platform and exposed student-related data.",
+          "recommended_attention": "Affected organizations should review notifications, access controls, and exposed information."
+        },
+        {
+          "heading": "New Balance Japan breach affects 3.74 million records",
+          "what_happened": "New Balance Japan announced a third-party data breach involving 3.74 million customer records from its online store.",
+          "why_it_matters": "The volume of affected records creates substantial privacy and account-security concerns.",
+          "recommended_attention": "Review third-party access and prepare customer communications and account-protection measures."
+        },
+        {
+          "heading": "USB2Shell Linux flaw enables root access",
+          "what_happened": "Researchers demonstrated that a crafted USB device can make an unpatched Linux machine execute an attacker's command as root without login or user interaction.",
+          "why_it_matters": "The attack can occur when the device is plugged in, before anyone signs in or mounts a drive.",
+          "recommended_attention": "Apply fixed Linux kernel versions and restrict or monitor untrusted USB devices."
+        },
+        {
+          "heading": "Godfather Tech Android malware targets banks",
+          "what_happened": "Researchers described Android banking and cryptocurrency malware that impersonates 182 banks across 56 countries and territories, along with 38 crypto and payment platforms.",
+          "why_it_matters": "The malware is designed to target financial accounts and uses AI to identify victims with the most money.",
+          "recommended_attention": "Strengthen mobile threat detection and warn users against untrusted Android applications."
+        },
+        {
+          "heading": "ARTEX AI hacking tool can be compromised by targets",
+          "what_happened": "Security teams found in controlled laboratory tests that ARTEX, an autonomous AI penetration-testing tool used by criminals, could be made to run planted code on systems it scanned.",
+          "why_it_matters": "A tool used to attack systems may itself create additional risk when interacting with targets.",
+          "recommended_attention": "Treat autonomous offensive tools as untrusted code and isolate or monitor their execution."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+        "published_at": "2026-11-30T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "category": "Vulnerability management",
+        "summary": "CISA added CVE-2026-61500 affecting Rejetto HTTP File Server and CVE-2026-125160 affecting TYPO3 CMS to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation.",
+        "why_it_matters": "CISA said these vulnerabilities are frequent attack vectors and pose significant risks to the federal enterprise."
+      },
+      {
+        "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+        "published_at": "2026-11-30T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+        "category": "Threat intelligence",
+        "summary": "CISA reported incidents involving large-language-model-driven agentic offensive frameworks that automate stages of offensive cyber activity.",
+        "why_it_matters": "The frameworks allow attackers to operate at greater speed and scale against federal agencies, governments, and critical infrastructure."
+      },
+      {
+        "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+        "published_at": "2026-12-01T06:20:22+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+        "category": "Vulnerability exploitation",
+        "summary": "Threat actors are actively exploiting CVE-2026-125812 in the WP Rocket WordPress caching plugin. The flaw affects versions before 3.24.2 and has a CVSS score of 9.8.",
+        "why_it_matters": "The flaw can allow unauthenticated remote code execution on affected WordPress sites."
+      },
+      {
+        "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+        "published_at": "2026-11-30T16:02:56+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "category": "Data breach",
+        "summary": "An unauthorized login to easyDNS's AWS account exposed customer contact data, stored AWS keys, and easyMail password hashes. Unauthorized use of customer keys was reported.",
+        "why_it_matters": "Compromised cloud keys can provide access to customer resources beyond the breached service."
+      },
+      {
+        "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+        "published_at": "2026-11-30T12:39:54+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+        "category": "Credential theft",
+        "summary": "The React2Keys campaign stole over 50,000 credentials from 19,000 hosts across 400 organizations.",
+        "why_it_matters": "The campaign's scale shows the potential reach of automated credential theft."
+      },
+      {
+        "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+        "published_at": "2026-12-01T06:26:48+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+        "category": "Government security",
+        "summary": "Hackers breached Canada's New Export Controls Online system during weeks of unauthorized activity on federal networks. The government suspected AI-enabled tools were involved.",
+        "why_it_matters": "The incident affected a system used for military and strategic export permits."
+      },
+      {
+        "title": "Turnitin confirms student data exposed in education platform breach",
+        "published_at": "2026-11-30T21:26:26+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+        "category": "Data breach",
+        "summary": "Turnitin said threat actors gained unauthorized access to certain systems between October 1 and November 23 during a cyberattack, exposing student data.",
+        "why_it_matters": "The breach affects an education technology platform and information associated with students."
+      },
+      {
+        "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+        "published_at": "2026-11-29T15:16:42+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+        "category": "Data breach",
+        "summary": "New Balance Japan announced a third-party breach exposing 3.74 million customer records from its online store.",
+        "why_it_matters": "The large number of affected records increases potential privacy and account-security risks."
+      },
+      {
+        "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+        "published_at": "2026-12-01T07:38:25+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+        "category": "Vulnerability",
+        "summary": "Researchers showed that a crafted USB device can cause an unpatched Linux machine to run an attacker's command as root without login, mounting, or clicking.",
+        "why_it_matters": "The attack occurs when the USB device is plugged in, before user authentication."
+      },
+      {
+        "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+        "published_at": "2026-11-30T08:51:11+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+        "category": "Mobile malware",
+        "summary": "Godfather Tech is an Android banking and cryptocurrency malware offering designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.",
+        "why_it_matters": "The malware targets financial accounts and uses AI to identify victims with the most money."
+      },
+      {
+        "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+        "published_at": "2026-12-01T10:23:27+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+        "category": "Offensive security tools",
+        "summary": "Controlled laboratory tests found that ARTEX, an autonomous AI penetration-testing tool used by criminals, could be made to run planted code on systems it was scanning.",
+        "why_it_matters": "An offensive tool may expose targets to additional risk when it executes code during scanning."
+      }
+    ],
+    "generated_at": "2026-12-01T13:00:04.140659+00:00",
+    "window_start": "2026-11-29T13:00:04.140659+00:00",
+    "window_end": "2026-12-01T13:00:04.140659+00:00"
+  },
+  "tts": {
+    "text": "Here is today’s cybersecurity briefing. CISA added two actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog, affecting Rejetto HTTP File Server and TYPO3 CMS. CISA also warned that agentic offensive frameworks, meaning artificial intelligence systems that automate attack tasks, are helping criminals move faster and target more organizations. Separately, attackers are exploiting a critical flaw in the WP Rocket WordPress plugin that can allow remote code execution. The easyDNS breach exposed customer information, AWS keys, and password hashes, with misuse of some keys reported. An AI-powered campaign called React2Keys stole more than fifty thousand credentials from four hundred organizations. Canada also reported a breach of its military export permit system during suspected AI-assisted activity. Other major developments include student data exposure at Turnitin and a breach affecting 3.74 million New Balance Japan customer records. Linux users should also note USB2Shell, a flaw that can grant root access through a crafted USB device. Finally, Godfather Tech Android malware is targeting hundreds of financial institutions. Prioritize patching, credential rotation, and investigation of exposed systems."
+  }
+}
