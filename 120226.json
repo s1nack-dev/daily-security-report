@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing: Critical Exploits, AI-Assisted Attacks, and Supply-Chain Risk",
+    "overview": {
+      "executive_summary": "Today’s most consequential developments include active exploitation of critical software flaws, breaches involving sensitive credentials, and increasingly capable AI-assisted attacks. Healthcare, government, industrial, cloud, and developer environments are all represented.",
+      "sections": [
+        {
+          "heading": "Rejetto HFS exploitation",
+          "what_happened": "Hackers are actively exploiting a critical Rejetto HTTP File Server flaw, prompting CISA to order federal agencies to patch it.",
+          "why_it_matters": "The vulnerability is being exploited in attacks and affects systems used for file serving.",
+          "recommended_attention": "Prioritize patching and review exposed HFS deployments."
+        },
+        {
+          "heading": "Nextgen Healthcare Mirth Connect",
+          "what_happened": "CISA reported vulnerabilities that can enable arbitrary scripts, credential theft, and server impersonation, including risks tied to default credentials and exposed API ports.",
+          "why_it_matters": "The affected technology supports healthcare environments, and the listed CVSS score is 9.8.",
+          "recommended_attention": "Change default credentials, restrict API exposure, and apply available fixes."
+        },
+        {
+          "heading": "OFFIS DCMTK",
+          "what_happened": "CISA reported flaws allowing unauthenticated attackers to delete stored objects and replace them with different objects.",
+          "why_it_matters": "The issue can affect the integrity and availability of medical imaging data and carries a 9.1 CVSS score.",
+          "recommended_attention": "Apply the available fix and protect affected DICOM deployments."
+        },
+        {
+          "heading": "WAGO OS Linux",
+          "what_happened": "CISA reported that a low-privileged remote attacker could inject shell commands or modify root-owned PROFIBUS parameters on affected WAGO devices.",
+          "why_it_matters": "The affected products include industrial controllers and other operational technology devices.",
+          "recommended_attention": "Update affected systems and review remote access and device configuration controls."
+        },
+        {
+          "heading": "WP Rocket exploitation",
+          "what_happened": "Attackers are actively exploiting a critical, unauthenticated remote-code-execution flaw in the WP Rocket WordPress plugin.",
+          "why_it_matters": "The flaw has a 9.8 CVSS score and affects versions before 3.24.2.",
+          "recommended_attention": "Update the plugin immediately and investigate signs of compromise."
+        },
+        {
+          "heading": "Docker Sandboxes API-key exposure",
+          "what_happened": "A Docker Sandboxes flaw allowed malicious updates to third-party AI agent kits to steal developers’ Anthropic, OpenAI, or GitHub API keys after a prior approval.",
+          "why_it_matters": "The issue undermines an isolation feature designed to protect precisely these credentials.",
+          "recommended_attention": "Review installed agent kits, update affected tooling, and rotate exposed keys."
+        },
+        {
+          "heading": "Canada export permit system breach",
+          "what_happened": "Canada took its New Export Controls Online system offline after hackers breached it during suspected AI-assisted activity on federal networks.",
+          "why_it_matters": "The system handles military and strategic export permits, making the incident significant for government operations.",
+          "recommended_attention": "Treat AI-assisted intrusion activity as an active defensive concern and review comparable systems."
+        },
+        {
+          "heading": "AI-assisted ISP intrusion",
+          "what_happened": "Microsoft described a rapid intrusion at an internet service provider in which attackers placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes.",
+          "why_it_matters": "The incident demonstrates how AI-assisted operations can accelerate familiar attack techniques.",
+          "recommended_attention": "Strengthen detection for rapid lateral movement, shell deployment, and credential changes."
+        },
+        {
+          "heading": "UEFI Secure Boot bypass",
+          "what_happened": "Google and Anthropic reported an 18-year-old flaw in EDK II network-boot code that can allow code execution before the operating system loads.",
+          "why_it_matters": "The issue can undermine protections intended to establish trust during system startup.",
+          "recommended_attention": "Track vendor guidance and prioritize firmware and boot-component remediation."
+        },
+        {
+          "heading": "USB2Shell Linux kernel flaw",
+          "what_happened": "Researchers showed that a crafted USB device could make an unpatched Linux machine run an attacker’s command as root without login or user interaction.",
+          "why_it_matters": "Physical access to a USB port may be enough to obtain complete system control.",
+          "recommended_attention": "Apply kernel fixes and restrict untrusted USB devices."
+        },
+        {
+          "heading": "easyDNS breach",
+          "what_happened": "A breach at easyDNS exposed customer-stored AWS keys, contact data, and easyMail password hashes; misuse of stored keys was reported.",
+          "why_it_matters": "Cloud credentials can provide direct access to customer environments and services.",
+          "recommended_attention": "Rotate stored AWS keys, review activity, and reset affected credentials."
+        },
+        {
+          "heading": "HPE Networking Central On-Premises",
+          "what_happened": "HPE released updates for 21 vulnerabilities in its Networking Central On-Premises platform, including two maximum-severity hardcoded-credential flaws.",
+          "why_it_matters": "Hardcoded credentials in a network-management platform can create broad administrative exposure.",
+          "recommended_attention": "Apply HPE’s security updates and review access to the management platform."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+        "published_at": "2026-12-01T13:08:08+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+        "category": "Active exploitation",
+        "summary": "Hackers are exploiting a critical Rejetto HTTP File Server flaw, and CISA ordered federal agencies to patch it.",
+        "why_it_matters": "Active exploitation makes this an urgent defensive priority."
+      },
+      {
+        "title": "Nextgen Healthcare Mirth Connect",
+        "published_at": "2026-12-01T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+        "category": "Healthcare security",
+        "summary": "CISA reported vulnerabilities enabling arbitrary scripts, credential theft, and server impersonation, including risks involving default credentials and exposed API ports.",
+        "why_it_matters": "The affected healthcare technology has a listed CVSS score of 9.8."
+      },
+      {
+        "title": "OFFIS DCMTK (DICOM Toolkit)",
+        "published_at": "2026-12-01T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+        "category": "Medical technology security",
+        "summary": "Unauthenticated attackers could delete stored objects from a read-only area and replace them with different objects.",
+        "why_it_matters": "The flaw threatens medical data integrity and availability and carries a 9.1 CVSS score."
+      },
+      {
+        "title": "WAGO OS Linux",
+        "published_at": "2026-12-01T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+        "category": "Industrial control security",
+        "summary": "A low-privileged remote attacker could inject shell commands or modify root-owned PROFIBUS parameters on affected WAGO devices.",
+        "why_it_matters": "The affected products include industrial controllers used in operational technology environments."
+      },
+      {
+        "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+        "published_at": "2026-12-01T06:20:22+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+        "category": "Active exploitation",
+        "summary": "Threat actors are actively exploiting a critical WP Rocket flaw affecting versions before 3.24.2.",
+        "why_it_matters": "The vulnerability enables unauthenticated remote code execution and has a 9.8 CVSS score."
+      },
+      {
+        "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+        "published_at": "2026-12-01T15:40:23+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+        "category": "Developer security",
+        "summary": "Malicious updates to third-party AI agent kits could steal Anthropic, OpenAI, or GitHub API keys after a developer’s earlier approval.",
+        "why_it_matters": "The vulnerability defeats a security boundary intended to keep sensitive credentials away from AI agents."
+      },
+      {
+        "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+        "published_at": "2026-12-01T06:26:48+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+        "category": "Government breach",
+        "summary": "Canada took its New Export Controls Online system offline after a breach during suspected AI-enabled activity on federal networks.",
+        "why_it_matters": "The system handles military and strategic export permits."
+      },
+      {
+        "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+        "published_at": "2026-12-02T06:22:12+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+        "category": "AI-assisted attacks",
+        "summary": "Microsoft described an intrusion in which attackers placed PHP shells on three peer servers within 13 minutes while repeatedly adapting credentials, tools, and routes.",
+        "why_it_matters": "The incident shows how AI-assisted operations can accelerate established intrusion techniques."
+      },
+      {
+        "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+        "published_at": "2026-12-01T16:31:45+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+        "category": "Firmware security",
+        "summary": "A flaw in EDK II network-boot code can allow an attacker to run code before the operating system loads.",
+        "why_it_matters": "The issue can undermine startup trust protections and bypass Secure Boot defenses."
+      },
+      {
+        "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+        "published_at": "2026-12-01T07:38:25+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+        "category": "Endpoint security",
+        "summary": "A crafted USB device could make an unpatched Linux machine execute an attacker’s command as root without login or user interaction.",
+        "why_it_matters": "Physical access to a USB port may be sufficient for complete system compromise."
+      },
+      {
+        "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+        "published_at": "2026-11-30T16:02:56+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "category": "Cloud credential breach",
+        "summary": "A breach exposed customer-stored AWS keys, contact data, and easyMail password hashes, with unauthorized use of stored keys reported.",
+        "why_it_matters": "Compromised cloud keys can provide access to customer environments and services."
+      },
+      {
+        "title": "HPE warns of hardcoded credentials in Networking COP platform",
+        "published_at": "2026-12-02T11:31:04+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+        "category": "Network security",
+        "summary": "HPE released updates for 21 vulnerabilities in its Networking Central On-Premises platform, including two maximum-severity hardcoded-credential flaws.",
+        "why_it_matters": "Network-management platforms with hardcoded credentials can expose broad administrative access."
+      }
+    ],
+    "generated_at": "2026-12-02T13:00:04.063368+00:00",
+    "window_start": "2026-11-30T13:00:04.063368+00:00",
+    "window_end": "2026-12-02T13:00:04.063368+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity briefing. CISA, the Cybersecurity and Infrastructure Security Agency, has ordered federal agencies to patch a critical Rejetto HTTP File Server flaw that hackers are actively exploiting. Healthcare systems also face serious risks: Mirth Connect vulnerabilities can enable scripts, credential theft, and server impersonation, while flaws in the OFFIS DICOM Toolkit could let unauthenticated attackers delete or replace medical objects. In industrial environments, WAGO devices may allow remote command injection or changes to PROFIBUS settings. WordPress users should urgently update the WP Rocket plugin, where attackers are targeting a critical remote-code-execution flaw. AI-related risks are accelerating too. A Docker Sandboxes flaw could expose developer API keys through malicious agent-kit updates, and Microsoft described an artificial-intelligence-assisted attack that compromised three internet service provider servers in just 13 minutes. Canada also took its export permit system offline after a suspected AI-assisted breach. Finally, watch for firmware and endpoint threats: a UEFI flaw can bypass Secure Boot, while USB2Shell can give root access through a crafted USB device. Rotate exposed cloud keys and prioritize patching today."
+  }
+}
