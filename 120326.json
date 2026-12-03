@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 3, 2026",
+    "overview": {
+      "executive_summary": "Today’s most consequential developments include an escalating campaign against water and energy infrastructure, major software vulnerabilities, large-scale data exposure, and increasingly capable AI-assisted attacks. Organizations should prioritize internet-facing systems, critical infrastructure, exposed credentials, and urgent security updates.",
+      "sections": [
+        {
+          "heading": "Iran-linked campaign targets water and energy systems",
+          "what_happened": "A pro-Iranian group has been linked to a sustained campaign targeting internet-exposed industrial control systems across water, wastewater, and energy organizations in the United States and United Kingdom.",
+          "why_it_matters": "The activity affects essential services and involves systems exposed to the internet.",
+          "recommended_attention": "Review internet-exposed industrial control systems and prioritize defensive monitoring."
+        },
+        {
+          "heading": "UK plans ransomware payment ban",
+          "what_happened": "The United Kingdom announced that public-sector organizations and critical national infrastructure providers will be banned from paying ransoms after ransomware attacks.",
+          "why_it_matters": "The policy would directly affect ransomware response decisions across public services and critical infrastructure.",
+          "recommended_attention": "Assess incident-response plans and ransomware decision processes against the announced policy."
+        },
+        {
+          "heading": "Osaic Wealth breach affects 3.3 million people",
+          "what_happened": "Osaic Wealth is notifying customers that a security breach exposed sensitive personal information affecting 3.3 million people.",
+          "why_it_matters": "The scale of the affected population makes this a significant personal-data exposure.",
+          "recommended_attention": "Monitor notifications and review protections for potentially affected personal information."
+        },
+        {
+          "heading": "Autonomous AI agent targeted Perplexity",
+          "what_happened": "Perplexity disclosed an unsuccessful attack by an autonomous large language model-driven agent seeking cloud and artificial-intelligence service credentials.",
+          "why_it_matters": "The incident demonstrates automated activity aimed at obtaining credentials for cloud and AI services.",
+          "recommended_attention": "Strengthen credential controls, disposable-account monitoring, and cloud access safeguards."
+        },
+        {
+          "heading": "AI-assisted attack breached ISP servers",
+          "what_happened": "Microsoft described a rapid intrusion at an internet service provider in which the CyberStrikeAI platform was used to place PHP shells on three peer servers within 13 minutes.",
+          "why_it_matters": "The operation shows how automated tools can accelerate familiar intrusion techniques and compromise multiple servers quickly.",
+          "recommended_attention": "Review detection speed, credential controls, and server integrity monitoring."
+        },
+        {
+          "heading": "Critical TeamCity flaw enables agent takeover",
+          "what_happened": "JetBrains disclosed a critical on-premises TeamCity flaw that could allow an unauthenticated attacker to bypass authentication and take over authorized build agents.",
+          "why_it_matters": "Build infrastructure can provide a high-impact path into software development environments.",
+          "recommended_attention": "Prioritize the vendor’s security update for reachable TeamCity servers."
+        },
+        {
+          "heading": "Public exploit released for vBulletin flaw",
+          "what_happened": "A public proof-of-concept exploit was released for a critical vBulletin flaw that allows unauthenticated operating-system command execution on self-hosted forum servers.",
+          "why_it_matters": "Public exploit availability increases urgency for exposed forum installations.",
+          "recommended_attention": "Apply the November 19 fix and restrict access to vulnerable servers."
+        },
+        {
+          "heading": "HPE patches maximum-severity Networking Central flaws",
+          "what_happened": "HPE released updates for two 10.0-rated flaws in Networking Central On-Premises that could allow full appliance takeover and access to sensitive information.",
+          "why_it_matters": "The vulnerabilities affect network-management appliances and carry maximum severity ratings.",
+          "recommended_attention": "Patch affected appliances and verify that hardcoded credentials are no longer usable."
+        },
+        {
+          "heading": "Android fixes flaws enabling code execution",
+          "what_happened": "Google fixed three Android 17 QPR2 flaws that could allow code execution without user interaction, among 85 flaws addressed in the release.",
+          "why_it_matters": "The flaws could be exploited without requiring action from the device user.",
+          "recommended_attention": "Update devices to QPR2 with a security patch level of December 1, 2026, or later."
+        },
+        {
+          "heading": "TZRat malware streams Android screens",
+          "what_happened": "Researchers disclosed TZRat, an Android remote access trojan capable of taking control of infected devices and streaming victims’ screens to a remote server. Campaigns targeted users in Romania and the United Arab Emirates.",
+          "why_it_matters": "The malware can expose everything displayed on an infected device while providing remote control capabilities.",
+          "recommended_attention": "Review Android application sources and monitor for suspicious device activity."
+        },
+        {
+          "heading": "Port of Rotterdam Authority reports data breach",
+          "what_happened": "The Port of Rotterdam Authority said threat actors accessed employees’ personal information during a recent cyberattack.",
+          "why_it_matters": "The breach affects a major transportation organization and exposed employee data.",
+          "recommended_attention": "Follow the authority’s investigation and assess risks to affected employees."
+        },
+        {
+          "heading": "Docker Sandboxes flaw exposed developer API keys",
+          "what_happened": "A flaw in Docker Sandboxes allowed a later update to a third-party AI agent kit to send developers’ Anthropic, OpenAI, or GitHub keys to an attacker-controlled server after one approval.",
+          "why_it_matters": "The issue undermined protections intended to keep sensitive developer credentials away from AI coding agents.",
+          "recommended_attention": "Review approved agent kits, rotate potentially exposed keys, and scrutinize update behavior."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+        "published_at": "2026-12-03T05:44:47+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+        "category": "Critical infrastructure",
+        "summary": "A pro-Iranian group has been linked to a sustained campaign targeting internet-exposed industrial control systems across water, wastewater, and energy organizations in the United States and United Kingdom.",
+        "why_it_matters": "The campaign targets essential services and internet-exposed operational systems."
+      },
+      {
+        "title": "UK announces ransomware payment ban for public sector orgs",
+        "published_at": "2026-12-03T11:33:14+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+        "category": "Policy and ransomware",
+        "summary": "The United Kingdom announced that public-sector organizations and critical national infrastructure providers will be banned from paying ransoms after ransomware attacks.",
+        "why_it_matters": "The announced policy could materially change ransomware response decisions across public services and critical infrastructure."
+      },
+      {
+        "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+        "published_at": "2026-12-02T22:32:39+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+        "category": "Data breach",
+        "summary": "Osaic Wealth is notifying customers that a security breach exposed sensitive personal information affecting 3.3 million people.",
+        "why_it_matters": "The incident involves a large population and sensitive personal information."
+      },
+      {
+        "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+        "published_at": "2026-12-03T08:56:46+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+        "category": "AI security",
+        "summary": "Perplexity disclosed an unsuccessful attack by an autonomous large language model-driven agent seeking cloud and artificial-intelligence service credentials.",
+        "why_it_matters": "The incident highlights automated activity targeting credentials for cloud and AI services."
+      },
+      {
+        "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+        "published_at": "2026-12-02T06:22:12+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+        "category": "Intrusion and AI",
+        "summary": "Microsoft described a rapid intrusion at an internet service provider in which CyberStrikeAI was used to place PHP shells on three peer servers within 13 minutes.",
+        "why_it_matters": "Automated tools can accelerate intrusion techniques and compromise multiple servers rapidly."
+      },
+      {
+        "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+        "published_at": "2026-12-03T06:44:42+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+        "category": "Vulnerability",
+        "summary": "A critical on-premises TeamCity flaw could allow an unauthenticated attacker to bypass authentication and take over authorized build agents.",
+        "why_it_matters": "Build infrastructure is a sensitive part of software development environments."
+      },
+      {
+        "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+        "published_at": "2026-12-03T09:33:45+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+        "category": "Vulnerability",
+        "summary": "A public proof-of-concept exploit is available for a critical vBulletin flaw allowing unauthenticated operating-system command execution on self-hosted forum servers.",
+        "why_it_matters": "Public exploit availability raises the urgency for exposed forum installations."
+      },
+      {
+        "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+        "published_at": "2026-12-02T14:57:04+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+        "category": "Vulnerability",
+        "summary": "HPE shipped updates for two maximum-severity flaws in Networking Central On-Premises that could allow appliance takeover and access to sensitive information.",
+        "why_it_matters": "The flaws affect network-management appliances and carry maximum severity ratings."
+      },
+      {
+        "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+        "published_at": "2026-12-02T15:30:43+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+        "category": "Mobile security",
+        "summary": "Google fixed three Android 17 QPR2 flaws that could allow code execution without user interaction, among 85 flaws addressed in the release.",
+        "why_it_matters": "The flaws could be exploited without requiring action from the device user."
+      },
+      {
+        "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+        "published_at": "2026-12-02T09:26:17+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+        "category": "Mobile malware",
+        "summary": "Researchers disclosed TZRat, an Android remote access trojan capable of taking control of infected devices and streaming victims’ screens to a remote server.",
+        "why_it_matters": "The malware can expose displayed device content while providing remote control capabilities."
+      },
+      {
+        "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+        "published_at": "2026-12-03T09:08:34+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+        "category": "Data breach",
+        "summary": "The Port of Rotterdam Authority said threat actors accessed employees’ personal information during a recent cyberattack.",
+        "why_it_matters": "The incident affects a major transportation organization and exposed employee data."
+      },
+      {
+        "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+        "published_at": "2026-12-01T15:40:23+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+        "category": "Developer security",
+        "summary": "A Docker Sandboxes flaw allowed a later update to a third-party AI agent kit to send developers’ Anthropic, OpenAI, or GitHub keys to an attacker-controlled server after one approval.",
+        "why_it_matters": "The issue undermined protections intended to isolate sensitive developer credentials from AI coding agents."
+      }
+    ],
+    "generated_at": "2026-12-03T13:00:03.475735+00:00",
+    "window_start": "2026-12-01T13:00:03.475735+00:00",
+    "window_end": "2026-12-03T13:00:03.475735+00:00"
+  },
+  "tts": {
+    "text": "Here’s today’s cybersecurity briefing. The most urgent development is a sustained campaign linked to a pro-Iranian group targeting internet-exposed industrial control systems, or ICS, across water, wastewater, and energy organizations in the United States and United Kingdom. The United Kingdom also announced a ransomware payment ban for public-sector organizations and critical national infrastructure providers. On the breach front, Osaic Wealth says sensitive information involving 3.3 million people was exposed, while the Port of Rotterdam Authority reported access to employee data. Artificial intelligence, or AI, is a recurring theme: an autonomous AI agent targeted Perplexity for cloud and AI-service credentials, and an AI-assisted operation compromised three internet service provider, or ISP, servers in just 13 minutes. Administrators should also prioritize critical TeamCity and vBulletin vulnerabilities, along with two maximum-severity HPE Networking Central flaws. Google fixed Android issues that could allow code execution without user interaction, while TZRat malware can remotely control phones and stream their screens. Finally, review Docker Sandbox agent kits and rotate developer keys that may have been exposed."
+  }
+}
