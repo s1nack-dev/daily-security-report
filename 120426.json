@@ -1,0 +1,168 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing: Active Exploitation, AI-Driven Attacks, and Major Data Exposure",
+    "overview": {
+      "executive_summary": "The most consequential developments include active exploitation of Acronis and Veeam vulnerabilities, large-scale data breaches, phishing campaigns affecting hundreds of Microsoft Entra tenants, and emerging risks involving artificial intelligence, industrial systems, and software supply chains.",
+      "sections": [
+        {
+          "heading": "Acronis vulnerability added to CISA catalog",
+          "what_happened": "CISA added CVE-2026-87887, an Acronis Backup incorrect authorization vulnerability, to its Known Exploited Vulnerabilities catalog after evidence of active exploitation.",
+          "why_it_matters": "The flaw affects backup infrastructure and is being exploited in the wild.",
+          "recommended_attention": "Organizations using the affected Acronis Backup extensions should apply the available hotfixes and assess for compromise."
+        },
+        {
+          "heading": "Veeam vulnerabilities actively exploited",
+          "what_happened": "Two critical Veeam vulnerabilities patched in August are now being actively exploited, according to the Canadian Centre for Cyber Security.",
+          "why_it_matters": "Organizations that have not applied the August fixes may face attacks against widely used backup infrastructure.",
+          "recommended_attention": "Verify patch status and review exposed Veeam systems for suspicious activity."
+        },
+        {
+          "heading": "Woolworths reports major customer data breach",
+          "what_happened": "Woolworths Group disclosed that attackers accessed a customer database containing personal information for up to 14 million Australians.",
+          "why_it_matters": "The scale of the exposed personal information creates significant risk for affected customers.",
+          "recommended_attention": "Affected organizations should investigate the intrusion, notify impacted individuals as required, and monitor for follow-on abuse."
+        },
+        {
+          "heading": "DoorDash discloses AI-powered cyberattack",
+          "what_happened": "DoorDash said threat actors used automated artificial intelligence tools to breach company systems and steal customer information.",
+          "why_it_matters": "The incident illustrates how automated AI tools can be used to accelerate real-world intrusions and data theft.",
+          "recommended_attention": "Review defenses against automated attacks and investigate exposed customer information."
+        },
+        {
+          "heading": "Device-code phishing reaches 305 Entra tenants",
+          "what_happened": "An ongoing device-code phishing campaign registered more than 400 rogue Windows devices across 305 Microsoft Entra ID environments.",
+          "why_it_matters": "The campaign demonstrates a scalable way to establish persistent access across multiple organizations.",
+          "recommended_attention": "Review device registrations, authentication logs, and suspicious device-code sign-ins."
+        },
+        {
+          "heading": "Microsoft 365 Copilot zero-click attacks enable data theft",
+          "what_happened": "Three attacks called ReLeak bypassed prompt-injection protections in Microsoft 365 Copilot and could extract confidential information from internal emails without target interaction.",
+          "why_it_matters": "The attacks raise the risk that AI assistants could expose sensitive enterprise data without a user clicking or responding.",
+          "recommended_attention": "Assess Copilot data access, prompt-injection defenses, and controls around sensitive internal content."
+        },
+        {
+          "heading": "GitHub history exposes espionage commands",
+          "what_happened": "Analysis of GitHub commit history revealed 80,409 espionage commands linked to Operation ShadowCloud, a campaign targeting government sectors in Asia and Africa using backdoors.",
+          "why_it_matters": "The activity shows how public code-hosting history can expose the scale and methods of a prolonged cyber-espionage campaign.",
+          "recommended_attention": "Review public repositories and commit histories for exposed command-and-control information or sensitive operational data."
+        },
+        {
+          "heading": "CODESYS flaw threatens industrial controllers",
+          "what_happened": "A critical CODESYS Control flaw allows attackers with network access to run code on affected programmable logic controllers without a password or user action.",
+          "why_it_matters": "Compromise of industrial controllers can affect systems used to program and manage operational technology.",
+          "recommended_attention": "Identify exposed CODESYS services, apply fixed versions where available, and restrict network access."
+        },
+        {
+          "heading": "Malicious PyPI packages use dependency-based payload unlocking",
+          "what_happened": "Eight malicious Python Package Index packages used a technique called DevGating, unlocking hidden malware based on the victim's Python dependencies.",
+          "why_it_matters": "The technique can evade analysis and selectively target development environments.",
+          "recommended_attention": "Audit dependencies, remove affected packages, and monitor build systems for unusual payload behavior."
+        },
+        {
+          "heading": "Iran-linked group targets water and energy systems",
+          "what_happened": "A pro-Iranian group was linked to a sustained campaign targeting internet-exposed industrial control systems across water, wastewater, and energy organizations in the United States and the United Kingdom.",
+          "why_it_matters": "The campaign focuses on critical infrastructure and exposed operational technology systems.",
+          "recommended_attention": "Remove unnecessary internet exposure, strengthen access controls, and monitor industrial control environments for intrusion attempts."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+        "published_at": "2026-12-03T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "category": "Vulnerability and exploitation",
+        "summary": "CISA added CVE-2026-87887, an Acronis Backup incorrect authorization vulnerability, to its Known Exploited Vulnerabilities catalog after evidence of active exploitation.",
+        "why_it_matters": "The flaw affects backup infrastructure and is being exploited in the wild."
+      },
+      {
+        "title": "Hackers now exploiting critical Veeam flaws patched in August",
+        "published_at": "2026-12-04T10:50:25+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+        "category": "Vulnerability and exploitation",
+        "summary": "Two critical Veeam vulnerabilities patched in August are now being actively exploited, according to the Canadian Centre for Cyber Security.",
+        "why_it_matters": "Unpatched Veeam systems may face attacks against widely used backup infrastructure."
+      },
+      {
+        "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+        "published_at": "2026-12-04T08:38:40+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+        "category": "Data breach",
+        "summary": "Woolworths Group disclosed that attackers accessed a customer database containing personal information for up to 14 million Australians.",
+        "why_it_matters": "The scale of the exposed personal information creates significant risk for affected customers."
+      },
+      {
+        "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+        "published_at": "2026-12-04T01:08:48+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+        "category": "Data breach",
+        "summary": "DoorDash said threat actors used automated AI tools to breach company systems and steal customer information.",
+        "why_it_matters": "The incident illustrates how automated AI tools can accelerate real-world intrusions and data theft."
+      },
+      {
+        "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+        "published_at": "2026-12-03T14:14:17+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+        "category": "Phishing and identity",
+        "summary": "An ongoing device-code phishing campaign registered more than 400 rogue Windows devices across 305 Microsoft Entra ID environments.",
+        "why_it_matters": "The campaign demonstrates a scalable way to establish persistent access across multiple organizations."
+      },
+      {
+        "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+        "published_at": "2026-12-03T13:30:00+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+        "category": "Artificial intelligence security",
+        "summary": "Three attacks called ReLeak bypassed prompt-injection protections in Microsoft 365 Copilot and could extract confidential information from internal emails without target interaction.",
+        "why_it_matters": "AI assistants could expose sensitive enterprise data without a user clicking or responding."
+      },
+      {
+        "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+        "published_at": "2026-12-04T12:02:04+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+        "category": "Cyber espionage",
+        "summary": "Analysis of GitHub commit history revealed 80,409 espionage commands linked to Operation ShadowCloud, a campaign targeting government sectors in Asia and Africa using backdoors.",
+        "why_it_matters": "Public code-hosting history can expose the scale and methods of a prolonged cyber-espionage campaign."
+      },
+      {
+        "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+        "published_at": "2026-12-03T17:43:10+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+        "category": "Industrial control systems",
+        "summary": "A critical CODESYS Control flaw allows attackers with network access to run code on affected programmable logic controllers without a password or user action.",
+        "why_it_matters": "Compromise of industrial controllers can affect systems used to program and manage operational technology."
+      },
+      {
+        "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+        "published_at": "2026-12-03T17:24:41+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+        "category": "Supply-chain security",
+        "summary": "Eight malicious Python Package Index packages used a technique called DevGating, unlocking hidden malware based on the victim's Python dependencies.",
+        "why_it_matters": "The technique can evade analysis and selectively target development environments."
+      },
+      {
+        "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+        "published_at": "2026-12-03T05:44:47+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+        "category": "Critical infrastructure",
+        "summary": "A pro-Iranian group was linked to a sustained campaign targeting internet-exposed industrial control systems across water, wastewater, and energy organizations in the United States and the United Kingdom.",
+        "why_it_matters": "The campaign focuses on critical infrastructure and exposed operational technology systems."
+      }
+    ],
+    "generated_at": "2026-12-04T13:00:03.359228+00:00",
+    "window_start": "2026-12-02T13:00:03.359228+00:00",
+    "window_end": "2026-12-04T13:00:03.359228+00:00"
+  },
+  "tts": {
+    "text": "Here is your cybersecurity briefing. CISA added an Acronis Backup vulnerability to its Known Exploited Vulnerabilities, or KEV, catalog after evidence of active attacks. Two critical Veeam flaws patched in August are also now being exploited. Woolworths disclosed a breach affecting personal information for up to 14 million Australians, while DoorDash reported a breach involving automated artificial intelligence tools. In identity security, a device-code phishing campaign registered more than 400 rogue Windows devices across 305 Microsoft Entra environments. Microsoft 365 Copilot was also affected by zero-click attacks that could extract confidential email data without user interaction. Elsewhere, GitHub history exposed more than 80,000 espionage commands tied to Operation ShadowCloud. A critical CODESYS flaw could let attackers run code on industrial controllers without a password. Eight malicious Python Package Index, or PyPI, packages used victims' dependencies to unlock hidden malware. Finally, an Iran-linked group targeted internet-exposed industrial control systems in water, wastewater, and energy organizations in the United States and United Kingdom."
+  }
+}
