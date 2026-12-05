@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 5, 2026",
+    "overview": {
+      "executive_summary": "Active exploitation, software supply-chain compromise, large-scale data exposure, and emerging AI-enabled threats dominate this briefing. Several vulnerabilities affect widely used infrastructure, while major incidents at Woolworths and DoorDash highlight continuing risks to customer data.",
+      "sections": [
+        {
+          "heading": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA added three vulnerabilities affecting Ping Identity PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities Catalog, citing active exploitation.",
+          "why_it_matters": "The affected products support identity management and application programming interfaces, and CISA identifies these vulnerabilities as significant risks to federal enterprises.",
+          "recommended_attention": "Prioritize remediation and assess publicly exposed systems."
+        },
+        {
+          "heading": "G.SKILL Website Hacked to Distribute Malware in Software Downloads",
+          "what_happened": "Attackers modified software download links on G.SKILL’s official website to distribute a Windows backdoor.",
+          "why_it_matters": "Compromising an official vendor website can turn trusted downloads into a malware delivery channel.",
+          "recommended_attention": "Verify downloaded installers and review recent software deployments from G.SKILL."
+        },
+        {
+          "heading": "Critical JetBrains TeamCity Flaw Exploited to Hijack Build Agents",
+          "what_happened": "Hackers are exploiting CVE-2026-136858 in JetBrains TeamCity On-Premises to hijack build agents.",
+          "why_it_matters": "Build infrastructure can provide attackers with access to development and software delivery environments.",
+          "recommended_attention": "Identify exposed TeamCity systems and apply available fixes or mitigations."
+        },
+        {
+          "heading": "Google Chrome to Distrust P-256 CA Keys in March 2027",
+          "what_happened": "Google plans for Chrome to stop trusting website certificate chains relying on Certificate Authority keys using ECDSA P-256 starting March 15, 2027.",
+          "why_it_matters": "Affected websites could display a full-page warning instead of loading normally.",
+          "recommended_attention": "Inventory certificate chains and plan migration before the deadline."
+        },
+        {
+          "heading": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+          "what_happened": "The Canadian Centre for Cyber Security warned that patched Veeam flaws are being actively exploited, while vulnerabilities in OpenEMR were exploited within 24 hours of public disclosure.",
+          "why_it_matters": "The incidents demonstrate rapid exploitation across backup infrastructure and healthcare software.",
+          "recommended_attention": "Patch affected Veeam and OpenEMR deployments and monitor for compromise."
+        },
+        {
+          "heading": "Woolworths Discloses Data Breach Affecting Up to 14 Million Australians",
+          "what_happened": "Woolworths Group said attackers accessed a customer database containing personal information for up to 14 million Australians.",
+          "why_it_matters": "The scale of the exposed customer data creates substantial privacy and identity-related risks.",
+          "recommended_attention": "Follow Woolworths’ incident guidance and watch for related account or fraud activity."
+        },
+        {
+          "heading": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+          "what_happened": "CISA added CVE-2026-87887, affecting Acronis Backup extensions for cPanel, WebHost Manager, and Plesk for Linux, to its Known Exploited Vulnerabilities Catalog.",
+          "why_it_matters": "Backup and hosting management systems are high-value targets, and the flaw is under active exploitation.",
+          "recommended_attention": "Apply Acronis hotfixes and inspect exposed hosting environments."
+        },
+        {
+          "heading": "DoorDash Discloses Data Breach Caused by AI-Powered Cyberattack",
+          "what_happened": "DoorDash said threat actors used automated artificial intelligence tools to breach company systems and steal customer information.",
+          "why_it_matters": "The incident shows how automated AI tooling is being used in attacks against customer-facing services.",
+          "recommended_attention": "Review affected accounts and strengthen monitoring for automated intrusion activity."
+        },
+        {
+          "heading": "Commercial iPhone Spyware UltraMob Went Undetected on Apple’s App Store for Six Months",
+          "what_happened": "A spyware app called UltraMob, distributed under the name MySupport, remained on Apple’s App Store for six months and targeted iPhone users in Italy.",
+          "why_it_matters": "The case highlights the risk that surveillance software can evade app-store review processes.",
+          "recommended_attention": "Review unfamiliar support apps and investigate devices with unexpected surveillance indicators."
+        },
+        {
+          "heading": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+          "what_happened": "Researchers identified a previously undocumented EAGERBEE plugin called HiveMind, used since 2024 against Russian and Belarusian entities and supporting more than 50 commands.",
+          "why_it_matters": "The plugin expands the capabilities of a backdoor used in targeted attacks against organizations.",
+          "recommended_attention": "Monitor for EAGERBEE and HiveMind indicators in relevant environments."
+        },
+        {
+          "heading": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+          "what_happened": "A flaw in CODESYS Control allows attackers with network access to run code on programmable logic controllers without a password or user action.",
+          "why_it_matters": "Compromise of industrial controllers can affect operational technology environments and connected processes.",
+          "recommended_attention": "Identify affected products, restrict network access, and apply fixed versions where available."
+        },
+        {
+          "heading": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+          "what_happened": "An active campaign used eight malicious Python Package Index packages and a technique called DevGating to use victims’ Python dependencies as a key for unlocking malware.",
+          "why_it_matters": "The technique can help malicious packages evade detection while targeting software development environments.",
+          "recommended_attention": "Audit dependencies, remove affected packages, and monitor build systems for unexpected payloads."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "published_at": "2026-12-04T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "category": "Active exploitation",
+        "summary": "CISA added three vulnerabilities affecting Ping Identity PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities Catalog, citing active exploitation.",
+        "why_it_matters": "The affected products support identity management and application programming interfaces, and CISA identifies these vulnerabilities as significant risks to federal enterprises."
+      },
+      {
+        "title": "G.SKILL website hacked to distribute malware in software downloads",
+        "published_at": "2026-12-04T21:56:42+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "category": "Supply-chain compromise",
+        "summary": "Attackers modified software download links on G.SKILL’s official website to distribute a Windows backdoor.",
+        "why_it_matters": "Compromising an official vendor website can turn trusted downloads into a malware delivery channel."
+      },
+      {
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "published_at": "2026-12-04T19:18:19+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "category": "Active exploitation",
+        "summary": "Hackers are exploiting CVE-2026-136858 in JetBrains TeamCity On-Premises to hijack build agents.",
+        "why_it_matters": "Build infrastructure can provide attackers with access to development and software delivery environments."
+      },
+      {
+        "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+        "published_at": "2026-12-05T11:17:01+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+        "category": "Web security",
+        "summary": "Google plans for Chrome to stop trusting website certificate chains relying on Certificate Authority keys using ECDSA P-256 starting March 15, 2027.",
+        "why_it_matters": "Affected websites could display a full-page warning instead of loading normally."
+      },
+      {
+        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+        "published_at": "2026-12-05T11:04:59+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "category": "Active exploitation",
+        "summary": "The Canadian Centre for Cyber Security warned that patched Veeam flaws are being actively exploited, while vulnerabilities in OpenEMR were exploited within 24 hours of public disclosure.",
+        "why_it_matters": "The incidents demonstrate rapid exploitation across backup infrastructure and healthcare software."
+      },
+      {
+        "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+        "published_at": "2026-12-04T08:38:40+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+        "category": "Data breach",
+        "summary": "Woolworths Group said attackers accessed a customer database containing personal information for up to 14 million Australians.",
+        "why_it_matters": "The scale of the exposed customer data creates substantial privacy and identity-related risks."
+      },
+      {
+        "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+        "published_at": "2026-12-04T04:19:14+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+        "category": "Active exploitation",
+        "summary": "CISA added CVE-2026-87887, affecting Acronis Backup extensions for cPanel, WebHost Manager, and Plesk for Linux, to its Known Exploited Vulnerabilities Catalog.",
+        "why_it_matters": "Backup and hosting management systems are high-value targets, and the flaw is under active exploitation."
+      },
+      {
+        "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+        "published_at": "2026-12-04T01:08:48+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+        "category": "Data breach",
+        "summary": "DoorDash said threat actors used automated artificial intelligence tools to breach company systems and steal customer information.",
+        "why_it_matters": "The incident shows how automated AI tooling is being used in attacks against customer-facing services."
+      },
+      {
+        "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple’s App Store for Six Months",
+        "published_at": "2026-12-05T05:55:22+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+        "category": "Mobile spyware",
+        "summary": "A spyware app called UltraMob, distributed under the name MySupport, remained on Apple’s App Store for six months and targeted iPhone users in Italy.",
+        "why_it_matters": "The case highlights the risk that surveillance software can evade app-store review processes."
+      },
+      {
+        "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+        "published_at": "2026-12-04T16:16:11+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+        "category": "Cyber espionage",
+        "summary": "Researchers identified a previously undocumented EAGERBEE plugin called HiveMind, used since 2024 against Russian and Belarusian entities and supporting more than 50 commands.",
+        "why_it_matters": "The plugin expands the capabilities of a backdoor used in targeted attacks against organizations."
+      },
+      {
+        "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+        "published_at": "2026-12-03T17:43:10+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+        "category": "Operational technology",
+        "summary": "A flaw in CODESYS Control allows attackers with network access to run code on programmable logic controllers without a password or user action.",
+        "why_it_matters": "Compromise of industrial controllers can affect operational technology environments and connected processes."
+      },
+      {
+        "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+        "published_at": "2026-12-03T17:24:41+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+        "category": "Software supply chain",
+        "summary": "An active campaign used eight malicious Python Package Index packages and a technique called DevGating to use victims’ Python dependencies as a key for unlocking malware.",
+        "why_it_matters": "The technique can help malicious packages evade detection while targeting software development environments."
+      }
+    ],
+    "generated_at": "2026-12-05T13:00:03.304299+00:00",
+    "window_start": "2026-12-03T13:00:03.304299+00:00",
+    "window_end": "2026-12-05T13:00:03.304299+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity briefing for December fifth, twenty twenty-six. CISA added three actively exploited vulnerabilities affecting Ping Identity’s PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities Catalog. Attackers are also targeting JetBrains TeamCity build agents and an Acronis backup plugin, making patching exposed infrastructure a priority. A major supply-chain warning comes from G.SKILL, whose website was compromised to distribute a Windows backdoor through software downloads. Google plans to stop Chrome trusting certificate chains that rely on ECDSA P-256 Certificate Authority keys in March twenty twenty-seven, so certificate inventories need attention. On the breach front, Woolworths reported access to data affecting up to fourteen million Australians, while DoorDash said automated artificial intelligence tools were used in an intrusion. Other notable threats include UltraMob spyware reaching Apple’s App Store, a powerful EAGERBEE plugin targeting Russian and Belarusian entities, a passwordless CODESYS flaw affecting industrial controllers, and eight malicious Python Package Index packages hiding malware."
+  }
+}
