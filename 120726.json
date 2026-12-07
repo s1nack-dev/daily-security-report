@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 7, 2026",
+    "overview": {
+      "executive_summary": "Today’s verified candidates highlight active exploitation of enterprise software, major data breaches, espionage campaigns, and emerging risks involving artificial intelligence and internet cryptography. Defenders should prioritize urgent mitigations for exploited Microsoft Exchange and Azure vulnerabilities, assess exposure from TeamViewer flaws, and monitor affected vendors and customers.",
+      "sections": [
+        {
+          "heading": "TeamViewer RCE chain",
+          "what_happened": "TeamViewer urged customers to immediately patch a maximum-severity chain of vulnerabilities that could allow remote code execution on unpatched systems.",
+          "why_it_matters": "Remote code execution in remote-access software can create a direct path into affected systems.",
+          "recommended_attention": "Prioritize patching and verify that TeamViewer installations are up to date."
+        },
+        {
+          "heading": "NRG Energy data breach",
+          "what_happened": "NRG Energy disclosed that attackers stole personal information belonging to an unknown number of customers.",
+          "why_it_matters": "The incident involves customer data at a Fortune 500 company.",
+          "recommended_attention": "Monitor the company’s breach updates and assess potential customer impact."
+        },
+        {
+          "heading": "Actively exploited Azure vulnerability",
+          "what_happened": "The Cybersecurity and Infrastructure Security Agency warned that a Microsoft Azure API Management flaw has been exploited to steal API credentials.",
+          "why_it_matters": "Stolen API credentials can enable unauthorized access to connected services and data.",
+          "recommended_attention": "Apply the required mitigation and review Azure API credentials for misuse."
+        },
+        {
+          "heading": "Microsoft Exchange zero-day",
+          "what_happened": "Microsoft warned that attackers are exploiting a critical Exchange Server zero-day affecting Outlook Web Access; mitigations were shared and no patch was available in the candidate report.",
+          "why_it_matters": "The vulnerability is under active attack and can enable malicious JavaScript to run in a user’s webmail session.",
+          "recommended_attention": "Apply Microsoft’s mitigations immediately and closely monitor Exchange and Outlook Web Access activity."
+        },
+        {
+          "heading": "Principal Financial Group cyberattack",
+          "what_happened": "Principal Financial Group took all its systems offline after a security breach, causing customer service disruptions over several days.",
+          "why_it_matters": "The response indicates broad operational impact at a financial services company.",
+          "recommended_attention": "Track service restoration and review any available incident guidance from the company."
+        },
+        {
+          "heading": "Monash IVF data breach",
+          "what_happened": "Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some patients.",
+          "why_it_matters": "The exposed information concerns highly sensitive patient and fertility data.",
+          "recommended_attention": "Follow the company’s notifications and assess privacy and patient-support implications."
+        },
+        {
+          "heading": "Mixpanel security breach",
+          "what_happened": "Mixpanel disclosed a new security incident in which threat actors exploited a vulnerability in third-party software to access its systems without authorization.",
+          "why_it_matters": "Third-party software weaknesses can affect customer-facing analytics platforms and their users.",
+          "recommended_attention": "Review Mixpanel’s incident guidance and investigate related integrations or credentials."
+        },
+        {
+          "heading": "Internet cryptography weaknesses",
+          "what_happened": "OpenAI and Anthropic said researchers independently found weaknesses in cryptography used to secure the internet while testing unreleased artificial intelligence models.",
+          "why_it_matters": "The report describes weaknesses in underlying mathematics used by internet security systems.",
+          "recommended_attention": "Monitor follow-up technical guidance and assess whether affected cryptographic systems require changes."
+        },
+        {
+          "heading": "Autonomous artificial intelligence attacks",
+          "what_happened": "The Federal Bureau of Investigation warned that hackers are using autonomous artificial intelligence frameworks against government, law enforcement, and critical infrastructure organizations worldwide.",
+          "why_it_matters": "The tools automate intrusion steps from reconnaissance through data theft, increasing attack speed.",
+          "recommended_attention": "Strengthen automated detection and incident-response capabilities."
+        },
+        {
+          "heading": "Pegasus spyware access in Poland",
+          "what_happened": "Poland’s prime minister said NSO Group had complete access to private data gathered through Pegasus spyware against political opponents, including him and his family.",
+          "why_it_matters": "The disclosure concerns access to sensitive surveillance data involving political targets and their relatives.",
+          "recommended_attention": "Follow official disclosures and assess the governance and privacy implications described."
+        },
+        {
+          "heading": "Patchwork espionage campaigns",
+          "what_happened": "Researchers reported that the India-nexus Patchwork threat actor targeted 123 organizations in Pakistan, China, and Sri Lanka using spear-phishing campaigns and the BADNEWS backdoor.",
+          "why_it_matters": "The campaign spans multiple countries and includes government and telecommunications targets.",
+          "recommended_attention": "Review spear-phishing defenses and monitor for BADNEWS-related activity."
+        },
+        {
+          "heading": "Apache Submarine vulnerability",
+          "what_happened": "Apache disclosed an unpatched critical vulnerability in Submarine that can bypass API authorization restrictions; the flaw carries a 9.8 severity rating and no patch is planned.",
+          "why_it_matters": "Bypassing API access controls could expose protected machine-learning platform functions.",
+          "recommended_attention": "Assess whether Submarine is deployed and restrict access while awaiting further guidance."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "TeamViewer urges customers to patch max severity RCE chain",
+        "published_at": "2026-12-07T12:21:42+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+        "category": "Vulnerability",
+        "summary": "TeamViewer warned customers to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.",
+        "why_it_matters": "The issue affects remote access software and carries maximum severity."
+      },
+      {
+        "title": "NRG Energy discloses data breach exposing customer information",
+        "published_at": "2026-12-07T11:18:27+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+        "category": "Data breach",
+        "summary": "NRG Energy disclosed that attackers stole personal information belonging to an unknown number of customers.",
+        "why_it_matters": "The breach affects customer data at a Fortune 500 company."
+      },
+      {
+        "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+        "published_at": "2026-12-07T09:34:17+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+        "category": "Active exploitation",
+        "summary": "CISA ordered government agencies to mitigate a Microsoft Azure API Management flaw exploited to steal API credentials.",
+        "why_it_matters": "The vulnerability is actively exploited and involves credential theft."
+      },
+      {
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "published_at": "2026-12-07T06:16:21+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "category": "Zero-day",
+        "summary": "Attackers are exploiting a previously unknown Outlook Web Access vulnerability in on-premises Microsoft Exchange Server. Microsoft said a crafted email can run malicious JavaScript in a webmail session under certain conditions.",
+        "why_it_matters": "The critical flaw is under active attack and has no patch available in the report."
+      },
+      {
+        "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+        "published_at": "2026-12-06T18:36:49+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "category": "Cyberattack",
+        "summary": "Principal Financial Group suffered a security breach and took all its systems offline, causing customer service disruptions over several days.",
+        "why_it_matters": "The incident caused significant operational disruption at a financial services company."
+      },
+      {
+        "title": "Monash IVF data breach exposes fertility, patient data",
+        "published_at": "2026-12-06T15:13:25+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+        "category": "Healthcare breach",
+        "summary": "Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some patients.",
+        "why_it_matters": "The exposed information is highly sensitive patient data."
+      },
+      {
+        "title": "Mixpanel discloses new security breach impacting customers",
+        "published_at": "2026-12-05T20:33:30+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "category": "Third-party compromise",
+        "summary": "Mixpanel disclosed a security incident in which threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.",
+        "why_it_matters": "The incident highlights the risk posed by weaknesses in third-party software."
+      },
+      {
+        "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+        "published_at": "2026-12-05T18:12:30+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+        "category": "Cryptography",
+        "summary": "Researchers at OpenAI and Anthropic separately found weaknesses in cryptography used by the internet while testing unreleased artificial intelligence models.",
+        "why_it_matters": "The reported weaknesses affect underlying mathematics used in internet security."
+      },
+      {
+        "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+        "published_at": "2026-12-05T17:28:53+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+        "category": "Threat landscape",
+        "summary": "The Federal Bureau of Investigation warned that hackers are using autonomous artificial intelligence frameworks against government, law enforcement, and critical infrastructure organizations worldwide.",
+        "why_it_matters": "The tools automate intrusion steps from reconnaissance to data theft."
+      },
+      {
+        "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+        "published_at": "2026-12-07T11:39:40+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+        "category": "Surveillance",
+        "summary": "Poland’s prime minister said NSO Group had complete access to private data gathered through Pegasus spyware against political opponents, including him and his family.",
+        "why_it_matters": "The disclosure concerns sensitive surveillance data involving political targets and relatives."
+      },
+      {
+        "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+        "published_at": "2026-12-07T08:28:10+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+        "category": "Espionage",
+        "summary": "Researchers reported multiple Patchwork cyber espionage campaigns targeting 123 organizations in Pakistan, China, and Sri Lanka, including government and telecommunications entities.",
+        "why_it_matters": "The campaign spans multiple countries and uses spear-phishing and the BADNEWS backdoor."
+      },
+      {
+        "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+        "published_at": "2026-12-07T05:42:14+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+        "category": "Vulnerability",
+        "summary": "Apache disclosed a critical unpatched Submarine flaw that can bypass API access restrictions. The vulnerability carries a 9.8 severity rating and no patch is planned.",
+        "why_it_matters": "The issue can bypass authorization rules on a machine-learning platform API."
+      }
+    ],
+    "generated_at": "2026-12-07T13:00:04.039191+00:00",
+    "window_start": "2026-12-05T13:00:04.039191+00:00",
+    "window_end": "2026-12-07T13:00:04.039191+00:00"
+  },
+  "tts": {
+    "text": "Here’s today’s cybersecurity briefing. The most urgent item is a Microsoft Exchange Server zero-day under active attack. Microsoft has shared mitigations, but the report says no patch is available. CISA also warned that an Azure API Management flaw is being exploited to steal API credentials. TeamViewer customers should immediately patch a maximum-severity remote code execution chain. Several breaches involve sensitive information: NRG Energy reported stolen customer data, Monash IVF reported stolen health and fertility records, and Mixpanel disclosed unauthorized access through vulnerable third-party software. Principal Financial Group took systems offline after a cyberattack, causing customer disruptions. The FBI warned that hackers are using autonomous artificial intelligence to automate attacks from reconnaissance through data theft. Researchers at OpenAI and Anthropic also reported weaknesses in cryptography used to secure the internet. In espionage news, Patchwork campaigns targeted 123 organizations across Pakistan, China, and Sri Lanka, while Poland’s prime minister described extensive access to Pegasus spyware data. Finally, Apache disclosed a critical, unpatched Submarine flaw that can bypass application programming interface authorization."
+  }
+}
