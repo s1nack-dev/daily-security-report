@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 8, 2026",
+    "overview": {
+      "executive_summary": "The most consequential developments include active exploitation of Microsoft Exchange and Azure vulnerabilities, major data breaches, disruption at global manufacturers and retailers, and supply-chain risks involving HashiCorp software releases.",
+      "sections": [
+        {
+          "heading": "Microsoft Exchange vulnerability added to CISA catalog",
+          "what_happened": "CISA added CVE-2026-145693, an actively exploited Microsoft Exchange Server cross-site scripting vulnerability, to its Known Exploited Vulnerabilities catalog.",
+          "why_it_matters": "The flaw affects publicly exposed Exchange environments and is being exploited in attacks targeting Outlook Web Access users.",
+          "recommended_attention": "Prioritize mitigation, review exposed Exchange systems, and check for possible compromise before patching."
+        },
+        {
+          "heading": "Australia Post breach affects millions",
+          "what_happened": "Australia Post disclosed that attackers stole data belonging to 5 million customers and 335,000 current and former employees.",
+          "why_it_matters": "The scale of the exposed population makes this a significant customer and workforce data breach.",
+          "recommended_attention": "Affected organizations should monitor for follow-on phishing and identity-abuse attempts."
+        },
+        {
+          "heading": "Woolworths takes online services offline",
+          "what_happened": "Woolworths shut down its website and online shopping after a new security breach.",
+          "why_it_matters": "The incident disrupted online retail operations at Australia’s largest supermarket chain.",
+          "recommended_attention": "Track service restoration and assess whether customer or operational data was affected."
+        },
+        {
+          "heading": "Fortra revokes Cobalt Strike licenses after attack",
+          "what_happened": "Fortra took its Cobalt Strike download server offline and revoked all license keys after an event it described as AI-driven.",
+          "why_it_matters": "The response affects the availability and trust of a widely used security testing platform.",
+          "recommended_attention": "Cobalt Strike customers should verify license status and monitor for related operational impact."
+        },
+        {
+          "heading": "NHN Cloud confirms hypervisor breach",
+          "what_happened": "NHN Cloud said attackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers.",
+          "why_it_matters": "A cloud infrastructure compromise involving hypervisor-related technology can create broad tenant and platform concerns.",
+          "recommended_attention": "Review NVIDIA driver exposure, cloud isolation controls, and signs of unauthorized access."
+        },
+        {
+          "heading": "LG Energy Solution suspends global production",
+          "what_happened": "LG Energy Solution suspended production at all global facilities as a precaution after detecting a cyberattack.",
+          "why_it_matters": "The incident caused a significant operational response across a global manufacturing footprint.",
+          "recommended_attention": "Assess business continuity, production dependencies, and recovery communications."
+        },
+        {
+          "heading": "HashiCorp automation accounts compromised",
+          "what_happened": "Attackers compromised two HashiCorp bot accounts and ran credential-stealing workflows across 12 repositories, including Vault and major Terraform providers.",
+          "why_it_matters": "The incident may have exposed release-signing credentials and created software supply-chain risk.",
+          "recommended_attention": "Pause automated upgrades as advised, review repository activity, and rotate potentially exposed credentials."
+        },
+        {
+          "heading": "DoorDash breach allegedly exposes 274 million email addresses",
+          "what_happened": "Have I Been Pwned received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed the previous week.",
+          "why_it_matters": "The reported volume creates substantial phishing and account-targeting risk.",
+          "recommended_attention": "Watch for malicious messages and investigate reuse of exposed email addresses across services."
+        },
+        {
+          "heading": "TeamViewer fixes maximum-severity remote code execution chain",
+          "what_happened": "TeamViewer released updates for supported platforms to address a vulnerability chain tracked as CVE-2026-125690 with a CVSS score of 10.0.",
+          "why_it_matters": "Successful exploitation could allow remote code execution over a network on unpatched systems.",
+          "recommended_attention": "Apply the available updates immediately and identify internet-accessible TeamViewer systems."
+        },
+        {
+          "heading": "Azure API Management flaw exploited to steal credentials",
+          "what_happened": "CISA ordered government agencies to mitigate CVE-2026-139934, a Microsoft Azure API Management flaw exploited to steal API credentials.",
+          "why_it_matters": "Compromised API credentials can provide access to connected services and data.",
+          "recommended_attention": "Review Azure API credentials, rotate exposed secrets, and apply the required mitigations."
+        },
+        {
+          "heading": "AI-assisted attack steals about 9,000 MFA secrets",
+          "what_happened": "An unknown threat actor used a large-language-model-assisted workflow to target three entities and compromise Apereo CAS servers, stealing about 9,000 multi-factor authentication secrets.",
+          "why_it_matters": "The incident demonstrates the potential scale and technical complexity of human-guided, AI-assisted attacks against authentication infrastructure.",
+          "recommended_attention": "Review Apereo CAS deployments, invalidate affected authentication secrets, and investigate unusual access."
+        },
+        {
+          "heading": "GitHub repositories used to distribute infostealers",
+          "what_happened": "Threat actors flooded GitHub with hundreds of fake repositories impersonating popular Windows applications in ClickFix attacks distributing information-stealing malware.",
+          "why_it_matters": "Users may be deceived into installing malware from a familiar software-hosting platform.",
+          "recommended_attention": "Restrict downloads to trusted sources, educate users about fake repositories, and monitor endpoints for infostealers."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+        "published_at": "2026-12-07T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "category": "Vulnerability exploitation",
+        "summary": "CISA added CVE-2026-145693, a Microsoft Exchange Server cross-site scripting vulnerability, to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation.",
+        "why_it_matters": "The flaw affects Exchange environments and is being exploited against Outlook Web Access users, making rapid mitigation important."
+      },
+      {
+        "title": "Australia Post discloses data breach affecting 5 million customers",
+        "published_at": "2026-12-08T09:57:06+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+        "category": "Data breach",
+        "summary": "Australia Post disclosed that attackers stole data belonging to 5 million customers and 335,000 current and former employees.",
+        "why_it_matters": "The breach affects a large customer and employee population and could enable follow-on targeting."
+      },
+      {
+        "title": "Woolworths shuts down website, online shopping after new breach",
+        "published_at": "2026-12-08T08:38:40+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+        "category": "Operational disruption",
+        "summary": "Woolworths shut down its website and online shopping after a new security breach.",
+        "why_it_matters": "The incident disrupted online services at Australia’s largest supermarket chain."
+      },
+      {
+        "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+        "published_at": "2026-12-08T07:36:09+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+        "category": "Security tools",
+        "summary": "Fortra took its Cobalt Strike download server offline and revoked all license keys after what it described as an AI-driven cybersecurity event.",
+        "why_it_matters": "The action affects customers using the platform and raises concerns about the availability and trust of its distribution infrastructure."
+      },
+      {
+        "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+        "published_at": "2026-12-07T22:15:18+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+        "category": "Cloud security",
+        "summary": "NHN Cloud confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers.",
+        "why_it_matters": "The breach involves cloud infrastructure and raises concerns about platform security and isolation."
+      },
+      {
+        "title": "LG Energy Solution cyberattack disrupts global production",
+        "published_at": "2026-12-07T20:30:40+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+        "category": "Critical operations",
+        "summary": "LG Energy Solution suspended production at all its global facilities as a precaution after detecting a cyberattack.",
+        "why_it_matters": "The response disrupted operations across a global manufacturing footprint."
+      },
+      {
+        "title": "HashiCorp GitHub breach exposes keys used to publish software",
+        "published_at": "2026-12-07T18:25:28+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+        "category": "Software supply chain",
+        "summary": "Attackers compromised two HashiCorp bot accounts and ran credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials.",
+        "why_it_matters": "Potentially exposed signing credentials and repository compromise create software supply-chain risk."
+      },
+      {
+        "title": "DoorDash hack allegedly exposed 274 million email addresses",
+        "published_at": "2026-12-07T14:51:42+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+        "category": "Data exposure",
+        "summary": "Have I Been Pwned received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed the previous week.",
+        "why_it_matters": "The reported volume creates substantial phishing and account-targeting risk."
+      },
+      {
+        "title": "TeamViewer urges customers to patch max severity RCE chain",
+        "published_at": "2026-12-07T12:21:42+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+        "category": "Critical vulnerability",
+        "summary": "TeamViewer warned customers to immediately patch a vulnerability chain that can let attackers execute code remotely on unpatched systems.",
+        "why_it_matters": "Remote code execution over a network could give attackers control of affected systems."
+      },
+      {
+        "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+        "published_at": "2026-12-07T09:34:17+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+        "category": "Cloud vulnerability",
+        "summary": "CISA ordered government agencies to mitigate CVE-2026-139934, a Microsoft Azure API Management flaw exploited to steal API credentials.",
+        "why_it_matters": "Stolen API credentials can enable unauthorized access to connected services and data."
+      },
+      {
+        "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+        "published_at": "2026-12-07T17:50:04+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+        "category": "Authentication security",
+        "summary": "An unknown threat actor used a large-language-model-assisted workflow to target three entities and compromise Apereo CAS servers, stealing about 9,000 multi-factor authentication secrets.",
+        "why_it_matters": "The incident shows the potential scale and complexity of human-guided, AI-assisted attacks against authentication systems."
+      },
+      {
+        "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+        "published_at": "2026-12-07T22:32:02+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+        "category": "Malware distribution",
+        "summary": "Threat actors created hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks.",
+        "why_it_matters": "Users can be tricked into installing malware from a familiar software-hosting platform, putting credentials and sessions at risk."
+      }
+    ],
+    "generated_at": "2026-12-08T13:00:03.178451+00:00",
+    "window_start": "2026-12-06T13:00:03.178451+00:00",
+    "window_end": "2026-12-08T13:00:03.178451+00:00"
+  },
+  "tts": {
+    "text": "Here’s today’s cybersecurity briefing. CISA, the Cybersecurity and Infrastructure Security Agency, added a Microsoft Exchange flaw to its Known Exploited Vulnerabilities, or KEV, catalog after evidence of active attacks. Organizations should prioritize mitigation and review exposed systems. Australia Post disclosed a breach affecting 5 million customers and 335,000 current and former employees, while Woolworths took its website and online shopping offline after another breach. Fortra took Cobalt Strike offline and revoked all license keys following what it called an AI-driven cybersecurity event. NHN Cloud reported a breach involving NVIDIA driver flaws, and LG Energy Solution suspended production worldwide as a precaution after detecting a cyberattack. HashiCorp urged customers to pause automated upgrades after compromised bot accounts ran credential-stealing workflows in repositories. TeamViewer warned of a maximum-severity remote code execution flaw, and CISA reported that an Azure API Management vulnerability was exploited to steal API credentials. Finally, an AI-assisted attack reportedly stole about 9,000 multi-factor authentication secrets, while fake Windows app repositories on GitHub spread information-stealing malware."
+  }
+}
