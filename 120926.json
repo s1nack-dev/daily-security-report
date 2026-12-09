@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing",
+    "overview": {
+      "executive_summary": "Today’s most consequential stories include active exploitation of a critical ASP.NET flaw, a record Microsoft security update, major enterprise vulnerabilities, supply-chain compromises, ransomware activity, and attacks involving artificial intelligence.",
+      "sections": [
+        {
+          "heading": "NemesIIS vulnerability",
+          "what_happened": "A critical ASP.NET vulnerability, CVE-2026-142748, enables unauthenticated remote code execution on affected Microsoft Internet Information Services servers.",
+          "why_it_matters": "Exploitation attempts began within hours of disclosure, creating immediate risk for exposed applications and access portals.",
+          "recommended_attention": "Prioritize Microsoft updates and review exposed IIS servers with ASP.NET enabled."
+        },
+        {
+          "heading": "Microsoft December Patch Tuesday",
+          "what_happened": "Microsoft released updates addressing 1,541 vulnerabilities, including two zero-days exploited in attacks.",
+          "why_it_matters": "The update volume is record-breaking and includes vulnerabilities already being used against targets.",
+          "recommended_attention": "Accelerate testing and deployment of the December security updates."
+        },
+        {
+          "heading": "Ivanti ITSM remote code execution",
+          "what_happened": "Ivanti patched a maximum-severity remote code execution flaw affecting its IT Service Management platforms.",
+          "why_it_matters": "Unpatched systems can be remotely compromised, making internet-facing deployments especially urgent.",
+          "recommended_attention": "Apply the vendor patches and identify exposed ITSM systems."
+        },
+        {
+          "heading": "CISA Malcolm vulnerabilities",
+          "what_happened": "CISA reported seven vulnerabilities in Malcolm, including missing authentication, path traversal, authorization, certificate-validation, and cross-site scripting issues.",
+          "why_it_matters": "The advisory carries a CVSS score of 9.3 and describes possible data access, login bypass, fabricated indicators, and script execution.",
+          "recommended_attention": "Update affected Malcolm deployments and review access controls and logs."
+        },
+        {
+          "heading": "AI-assisted Apereo CAS attacks",
+          "what_happened": "An LLM-assisted threat actor compromised three organizations using Apereo Central Authentication Service, an open-source single sign-on system, and stole authentication secrets.",
+          "why_it_matters": "The attacks became faster and more technically complex, demonstrating the operational impact of AI-assisted intrusion workflows.",
+          "recommended_attention": "Review Apereo CAS exposure, authentication secrets, and unusual administrative activity."
+        },
+        {
+          "heading": "ExtendThemes WordPress supply-chain attack",
+          "what_happened": "Attackers poisoned notification feeds for eight WordPress plugins, causing malicious JavaScript to create hidden administrator accounts.",
+          "why_it_matters": "The attack affected the plugin update ecosystem without modifying the plugins’ source code on WordPress.org.",
+          "recommended_attention": "Audit affected plugins, administrator accounts, and remote notification behavior."
+        },
+        {
+          "heading": "HashiCorp automation compromise",
+          "what_happened": "HashiCorp restricted software releases after attackers used automation accounts to run credential-stealing code in its repositories.",
+          "why_it_matters": "A compromise of software-building automation can affect downstream users and development environments.",
+          "recommended_attention": "Pause automated upgrades of Terraform, Vault, and other HashiCorp products as advised in the candidate."
+        },
+        {
+          "heading": "Latitude cloud security incident",
+          "what_happened": "Cloud infrastructure provider Latitude.sh suspended virtual-machine access and took management services offline while investigating a security incident.",
+          "why_it_matters": "Customers were told to rotate root passwords, SSH keys, and stored secrets, indicating potential credential exposure.",
+          "recommended_attention": "Rotate credentials and inspect cloud workloads for suspicious activity."
+        },
+        {
+          "heading": "Emperador ransomware activity",
+          "what_happened": "The Emperador ransomware group used a Microsoft-signed SystemKiller tool to disable security products from 30 vendors before encrypting files.",
+          "why_it_matters": "Disabling endpoint defenses can significantly increase the likelihood and impact of ransomware deployment.",
+          "recommended_attention": "Harden security-tool protections and monitor for unauthorized use of signed utilities."
+        },
+        {
+          "heading": "gVisor container escape",
+          "what_happened": "Researchers reported that four gVisor vulnerabilities could allow a malicious container image to escape the sandbox and execute code as root on the host.",
+          "why_it_matters": "The escape worked in gVisor’s default configuration and affects environments running untrusted containers.",
+          "recommended_attention": "Review gVisor versions and apply the available fixes before running untrusted images."
+        },
+        {
+          "heading": "Java4Shell impact on Siemens products",
+          "what_happened": "Siemens reported exposure of Desigo CC and Siveillance Control products to Java4Shell, a heap-based out-of-bounds write in the OpenJDK HotSpot Java Virtual Machine that can enable memory corruption and potentially arbitrary code execution.",
+          "why_it_matters": "The issue can affect Java runtimes bundled inside products when specific processor and input conditions are present.",
+          "recommended_attention": "Check affected Siemens products, apply available fixes, and follow stated mitigations where updates are unavailable."
+        },
+        {
+          "heading": "Microsoft Exchange exploitation",
+          "what_happened": "CISA added a critical Microsoft Exchange spoofing vulnerability, CVE-2026-145693, to its Known Exploited Vulnerabilities catalog after identifying active exploitation targeting email accounts.",
+          "why_it_matters": "Active exploitation of an Exchange flaw creates direct risk to organizational communications and accounts.",
+          "recommended_attention": "Prioritize Exchange remediation and investigate suspicious email-account activity."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "published_at": "2026-12-09T09:00:37+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+        "category": "Vulnerability",
+        "summary": "A critical vulnerability dubbed NemesIIS, CVE-2026-142748, in Microsoft Internet Information Services and ASP.NET can be exploited with a single unauthenticated HTTP request to breach applications.",
+        "why_it_matters": "The candidate reports that the flaw is already seeing exploitation attempts shortly after disclosure, making exposed IIS systems an immediate priority."
+      },
+      {
+        "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero-days",
+        "published_at": "2026-12-08T19:03:53+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+        "category": "Patch management",
+        "summary": "Microsoft’s December 2026 Patch Tuesday addresses 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks.",
+        "why_it_matters": "The scale of the release and the presence of active exploitation create broad, time-sensitive patching requirements."
+      },
+      {
+        "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+        "published_at": "2026-12-09T10:50:25+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+        "category": "Vulnerability",
+        "summary": "Ivanti patched a maximum-severity flaw in its IT Service Management platforms that can enable remote code execution on unpatched systems.",
+        "why_it_matters": "Remote code execution in enterprise service-management infrastructure can provide a direct route into affected environments."
+      },
+      {
+        "title": "CISA Malcolm",
+        "published_at": "2026-12-08T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+        "category": "Industrial control systems",
+        "summary": "CISA reported seven vulnerabilities in Malcolm, with a CVSS score of 9.3, including flaws that may permit data access, login bypass, fabricated indicators, information disclosure, path traversal, and script execution.",
+        "why_it_matters": "The breadth of impact and high severity affect energy, information technology, and water and wastewater environments."
+      },
+      {
+        "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+        "published_at": "2026-12-07T17:50:04+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+        "category": "Threat activity",
+        "summary": "An unknown threat actor used a large language model-assisted workflow to target three organizations running Apereo Central Authentication Service and steal authentication secrets.",
+        "why_it_matters": "The candidate describes increasingly fast and technically complex attacks, with authentication infrastructure directly targeted."
+      },
+      {
+        "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+        "published_at": "2026-12-08T20:55:48+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+        "category": "Supply-chain attack",
+        "summary": "A supply-chain attack poisoned notification feeds for eight ExtendThemes WordPress plugins, causing malicious JavaScript to create rogue administrator accounts.",
+        "why_it_matters": "The attack used plugin notification infrastructure, showing how trusted update mechanisms can be abused without changing source code hosted on WordPress.org."
+      },
+      {
+        "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+        "published_at": "2026-12-08T08:48:17+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+        "category": "Supply-chain attack",
+        "summary": "HashiCorp restricted new releases and advised users to avoid automated upgrades after attackers used company automation accounts to run credential-stealing code in repositories.",
+        "why_it_matters": "Compromised build and release automation can create risks for both the vendor and customers consuming its products."
+      },
+      {
+        "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+        "published_at": "2026-12-08T12:50:20+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+        "category": "Incident response",
+        "summary": "Latitude.sh suspended customer virtual machines and took management services offline while investigating a security incident, urging customers to rotate root passwords, SSH keys, and stored secrets.",
+        "why_it_matters": "The response indicates that customer credentials and cloud workloads may require immediate defensive action."
+      },
+      {
+        "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+        "published_at": "2026-12-09T11:00:00+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+        "category": "Ransomware",
+        "summary": "The Emperador ransomware group is using a Microsoft-signed SystemKiller tool that can disable security products from 30 vendors before encrypting files.",
+        "why_it_matters": "Security-tool impairment can remove a major defensive barrier immediately before ransomware encryption."
+      },
+      {
+        "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+        "published_at": "2026-12-09T12:40:00+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+        "category": "Cloud and container security",
+        "summary": "Four vulnerabilities in Google’s open-source gVisor sandbox could allow a malicious container image to escape and execute code as root on the host in the default configuration.",
+        "why_it_matters": "Organizations using gVisor to isolate untrusted code could face host compromise if affected versions remain deployed."
+      },
+      {
+        "title": "Siemens Desigo CC, Siveillance Control",
+        "published_at": "2026-12-08T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+        "category": "Industrial control systems",
+        "summary": "Siemens reported that Desigo CC and Siveillance Control products may be affected by Java4Shell, a heap-based out-of-bounds write in the OpenJDK HotSpot Java Virtual Machine that can cause memory corruption and potentially arbitrary code execution under specified conditions.",
+        "why_it_matters": "Java runtimes bundled inside products can expose operational technology deployments, and Siemens is providing fixes or mitigations depending on the product."
+      },
+      {
+        "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+        "published_at": "2026-12-08T06:10:57+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+        "category": "Vulnerability",
+        "summary": "CISA added Microsoft Exchange vulnerability CVE-2026-145693, rated 9.3, to its Known Exploited Vulnerabilities catalog after identifying active exploitation targeting email accounts.",
+        "why_it_matters": "Active exploitation of a critical Exchange flaw can put organizational email accounts and communications at immediate risk."
+      }
+    ],
+    "generated_at": "2026-12-09T13:00:03.313454+00:00",
+    "window_start": "2026-12-07T13:00:03.313454+00:00",
+    "window_end": "2026-12-09T13:00:03.313454+00:00"
+  },
+  "tts": {
+    "text": "Here’s today’s cybersecurity briefing. The most urgent item is NemesIIS, a critical ASP.NET flaw that can let an unauthenticated attacker run code on Microsoft Internet Information Services servers with one HTTP request. Exploitation attempts reportedly began within hours of disclosure. Microsoft’s December updates also address a record 1,541 vulnerabilities, including two zero-days exploited in attacks. Enterprise administrators should prioritize those patches, along with Ivanti’s maximum-severity IT Service Management flaw and an actively exploited Microsoft Exchange issue listed by the Cybersecurity and Infrastructure Security Agency. Elsewhere, attackers poisoned notification feeds for eight WordPress plugins to create hidden administrator accounts, while a threat actor used a large language model-assisted workflow to compromise Apereo Central Authentication Service deployments and steal authentication secrets. HashiCorp is pausing releases after a credential-stealing code execution attack on its automation accounts. Finally, ransomware operators are using a signed tool to disable security products, and researchers reported a gVisor container escape that can reach host root. Rotate exposed credentials, patch aggressively, and review logs for signs of compromise."
+  }
+}
