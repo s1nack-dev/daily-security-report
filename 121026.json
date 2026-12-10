@@ -1,0 +1,192 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 10, 2026",
+    "overview": {
+      "executive_summary": "Today’s most consequential developments include active exploitation of newly patched vulnerabilities, breaches affecting cloud and infrastructure providers, ransomware defenses being disabled, and campaigns abusing legitimate AI and software ecosystems.",
+      "sections": [
+        {
+          "heading": "CISA adds six vulnerabilities to its KEV Catalog",
+          "what_happened": "CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation, affecting WhatsApp, Linux Kernel, Cisco Secure Email Gateway, Microsoft .NET Framework, and F5 products.",
+          "why_it_matters": "The catalog identifies vulnerabilities posing significant risks to federal civilian agencies and requiring prioritized remediation.",
+          "recommended_attention": "Organizations should review the listed products and prioritize remediation according to their exposure."
+        },
+        {
+          "heading": "Critical ASP.NET NemesIIS flaw is being exploited",
+          "what_happened": "Attackers began exploiting the critical NemesIIS vulnerability in classic ASP.NET shortly after Microsoft released patches. The flaw enables unauthenticated remote code execution on affected Internet Information Services servers.",
+          "why_it_matters": "Internet-facing IIS servers with ASP.NET enabled may be compromised without authentication.",
+          "recommended_attention": "Patch affected Microsoft systems and assess exposed IIS servers for exploitation attempts."
+        },
+        {
+          "heading": "Ivanti ITSM flaw targeted after patch release",
+          "what_happened": "Threat actors were observed attempting to exploit a maximum-severity remote code execution flaw in Ivanti IT Service Management platforms one day after its patch was released.",
+          "why_it_matters": "Rapid exploitation after disclosure leaves unpatched enterprise systems at immediate risk.",
+          "recommended_attention": "Apply Ivanti’s security update and review logs for crafted HTTP POST requests or other exploitation indicators."
+        },
+        {
+          "heading": "HashiCorp confirms Terraform cloud breach",
+          "what_happened": "HashiCorp suspended HCP Terraform cloud services after discovering unauthorized access to its environment and began investigating the breach.",
+          "why_it_matters": "A breach of a cloud infrastructure management environment could affect services and infrastructure workflows relying on it.",
+          "recommended_attention": "Monitor HashiCorp updates and review relevant cloud automation activity."
+        },
+        {
+          "heading": "Latitude.sh breach led to customer server hacks",
+          "what_happened": "Cloud infrastructure provider Latitude.sh experienced a cyberattack that disrupted its management platform and virtual machines, with the breach leading to hacks of customer servers.",
+          "why_it_matters": "Compromise of an infrastructure provider can extend the impact to hosted customers and their systems.",
+          "recommended_attention": "Customers should assess affected servers, credentials, and management-plane activity."
+        },
+        {
+          "heading": "ClickFix campaign abuses OpenCode AI agent",
+          "what_happened": "A ClickFix campaign targeting cryptocurrency users used fake CAPTCHA instructions and the legitimate OpenCode application to deliver malicious commands and steal data.",
+          "why_it_matters": "The campaign demonstrates how attackers can turn trusted AI coding tools into part of an infection chain.",
+          "recommended_attention": "Train users not to paste suspicious commands into the Windows Run dialog and monitor unauthorized AI-agent activity."
+        },
+        {
+          "heading": "Emperador ransomware uses SystemKiller",
+          "what_happened": "The Emperador ransomware group used a Microsoft-signed custom tool called SystemKiller to disable security products from 30 vendors before encrypting files.",
+          "why_it_matters": "Disabling endpoint defenses can give ransomware operators a clearer path to widespread encryption.",
+          "recommended_attention": "Harden security-tool protections and investigate attempts to disable or tamper with endpoint products."
+        },
+        {
+          "heading": "Apache patches critical HTTP/2 vulnerability",
+          "what_happened": "Apache HTTP Server version 2.4.72 fixes a critical HTTP/2 flaw that can corrupt server memory, crash a child process, and potentially enable remote code execution when reverse DNS lookups are used.",
+          "why_it_matters": "Affected internet-facing servers could be vulnerable under a specific but important configuration.",
+          "recommended_attention": "Update affected Apache servers and identify deployments using HTTP/2 with reverse DNS lookups."
+        },
+        {
+          "heading": "Caspian Raven targets 36 entities",
+          "what_happened": "Researchers disclosed a cyber espionage campaign attributed to the Russia-linked Caspian Raven group, targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.",
+          "why_it_matters": "The campaign spans multiple strategically important sectors and countries.",
+          "recommended_attention": "Organizations in the affected sectors and regions should review threat activity and strengthen monitoring for espionage-related intrusion."
+        },
+        {
+          "heading": "TURNTAG malware targets Rockwell PLCs",
+          "what_happened": "Researchers disclosed TURNTAG, malware targeting internet-exposed Rockwell Automation programmable logic controllers at water, wastewater, oil and gas, and manufacturing sites.",
+          "why_it_matters": "The malware can alter alarm and safety settings in industrial environments, creating potential operational and safety risks.",
+          "recommended_attention": "Remove industrial control systems from unnecessary internet exposure and review controller configurations and access logs."
+        },
+        {
+          "heading": "WordPress notification feeds poisoned",
+          "what_happened": "Attackers poisoned remote notification feeds associated with eight ExtendThemes WordPress plugins, using malicious JavaScript to create rogue administrator accounts without modifying plugin source code on WordPress.org.",
+          "why_it_matters": "Compromising update or notification infrastructure can bypass conventional source-code review and establish persistent administrative access.",
+          "recommended_attention": "Audit affected plugins, administrator accounts, remote feed behavior, and recent site changes."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+        "published_at": "2026-12-09T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+        "category": "Vulnerability management",
+        "summary": "CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation, affecting WhatsApp, Linux Kernel, Cisco Secure Email Gateway, Microsoft .NET Framework, and F5 products.",
+        "why_it_matters": "These vulnerabilities are identified as active attack vectors and significant risks to the federal enterprise."
+      },
+      {
+        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+        "published_at": "2026-12-09T11:26:24+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+        "category": "Active exploitation",
+        "summary": "The critical NemesIIS flaw in classic ASP.NET is already seeing exploitation efforts less than 24 hours after disclosure. It enables unauthenticated remote code execution on affected IIS servers.",
+        "why_it_matters": "Internet-facing IIS servers with ASP.NET enabled may be compromised without authentication."
+      },
+      {
+        "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+        "published_at": "2026-12-10T06:41:22+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+        "category": "Active exploitation",
+        "summary": "Threat actors were observed attempting to exploit a maximum-severity remote code execution flaw in Ivanti IT Service Management platforms one day after its patch was released.",
+        "why_it_matters": "Rapid exploitation after disclosure creates immediate risk for unpatched enterprise systems."
+      },
+      {
+        "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+        "published_at": "2026-12-09T23:05:10+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+        "category": "Cloud breach",
+        "summary": "HashiCorp suspended HCP Terraform cloud services after discovering unauthorized access to its environment and began investigating the breach.",
+        "why_it_matters": "A breach of a cloud infrastructure management environment could affect services and infrastructure workflows relying on it."
+      },
+      {
+        "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+        "published_at": "2026-12-09T20:57:15+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+        "category": "Infrastructure breach",
+        "summary": "Latitude.sh suffered a cyberattack that disrupted its management platform and virtual machines, with the breach leading to hacks of customer servers.",
+        "why_it_matters": "Compromise of an infrastructure provider can extend the impact to hosted customers and their systems."
+      },
+      {
+        "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+        "published_at": "2026-12-09T20:11:08+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+        "category": "Malware campaign",
+        "summary": "A ClickFix campaign targeting cryptocurrency users abused the legitimate OpenCode application to deliver malicious instructions through scripts installed on compromised Windows systems.",
+        "why_it_matters": "Attackers are using trusted AI coding tools as part of an infection chain to steal data."
+      },
+      {
+        "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+        "published_at": "2026-12-09T11:00:00+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+        "category": "Ransomware",
+        "summary": "The Emperador ransomware group used a Microsoft-signed custom tool called SystemKiller to disable security products from 30 vendors before encrypting files.",
+        "why_it_matters": "Disabling endpoint defenses can give ransomware operators a clearer path to widespread encryption."
+      },
+      {
+        "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+        "published_at": "2026-12-10T07:27:01+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+        "category": "Web server security",
+        "summary": "Apache HTTP Server version 2.4.72 fixes a critical HTTP/2 flaw that can corrupt server memory, crash a child process, and potentially enable remote code execution when reverse DNS lookups are used.",
+        "why_it_matters": "Affected internet-facing servers could be vulnerable under a specific but important configuration."
+      },
+      {
+        "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+        "published_at": "2026-12-09T17:28:54+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+        "category": "Cyber espionage",
+        "summary": "Researchers disclosed a campaign attributed to the Russia-linked Caspian Raven group, targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.",
+        "why_it_matters": "The campaign spans multiple strategically important sectors and countries."
+      },
+      {
+        "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+        "published_at": "2026-12-09T14:27:04+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+        "category": "Industrial control systems",
+        "summary": "Researchers disclosed TURNTAG malware targeting internet-exposed Rockwell Automation programmable logic controllers at water, wastewater, oil and gas, and manufacturing sites.",
+        "why_it_matters": "Changing alarm and safety settings in industrial environments can create operational and safety risks."
+      },
+      {
+        "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+        "published_at": "2026-12-09T11:07:42+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+        "category": "Supply chain attack",
+        "summary": "Attackers poisoned remote notification feeds associated with eight ExtendThemes WordPress plugins, using malicious JavaScript to create rogue administrator accounts.",
+        "why_it_matters": "Compromised notification infrastructure can bypass conventional source-code review and establish persistent administrative access."
+      },
+      {
+        "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+        "published_at": "2026-12-10T08:01:11+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+        "category": "Public-sector cyber incidents",
+        "summary": "Texas confirmed a cyber incident behind its unemployment portal outage, while Maryland also confirmed an incident as attacks hit unemployment systems in at least 17 states. The U.S. Labor Department opened a criminal probe.",
+        "why_it_matters": "Disruption to unemployment systems can affect public services and claimant access across multiple states."
+      }
+    ],
+    "generated_at": "2026-12-10T13:00:04.475539+00:00",
+    "window_start": "2026-12-08T13:00:04.475539+00:00",
+    "window_end": "2026-12-10T13:00:04.475539+00:00"
+  },
+  "tts": {
+    "text": "Here’s today’s cybersecurity briefing. CISA added six actively exploited vulnerabilities to its Known Exploited Vulnerabilities Catalog, affecting products from WhatsApp, Linux, Cisco, Microsoft, and F5. The most urgent individual issue is the critical NemesIIS flaw in classic ASP.NET, which enables unauthenticated remote code execution on affected Internet Information Services servers and is already seeing exploitation attempts. Ivanti’s maximum-severity IT Service Management flaw is also being targeted just one day after patch release. Two infrastructure breaches stand out: HashiCorp suspended HCP Terraform services after unauthorized access, while Latitude dot sh experienced an attack that led to customer server hacks. Attackers are also abusing legitimate artificial intelligence coding tools in ClickFix campaigns, and Emperador ransomware is using a signed tool to disable security products from 30 vendors. Beyond enterprise systems, researchers reported TURNTAG malware targeting Rockwell programmable logic controllers and a cyber espionage campaign against 36 entities. Finally, Apache patched a critical HTTP/2 issue, and attackers poisoned notification feeds for eight WordPress plugins to create hidden administrator accounts. Prioritize patching, exposure reviews, and monitoring for suspicious administrative or infrastructure activity."
+  }
+}
