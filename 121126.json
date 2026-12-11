@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 11, 2026",
+    "overview": {
+      "executive_summary": "The most consequential developments include multiple actively exploited vulnerabilities affecting internet-facing infrastructure, critical industrial systems, and enterprise security products. Major incidents also include breaches involving GitHub repositories and sensitive FBI-related data, while new malware activity is targeting water-sector controllers.",
+      "sections": [
+        {
+          "heading": "CISA adds four vulnerabilities to its exploitation catalog",
+          "what_happened": "CISA added vulnerabilities affecting Palo Alto PAN-OS, Microsoft Windows, JetBrains TeamCity, and Fortinet FortiAnalyzer and FortiManager to its Known Exploited Vulnerabilities catalog.",
+          "why_it_matters": "CISA said the vulnerabilities are supported by evidence of active exploitation and pose significant risks to federal enterprises.",
+          "recommended_attention": "Prioritize remediation, especially on publicly exposed assets."
+        },
+        {
+          "heading": "Critical ASP.NET and .NET Framework vulnerability exploited",
+          "what_happened": "CISA urged immediate patching for CVE-2026-142748, known as NemesIIS, a code-injection vulnerability that can allow unauthenticated remote code execution against affected IIS and ASP.NET servers.",
+          "why_it_matters": "Successful exploitation could enable data theft and disruption of online services, and CISA said the vulnerability was added to its exploitation catalog.",
+          "recommended_attention": "Apply the December 8, 2026 .NET Framework updates and restart affected systems."
+        },
+        {
+          "heading": "GitHub reports breach of approximately 4,300 internal repositories",
+          "what_happened": "GitHub said attackers breached approximately 4,300 internal repositories during a May 2026 incident.",
+          "why_it_matters": "The scale of the repository access makes this a significant enterprise software-development security incident.",
+          "recommended_attention": "Review the incident details and assess potentially exposed internal repository data."
+        },
+        {
+          "heading": "F5 reports actively exploited BIG-IP and AI security flaws",
+          "what_happened": "F5 warned that vulnerabilities in BIG-IP Access Policy Manager, AI Guardrails, and AI Red Team had been exploited in zero-day attacks.",
+          "why_it_matters": "The affected products include access-management and AI security components, increasing the potential operational impact of exploitation.",
+          "recommended_attention": "Identify affected F5 deployments and apply the vendor’s security updates."
+        },
+        {
+          "heading": "Fortinet FortiManager and FortiAnalyzer flaw under active exploitation",
+          "what_happened": "Fortinet warned that attackers were exploiting CVE-2026-147577, a critical authentication-bypass vulnerability in FortiManager and FortiAnalyzer.",
+          "why_it_matters": "The vulnerability affects administrative interfaces and was also added to CISA’s exploitation catalog.",
+          "recommended_attention": "Patch affected systems and review administrative access for signs of compromise."
+        },
+        {
+          "heading": "Cisco Secure Email Gateway zero-day exploited",
+          "what_happened": "Cisco warned that attackers were exploiting an AsyncOS flaw in Secure Email Gateway that could allow unauthenticated remote attackers to gain root-level command execution.",
+          "why_it_matters": "Email gateways are high-value security controls, and root-level execution could undermine the affected system.",
+          "recommended_attention": "Apply Cisco’s security updates and investigate affected gateways."
+        },
+        {
+          "heading": "ShinyHunters breach exposed data of at least 100,000 people",
+          "what_happened": "The FBI told Congress that personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang.",
+          "why_it_matters": "The FBI warned that the final number of affected people will likely be significantly higher.",
+          "recommended_attention": "Track further impact notifications and prepare for additional affected individuals."
+        },
+        {
+          "heading": "SharePoint zero-day exploited before patching",
+          "what_happened": "Google Threat Intelligence Group and Mandiant reported that a Microsoft SharePoint Server flaw was exploited as a zero-day two months before Microsoft patched it by a suspected China-nexus cyber espionage cluster called Plume Castle.",
+          "why_it_matters": "The reporting describes multiple months-long intrusions targeting organizations using SharePoint Server.",
+          "recommended_attention": "Review SharePoint Server exposure, patch status, and relevant intrusion indicators from the vendor guidance."
+        },
+        {
+          "heading": "TURNTAG malware targets water-sector controllers",
+          "what_happened": "A new industrial control systems malware called TURNTAG was used against the U.S. water sector and manipulated values in Rockwell Automation CompactLogix and ControlLogix controllers.",
+          "why_it_matters": "The activity targets operational technology and could alter industrial settings in critical infrastructure environments.",
+          "recommended_attention": "Review internet-exposed Rockwell controllers and monitor alarm, safety, and process settings."
+        },
+        {
+          "heading": "Sunhillo Sureline vulnerabilities enable unauthenticated device compromise",
+          "what_happened": "CISA reported that vulnerabilities in Sunhillo Sureline devices could allow unauthenticated access, arbitrary command execution, and data exfiltration. The affected version is Sureline below 9.1.5, with a reported CVSS score of 9.8.",
+          "why_it_matters": "The devices support transportation systems and are deployed worldwide.",
+          "recommended_attention": "Update to Sureline 9.1.5 and assess exposed devices for unauthorized activity."
+        },
+        {
+          "heading": "Sungrow Logger1000A flaws threaten energy systems",
+          "what_happened": "CISA reported four vulnerabilities in Sungrow Logger1000A involving hard-coded credentials, hidden functionality, cryptographic verification, and hard-coded cryptographic keys. The advisory reports a CVSS score of 9.9.",
+          "why_it_matters": "Successful exploitation could enable arbitrary code execution, privileged-account access, or access to hard-coded credentials in energy environments.",
+          "recommended_attention": "Update to LOGGER-SV300.001.00.P065B002 or later and restrict exposed management interfaces."
+        },
+        {
+          "heading": "Unpatched orjson flaws could enable code execution",
+          "what_happened": "The Hacker News reported that unpatched flaws in the widely used Python JSON library orjson could let attackers run code and alter what applications read from attacker-influenced JSON. No fixed release was available in the candidate.",
+          "why_it_matters": "The library’s reported 238 million monthly downloads create a potentially broad software supply-chain exposure.",
+          "recommended_attention": "Identify applications using orjson, assess exposure to attacker-controlled data, and monitor for a fixed release."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "published_at": "2026-12-10T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "category": "Vulnerability management",
+        "summary": "CISA added vulnerabilities affecting Palo Alto PAN-OS, Microsoft Windows, JetBrains TeamCity, and Fortinet FortiAnalyzer and FortiManager to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation.",
+        "why_it_matters": "The vulnerabilities are identified as frequent attack vectors and significant risks to federal enterprises."
+      },
+      {
+        "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+        "published_at": "2026-12-10T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+        "category": "Vulnerability exploitation",
+        "summary": "CISA urged organizations to patch CVE-2026-142748, known as NemesIIS, a code-injection vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on IIS. It can allow unauthenticated remote code execution through a specially crafted HTTP request.",
+        "why_it_matters": "CISA said exploitation could enable data theft and disruption of online services and that the vulnerability was added to its Known Exploited Vulnerabilities catalog."
+      },
+      {
+        "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+        "published_at": "2026-12-11T10:58:58+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+        "category": "Data breach",
+        "summary": "GitHub said attackers breached approximately 4,300 internal repositories during a May 2026 incident.",
+        "why_it_matters": "The reported scale makes this a significant compromise of internal software-development repositories."
+      },
+      {
+        "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+        "published_at": "2026-12-11T09:34:17+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+        "category": "Zero-day exploitation",
+        "summary": "F5 warned customers to patch vulnerabilities in BIG-IP Access Policy Manager, AI Guardrails, and AI Red Team that had been exploited in zero-day attacks.",
+        "why_it_matters": "The affected products include access-management and AI security components that may sit in sensitive enterprise environments."
+      },
+      {
+        "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+        "published_at": "2026-12-10T17:14:11+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+        "category": "Network security",
+        "summary": "Fortinet warned that hackers were exploiting CVE-2026-147577, a critical authentication-bypass vulnerability in FortiManager and FortiAnalyzer.",
+        "why_it_matters": "The flaw affects administrative interfaces and was also added to CISA’s Known Exploited Vulnerabilities catalog."
+      },
+      {
+        "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+        "published_at": "2026-12-10T09:44:22+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+        "category": "Zero-day exploitation",
+        "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day in Secure Email Gateway that could allow attackers to gain root-level command execution.",
+        "why_it_matters": "A compromise of an email security gateway could give attackers control over a high-value defensive system."
+      },
+      {
+        "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+        "published_at": "2026-12-10T19:39:59+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+        "category": "Data breach",
+        "summary": "The FBI informed Congress that personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang.",
+        "why_it_matters": "The FBI said the total number of affected individuals will likely be significantly higher."
+      },
+      {
+        "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+        "published_at": "2026-12-11T09:19:37+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+        "category": "Cyber espionage",
+        "summary": "Google Threat Intelligence Group and Mandiant reported that a Microsoft SharePoint Server flaw was exploited as a zero-day two months before Microsoft patched it by a suspected China-nexus cyber espionage cluster called Plume Castle.",
+        "why_it_matters": "The reporting describes multiple months-long intrusions targeting organizations using SharePoint Server."
+      },
+      {
+        "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+        "published_at": "2026-12-10T21:38:10+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+        "category": "Industrial control systems",
+        "summary": "A new industrial control systems malware called TurnTag was used in attacks targeting the U.S. water sector, where it manipulated values in Rockwell Automation CompactLogix and ControlLogix controllers.",
+        "why_it_matters": "The activity targets operational technology in critical infrastructure and can alter industrial settings."
+      },
+      {
+        "title": "Sunhillo Sureline",
+        "published_at": "2026-12-10T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+        "category": "Industrial control systems",
+        "summary": "CISA reported that vulnerabilities in Sunhillo Sureline devices could result in unauthenticated access, arbitrary command execution, and data exfiltration. Sureline versions below 9.1.5 are affected, with a reported CVSS score of 9.8.",
+        "why_it_matters": "The devices support transportation systems and are deployed worldwide."
+      },
+      {
+        "title": "Sungrow Logger1000A",
+        "published_at": "2026-12-10T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+        "category": "Energy security",
+        "summary": "CISA reported four Sungrow Logger1000A vulnerabilities involving hard-coded credentials, hidden functionality, cryptographic verification, and hard-coded cryptographic keys. The advisory reports a CVSS score of 9.9.",
+        "why_it_matters": "Exploitation could enable arbitrary code execution, privileged-account access, or access to hard-coded credentials in energy environments."
+      },
+      {
+        "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+        "published_at": "2026-12-10T17:43:18+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+        "category": "Software supply chain",
+        "summary": "The Hacker News reported that unpatched flaws in the widely used Python JSON library orjson could let attackers run code and alter what applications read from attacker-influenced JSON. No fixed release was available in the candidate.",
+        "why_it_matters": "The library’s reported 238 million monthly downloads create a potentially broad software supply-chain exposure."
+      }
+    ],
+    "generated_at": "2026-12-11T13:00:04.195363+00:00",
+    "window_start": "2026-12-09T13:00:04.195363+00:00",
+    "window_end": "2026-12-11T13:00:04.195363+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity briefing for December 11, 2026. The biggest theme is active exploitation across internet-facing systems and critical infrastructure. CISA added four vulnerabilities to its Known Exploited Vulnerabilities, or KEV, catalog, including flaws in Palo Alto, Microsoft, JetBrains, and Fortinet products. A separate ASP.NET vulnerability, called NemesIIS, can enable unauthenticated remote code execution on IIS servers and requires immediate patching. Fortinet, Cisco, and F5 also warned about actively exploited flaws in network and security products. On the incident front, GitHub reported that about 4,300 internal repositories were breached, while the FBI said a ShinyHunters attack exposed data from at least 100,000 people. Operational technology is also in focus: TurnTag malware targeted Rockwell controllers in the water sector, and CISA reported severe vulnerabilities in Sunhillo transportation devices and Sungrow energy equipment. Finally, unpatched flaws in the widely used Python library orjson could create a broad software supply-chain risk. Prioritize exposed systems, emergency patches, and industrial controls."
+  }
+}
