@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 13, 2026",
+    "overview": {
+      "executive_summary": "The most consequential developments include major breaches affecting Terraform customers and Ryanair passengers, active exploitation of software flaws, a serious attack against Czech government systems, and evolving espionage and ransomware operations.",
+      "sections": [
+        {
+          "heading": "HashiCorp HCP Terraform breach",
+          "what_happened": "HashiCorp said unauthorized access to its hosted HCP Terraform service affected a small subset of customers. The service has remained offline since Wednesday.",
+          "why_it_matters": "The incident affects a hosted infrastructure-management platform and some customers directly.",
+          "recommended_attention": "Affected customers should follow HashiCorp’s incident communications and assess exposure."
+        },
+        {
+          "heading": "Ryanair payment-provider breach",
+          "what_happened": "A breach at third-party payment provider APEXX exposed the personal information of approximately 500,000 Ryanair passengers.",
+          "why_it_matters": "The incident shows how a supplier compromise can affect a large customer population.",
+          "recommended_attention": "Ryanair and affected passengers should monitor relevant accounts and communications."
+        },
+        {
+          "heading": "Critical Vite flaw exploited",
+          "what_happened": "Threat actors exploited a critical Vite vulnerability to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control framework.",
+          "why_it_matters": "The flaw is being used in attacks against a widely used frontend build tool and development server.",
+          "recommended_attention": "Organizations using Vite should assess exposure and apply available mitigations or updates."
+        },
+        {
+          "heading": "NemesIIS attacks and IIS2Bleed probing",
+          "what_happened": "Attackers using the NemesIIS flaw searched compromised ASP.NET servers for machine keys, database credentials, and other secrets. Other threat actors have also begun probing the newly patched IIS2Bleed flaw in Microsoft HTTP.sys.",
+          "why_it_matters": "The activity combines post-compromise secret hunting with early probing of another Microsoft server vulnerability.",
+          "recommended_attention": "Review ASP.NET and IIS systems for exploitation, credential exposure, and suspicious activity."
+        },
+        {
+          "heading": "Czech government systems taken offline",
+          "what_happened": "The Czech Ministry of the Interior shut down its IT systems as a precaution after describing a cyberattack as very serious and powerful.",
+          "why_it_matters": "The disruption affects government systems and illustrates the operational impact of a serious cyberattack.",
+          "recommended_attention": "Organizations should monitor official updates and review continuity plans for critical services."
+        },
+        {
+          "heading": "Ledger signing flaw threatens private keys",
+          "what_happened": "Ledger said a flaw could allow an attacker to derive a private key after it signed enough transactions. The issue affects Taproot accounts using an older Ledger Bitcoin app and seven other applications.",
+          "why_it_matters": "Successful exploitation could put cryptocurrency private keys and funds at risk.",
+          "recommended_attention": "Affected users should update the relevant applications and follow Ledger’s advice to move funds."
+        },
+        {
+          "heading": "China-linked phishing campaign targets Tibetan organizations",
+          "what_happened": "A China-nexus threat actor used lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with the goal of delivering the Sliver implant.",
+          "why_it_matters": "The campaign demonstrates how timely disaster themes can support targeted cyber-espionage activity.",
+          "recommended_attention": "Organizations should scrutinize disaster-related spear-phishing messages and attachments."
+        },
+        {
+          "heading": "ShadowWraith Windows backdoor",
+          "what_happened": "Attackers suspected of belonging to Russia’s Turla espionage group used a Windows backdoor that compiles and runs operator-supplied C# source code in memory.",
+          "why_it_matters": "The backdoor’s behavior can be changed after infection, complicating detection and response.",
+          "recommended_attention": "Defenders should review Windows systems for suspicious in-memory execution and related activity."
+        },
+        {
+          "heading": "Unpatched orjson vulnerabilities",
+          "what_happened": "Multiple critical flaws in the orjson Python library remain unpatched and could allow privilege escalation, access to sensitive information, and arbitrary code execution.",
+          "why_it_matters": "A commonly used software component can create a broad downstream exposure when embedded in applications.",
+          "recommended_attention": "Inventory deployments using orjson and prioritize remediation when fixes become available."
+        },
+        {
+          "heading": "FL Studio code execution flaw",
+          "what_happened": "Image-Line urged users to install an important update fixing a code execution flaw affecting versions from FruityLoops 2.7 through 2026.1. A crafted project file can run code on a user’s computer.",
+          "why_it_matters": "Opening a malicious project file could lead directly to code execution.",
+          "recommended_attention": "Update FL Studio before opening project files from untrusted sources."
+        },
+        {
+          "heading": "EVE Online identity exposure",
+          "what_happened": "Fenris Creations warned that a data breach affecting EVE Online players could allow a threat actor to link in-game characters to real-world identities.",
+          "why_it_matters": "The breach creates privacy and personal-safety concerns for affected players.",
+          "recommended_attention": "Affected users should review account security and watch for targeted abuse or phishing."
+        },
+        {
+          "heading": "Chaos ransomware sites seized",
+          "what_it_happened": "German investigators seized Chaos ransomware sites and confirmed a link to the BlackSuit ransomware operation after continuing investigations following a July 2025 BlackSuit takedown.",
+          "why_it_matters": "The action provides a law-enforcement disruption against an established ransomware operation.",
+          "recommended_attention": "Organizations should remain alert to related ransomware activity and maintain response readiness."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "published_at": "2026-12-12T10:53:27+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "category": "Cloud and infrastructure security",
+        "summary": "HashiCorp said unauthorized access to its hosted HCP Terraform service affected a small subset of customers. The service has remained offline since Wednesday.",
+        "why_it_matters": "The incident affects a hosted infrastructure-management platform and some customers directly."
+      },
+      {
+        "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+        "published_at": "2026-12-11T20:16:48+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+        "category": "Data breach",
+        "summary": "A breach at third-party payment provider APEXX exposed the personal information of approximately 500,000 Ryanair passengers.",
+        "why_it_matters": "The incident shows how a supplier compromise can affect a large customer population."
+      },
+      {
+        "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+        "published_at": "2026-12-11T16:41:37+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "category": "Vulnerability exploitation",
+        "summary": "Threat actors exploited a critical Vite vulnerability to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control framework.",
+        "why_it_matters": "The flaw is being used in attacks against a widely used frontend build tool and development server."
+      },
+      {
+        "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+        "published_at": "2026-12-12T10:10:06+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+        "category": "Web server compromise",
+        "summary": "Attackers using the NemesIIS flaw searched compromised ASP.NET servers for machine keys, database credentials, and other secrets. Other threat actors also began probing the newly patched IIS2Bleed flaw in Microsoft HTTP.sys.",
+        "why_it_matters": "The activity combines post-compromise secret hunting with early probing of another Microsoft server vulnerability."
+      },
+      {
+        "title": "Czech government shuts down IT systems to contain cyberattack",
+        "published_at": "2026-12-11T18:20:25+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+        "category": "Government cyberattack",
+        "summary": "The Czech Ministry of the Interior shut down its IT systems as a precaution after describing a cyberattack as very serious and powerful.",
+        "why_it_matters": "The disruption affects government systems and illustrates the operational impact of a serious cyberattack."
+      },
+      {
+        "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+        "published_at": "2026-12-12T11:48:35+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "category": "Cryptocurrency security",
+        "summary": "Ledger said a flaw could allow an attacker to derive a private key after it signed enough transactions. The issue affects Taproot accounts using an older Ledger Bitcoin app and seven other applications.",
+        "why_it_matters": "Successful exploitation could put cryptocurrency private keys and funds at risk."
+      },
+      {
+        "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+        "published_at": "2026-12-13T06:14:43+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+        "category": "Cyber espionage",
+        "summary": "A China-nexus threat actor used lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with the goal of delivering the Sliver implant.",
+        "why_it_matters": "The campaign demonstrates how timely disaster themes can support targeted cyber-espionage activity."
+      },
+      {
+        "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+        "published_at": "2026-12-12T09:44:28+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+        "category": "Malware and espionage",
+        "summary": "Attackers suspected of belonging to Russia’s Turla espionage group used a Windows backdoor that compiles and runs operator-supplied C# source code in memory.",
+        "why_it_matters": "The backdoor’s behavior can be changed after infection, complicating detection and response."
+      },
+      {
+        "title": "Unpatched critical orjson Python library flaws allow code execution",
+        "published_at": "2026-12-11T17:48:35+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+        "category": "Software vulnerability",
+        "summary": "Multiple critical flaws in the orjson Python library remain unpatched and could allow privilege escalation, access to sensitive information, and arbitrary code execution.",
+        "why_it_matters": "A commonly used software component can create broad downstream exposure when embedded in applications."
+      },
+      {
+        "title": "FL Studio tells users 'please update' to fix code execution flaw",
+        "published_at": "2026-12-11T17:30:58+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+        "category": "End-user software security",
+        "summary": "Image-Line urged users to install an important update fixing a code execution flaw affecting versions from FruityLoops 2.7 through 2026.1. A crafted project file can run code on a user’s computer.",
+        "why_it_matters": "Opening a malicious project file could lead directly to code execution."
+      },
+      {
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "published_at": "2026-12-12T17:50:56+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "category": "Privacy and data breach",
+        "summary": "Fenris Creations warned that a data breach affecting EVE Online players could allow a threat actor to link in-game characters to real-world identities.",
+        "why_it_matters": "The breach creates privacy and personal-safety concerns for affected players."
+      },
+      {
+        "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+        "published_at": "2026-12-11T17:09:20+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+        "category": "Ransomware disruption",
+        "summary": "German investigators seized Chaos ransomware sites and confirmed a link to the BlackSuit ransomware operation after continuing investigations following a July 2025 BlackSuit takedown.",
+        "why_it_matters": "The action provides a law-enforcement disruption against an established ransomware operation."
+      }
+    ],
+    "generated_at": "2026-12-13T13:00:08.047220+00:00",
+    "window_start": "2026-12-11T13:00:08.047220+00:00",
+    "window_end": "2026-12-13T13:00:08.047220+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity news briefing. HashiCorp says unauthorized access to its hosted Terraform service affected a small subset of customers, while the service remains offline. Ryanair disclosed that a breach at payment provider APEXX exposed information belonging to about 500,000 passengers. Attackers are exploiting a critical Vite flaw to deliver the Havoc command-and-control framework, and NemesIIS attackers are searching compromised ASP.NET servers for keys and credentials. The Czech Interior Ministry took its information-technology systems offline after a serious cyberattack. Ledger is urging affected users to update applications and move funds because a signing flaw may expose private keys. A China-linked group used Nepal-Tibet flood lures in phishing against Tibetan organizations to deliver the Sliver implant. Microsoft also detailed ShadowWraith, a Windows backdoor that compiles and runs C-sharp code in memory. Other notable developments include critical unpatched orjson flaws, a code-execution issue in FL Studio, an EVE Online identity-exposure breach, and the seizure of Chaos ransomware sites linked to BlackSuit."
+  }
+}
