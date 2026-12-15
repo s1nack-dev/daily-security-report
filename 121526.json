@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing: December 15, 2026",
+    "overview": {
+      "executive_summary": "The most consequential developments include active exploitation of a critical Microsoft IIS and ASP.NET flaw, major supply-chain compromises, a large Microsoft 365 phishing campaign, an international Akira ransomware disruption, and several significant data breaches.",
+      "sections": [
+        {
+          "heading": "Self-spreading NemesIIS worm targets Microsoft servers",
+          "what_happened": "A self-spreading worm is exploiting CVE-2026-142748, a critical unauthenticated remote-code-execution flaw in Microsoft ASP.NET and IIS systems.",
+          "why_it_matters": "The malware can scan for vulnerable servers and spread across exposed environments.",
+          "recommended_attention": "Patch affected Microsoft IIS and ASP.NET systems and investigate for exploitation."
+        },
+        {
+          "heading": "Microsoft 365 flaw enabled brand impersonation",
+          "what_happened": "Attackers used a Microsoft 365 flaw known as SoftSeal to send more than 10 million phishing emails impersonating over 100 trusted brands while passing email authentication checks.",
+          "why_it_matters": "Messages could reach inboxes while appearing to have passed security controls.",
+          "recommended_attention": "Review Microsoft 365 email-security configurations and investigate suspicious brand-impersonation campaigns."
+        },
+        {
+          "heading": "Akira ransomware infrastructure disrupted",
+          "what_happened": "An international law-enforcement operation seized or disrupted more than 300 Akira servers and domains, arrested a suspected member in Romania, and seized more than three million euros in cryptocurrency and fiat currency.",
+          "why_it_matters": "The action targets infrastructure supporting a ransomware group responsible for victims globally.",
+          "recommended_attention": "Monitor for changes in Akira activity and use the disruption to review ransomware defenses and recovery plans."
+        },
+        {
+          "heading": "Mailbird installers compromised",
+          "what_happened": "Official Windows installers and in-app updates for Mailbird Next were modified to include malware. Genuine and tampered packages shared version 4.38.2.",
+          "why_it_matters": "A trusted software distribution channel could provide attackers access to affected Windows systems.",
+          "recommended_attention": "Verify Mailbird installations and updates, especially version 4.38.2, and investigate affected endpoints."
+        },
+        {
+          "heading": "Vite flaw used to target AI coding tools",
+          "what_happened": "Attackers exploited CVE-2026-140097 in Vite to deliver an implant designed to steal credentials and tokens associated with Claude Code, Codex, Antigravity, and Gemini CLI.",
+          "why_it_matters": "Developer environments and artificial intelligence coding tools may expose valuable credentials and tokens.",
+          "recommended_attention": "Patch affected Vite deployments and audit developer systems for stolen or exposed credentials and tokens."
+        },
+        {
+          "heading": "Mitel issues hardening guidance for actively exploited flaws",
+          "what_happened": "Mitel released a revised hardening script for MiCollab and MiVoice Business Solution Virtual Instance systems after reporting active exploitation of security flaws ahead of patches.",
+          "why_it_matters": "Internet-accessible communications systems may be exposed before fixes are available.",
+          "recommended_attention": "Apply the revised hardening script and prioritize systems accessible from untrusted networks."
+        },
+        {
+          "heading": "Zotero MCP package hijacked",
+          "what_happened": "Threat actors compromised the official zotero-mcp-server Python package, which connects artificial intelligence assistants to Zotero, to deliver a malware loader targeting Windows and macOS.",
+          "why_it_matters": "A package used in AI assistant workflows became a distribution channel for malware across multiple operating systems.",
+          "recommended_attention": "Review installations of zotero-mcp-server and inspect systems for the delivered loader."
+        },
+        {
+          "heading": "Malicious Firefox extensions target corporate banking users",
+          "what_happened": "Researchers identified 19 malicious Firefox add-ons posing as diagnostic tools and targeting Banco do Brasil corporate customers by harvesting banking credentials, cookies, and one-time codes.",
+          "why_it_matters": "Browser extensions can capture authentication data from banking sessions.",
+          "recommended_attention": "Remove the identified add-ons and review browser-extension controls on corporate systems."
+        },
+        {
+          "heading": "Etherscan reports exploitation of ASP.NET and IIS flaws",
+          "what_happened": "Etherscan disclosed that attackers compromised some servers by exploiting two Microsoft flaws known as NemesIIS and IIS2Bleed.",
+          "why_it_matters": "The incident demonstrates that recently disclosed Microsoft server flaws are affecting real organizations.",
+          "recommended_attention": "Prioritize remediation of exposed ASP.NET and IIS systems and investigate related indicators."
+        },
+        {
+          "heading": "Woolworths reports major sales loss after cyberattacks",
+          "what_happened": "Australian retailer Woolworths reported 180 million dollars in sales losses after a cyberattack forced it to shut down online shopping the previous week.",
+          "why_it_matters": "The incident shows how cyberattacks can directly disrupt retail operations and revenue.",
+          "recommended_attention": "Review resilience for customer-facing commerce systems and operational continuity plans."
+        },
+        {
+          "heading": "Barnes and Noble discloses customer data exposure",
+          "what_happened": "Barnes and Noble warned customers that their data was exposed after hackers breached one of its service providers.",
+          "why_it_matters": "Third-party compromise can expose customer information beyond an organization’s direct systems.",
+          "recommended_attention": "Assess service-provider access, breach notification obligations, and exposed customer data."
+        },
+        {
+          "heading": "Deloitte reports payroll-information breach",
+          "what_happened": "Deloitte notified employees that attackers accessed payroll records and personal information in September.",
+          "why_it_matters": "Payroll data contains sensitive employee and personal information attractive to attackers.",
+          "recommended_attention": "Review payroll-system access, affected records, and protections for impacted employees."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+        "published_at": "2026-12-15T09:27:30+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+        "category": "Vulnerability exploitation",
+        "summary": "A self-spreading worm is exploiting CVE-2026-142748, a critical unauthenticated remote-code-execution flaw in Microsoft ASP.NET and IIS systems.",
+        "why_it_matters": "The malware can scan for vulnerable servers and spread across exposed environments."
+      },
+      {
+        "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+        "published_at": "2026-12-14T17:01:55+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+        "category": "Phishing",
+        "summary": "Attackers used a Microsoft 365 flaw known as SoftSeal to send more than 10 million phishing emails impersonating over 100 trusted brands while passing email authentication checks.",
+        "why_it_matters": "Messages could reach inboxes while appearing to have passed security controls."
+      },
+      {
+        "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+        "published_at": "2026-12-14T16:52:05+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+        "category": "Law enforcement",
+        "summary": "An international law-enforcement operation seized or disrupted more than 300 Akira servers and domains, arrested a suspected member in Romania, and seized more than three million euros in cryptocurrency and fiat currency.",
+        "why_it_matters": "The action targets infrastructure supporting a ransomware group responsible for victims globally."
+      },
+      {
+        "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+        "published_at": "2026-12-14T10:59:08+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+        "category": "Supply-chain compromise",
+        "summary": "Official Windows installers and in-app updates for Mailbird Next were modified to include malware. Genuine and tampered packages shared version 4.38.2.",
+        "why_it_matters": "A trusted software distribution channel could provide attackers access to affected Windows systems."
+      },
+      {
+        "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+        "published_at": "2026-12-14T07:57:25+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+        "category": "Developer security",
+        "summary": "Attackers exploited CVE-2026-140097 in Vite to deliver an implant designed to steal credentials and tokens associated with Claude Code, Codex, Antigravity, and Gemini CLI.",
+        "why_it_matters": "Developer environments and artificial intelligence coding tools may expose valuable credentials and tokens."
+      },
+      {
+        "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+        "published_at": "2026-12-14T07:48:35+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+        "category": "Active exploitation",
+        "summary": "Mitel released a revised hardening script for MiCollab and MiVoice Business Solution Virtual Instance systems after reporting active exploitation of security flaws ahead of patches.",
+        "why_it_matters": "Internet-accessible communications systems may be exposed before fixes are available."
+      },
+      {
+        "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+        "published_at": "2026-12-14T13:16:08+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+        "category": "Package compromise",
+        "summary": "Threat actors compromised the official zotero-mcp-server Python package, which connects artificial intelligence assistants to Zotero, to deliver a malware loader targeting Windows and macOS.",
+        "why_it_matters": "A package used in AI assistant workflows became a distribution channel for malware across multiple operating systems."
+      },
+      {
+        "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+        "published_at": "2026-12-15T08:46:42+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+        "category": "Browser security",
+        "summary": "Researchers identified 19 malicious Firefox add-ons posing as diagnostic tools and targeting Banco do Brasil corporate customers by harvesting banking credentials, cookies, and one-time codes.",
+        "why_it_matters": "Browser extensions can capture authentication data from banking sessions."
+      },
+      {
+        "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+        "published_at": "2026-12-14T10:03:00+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+        "category": "Data breach",
+        "summary": "Etherscan disclosed that attackers compromised some servers by exploiting two Microsoft flaws known as NemesIIS and IIS2Bleed.",
+        "why_it_matters": "The incident demonstrates that recently disclosed Microsoft server flaws are affecting real organizations."
+      },
+      {
+        "title": "Woolworths reports $180 million sales loss after cyberattacks",
+        "published_at": "2026-12-15T11:14:19+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+        "category": "Business disruption",
+        "summary": "Australian retailer Woolworths reported 180 million dollars in sales losses after a cyberattack forced it to shut down online shopping the previous week.",
+        "why_it_matters": "The incident shows how cyberattacks can directly disrupt retail operations and revenue."
+      },
+      {
+        "title": "Barnes & Noble discloses data breach exposing customer info",
+        "published_at": "2026-12-15T07:29:12+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+        "category": "Data breach",
+        "summary": "Barnes and Noble warned customers that their data was exposed after hackers breached one of its service providers.",
+        "why_it_matters": "Third-party compromise can expose customer information beyond an organization’s direct systems."
+      },
+      {
+        "title": "Deloitte discloses data breach affecting employee payroll info",
+        "published_at": "2026-12-14T10:40:07+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+        "category": "Data breach",
+        "summary": "Deloitte notified employees that attackers accessed payroll records and personal information in September.",
+        "why_it_matters": "Payroll data contains sensitive employee and personal information attractive to attackers."
+      }
+    ],
+    "generated_at": "2026-12-15T13:00:03.485662+00:00",
+    "window_start": "2026-12-13T13:00:03.485662+00:00",
+    "window_end": "2026-12-15T13:00:03.485662+00:00"
+  },
+  "tts": {
+    "text": "Here is today’s cybersecurity briefing. A self-spreading worm is exploiting a critical Microsoft ASP.NET and Internet Information Services, or IIS, flaw, making exposed servers a high priority for patching and investigation. Attackers also abused a Microsoft 365 flaw to send more than ten million phishing emails impersonating over one hundred trusted brands while passing email checks. Law enforcement disrupted Akira ransomware infrastructure, seizing or disrupting more than three hundred servers and domains and arresting a suspected member. Supply-chain risk remains prominent: compromised Mailbird installers delivered malware, while a hijacked Zotero MCP Python package targeted Windows and macOS. Developers should also review the Vite flaw being used to steal credentials and tokens from artificial intelligence coding tools. Mitel issued hardening guidance for actively exploited communications-system flaws. Finally, major incidents affected Etherscan, Woolworths, Barnes and Noble, and Deloitte, highlighting risks to exposed servers, retail operations, customer data, and payroll information."
+  }
+}
