@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 16, 2026",
+    "overview": {
+      "executive_summary": "The most consequential candidates center on active exploitation, ransomware activity, supply-chain compromise, major data breaches, and critical industrial-control vulnerabilities. CISA added VMware vCenter and ONLYOFFICE flaws to its Known Exploited Vulnerabilities catalog, while attackers continued exploiting the critical NemesIIS flaw in Microsoft IIS and a SAP NetWeaver authentication issue. Several incidents affected large organizations, including Allstate, MetLife, Redsys, and Woolworths.",
+      "sections": [
+        {
+          "heading": "CISA adds two vulnerabilities to its exploited-threat catalog",
+          "what_happened": "CISA added CVE-2026-123903 affecting VMware vCenter Server and CVE-2026-142119 affecting ONLYOFFICE Workspace to its Known Exploited Vulnerabilities catalog, citing active exploitation.",
+          "why_it_matters": "The catalog additions identify both vulnerabilities as active exploitation risks and require heightened remediation priority for affected federal environments.",
+          "recommended_attention": "Check exposed VMware vCenter Server and ONLYOFFICE Workspace systems, prioritize remediation, and assess whether compromise occurred."
+        },
+        {
+          "heading": "Self-spreading malware targets vulnerable Microsoft IIS servers",
+          "what_happened": "Researchers disclosed a self-spreading worm exploiting the critical Microsoft ASP.NET vulnerability CVE-2026-142748, also called NemesIIS, to breach vulnerable Microsoft IIS servers. Related reporting said attackers were automating exploitation.",
+          "why_it_matters": "The flaw allows unauthenticated remote code execution, while self-spreading behavior increases the risk of rapid compromise across exposed systems.",
+          "recommended_attention": "Identify vulnerable Microsoft IIS and ASP.NET systems, apply available fixes, and investigate for worm activity."
+        },
+        {
+          "heading": "Allstate attributes service disruptions to AI-driven cyberattacks",
+          "what_happened": "Allstate blamed service disruptions that began in mid-November on artificial intelligence-driven cyberattacks.",
+          "why_it_matters": "The incident affected a major insurer and demonstrates the operational impact associated with the reported attack activity.",
+          "recommended_attention": "Track further disclosures from Allstate and review resilience plans for prolonged service disruption."
+        },
+        {
+          "heading": "MetLife discloses breach of group benefits portals",
+          "what_happened": "MetLife confirmed that attackers breached its U.S. group benefits portals and that some systems were taken offline.",
+          "why_it_matters": "The incident involves a major financial services company and potentially affected customer-facing benefits systems.",
+          "recommended_attention": "Monitor MetLife’s disclosures for details on affected information and response actions."
+        },
+        {
+          "heading": "Redsys reports payment-gateway breach affecting 500,000 cards",
+          "what_happened": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards.",
+          "why_it_matters": "The reported scale makes this a significant payment-sector incident with potential effects across many cardholders and merchants.",
+          "recommended_attention": "Organizations using the affected gateway should follow Redsys guidance and assess payment-card exposure."
+        },
+        {
+          "heading": "DEUTZ diagnostic-software updates hijacked to deliver infostealer",
+          "what_happened": "Attackers compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. Hundreds of organizations were reportedly affected.",
+          "why_it_matters": "The incident is a software supply-chain compromise in which trusted updates were used to distribute malware.",
+          "recommended_attention": "Review SerDia update activity, isolate suspicious systems, and investigate for information-stealing malware."
+        },
+        {
+          "heading": "International operation takes down Akira ransomware infrastructure",
+          "what_happened": "An operation called Dystopia seized more than 300 servers and domains associated with Akira ransomware, involving €3 million and the arrest of a 25-year-old Ukrainian citizen in Romania.",
+          "why_it_matters": "The action disrupted infrastructure associated with a ransomware group described as responsible for hundreds of victims and hundreds of millions of dollars in extorted funds.",
+          "recommended_attention": "Check incident-response intelligence for Akira-related infrastructure and reassess ransomware exposure."
+        },
+        {
+          "heading": "Schneider Electric products affected by critical CODESYS flaw",
+          "what_happened": "Schneider Electric reported that CVE-2026-127148, a critical vulnerability affecting the CODESYS Control runtime, impacts multiple Modicon, PacDrive, EcoStruxure Microgrid, and battery-energy-storage products. The vulnerability could allow unauthenticated remote code execution.",
+          "why_it_matters": "The affected products include industrial-control and energy-related systems, and exploitation could disrupt operations or compromise systems.",
+          "recommended_attention": "Identify affected Schneider Electric products and apply the listed mitigations while awaiting or implementing remediation."
+        },
+        {
+          "heading": "Siemens SENTRON device exposed to critical Linux kernel flaw",
+          "what_happened": "CISA reported that Siemens SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432, a use-after-free vulnerability in Linux kernel IPv4 TCP handling. An unauthenticated remote attacker could cause memory corruption, denial of service, or potentially execute arbitrary code.",
+          "why_it_matters": "The advisory carries a CVSS score of 9.8 and affects an energy and critical-manufacturing device.",
+          "recommended_attention": "Apply available Siemens guidance and use recommended mitigations where fixes are not yet available."
+        },
+        {
+          "heading": "Siemens SICAM configurator has critical path-traversal flaw",
+          "what_happened": "CISA reported that Siemens SICAM FCM Configurator contains CVE-2026-121879, a directory path-traversal vulnerability that can overwrite local files and lead to arbitrary code execution. No fix is currently available.",
+          "why_it_matters": "The vulnerability has a CVSS score of 9.8, requires no authentication according to the supplied vector, and currently lacks a vendor fix.",
+          "recommended_attention": "Implement Siemens mitigations, restrict exposure, and monitor for suspicious file changes or execution."
+        },
+        {
+          "heading": "Attackers exploit maximum-severity SAP NetWeaver flaw",
+          "what_happened": "Threat actors are actively exploiting CVE-2026-120017, a patched SAP NetWeaver AS ABAP and ABAP Platform missing-authentication vulnerability with a CVSS score of 10.0, to target privileged accounts.",
+          "why_it_matters": "The combination of active exploitation, maximum severity, and privileged-account targeting creates a high-priority enterprise risk.",
+          "recommended_attention": "Confirm that SAP updates were applied and review authentication logs and privileged-account activity."
+        },
+        {
+          "heading": "Oracle database flaw enables server-command execution without login",
+          "what_happened": "A flaw in Oracle Database allows an attacker with network access to run operating-system commands on the hosting server without a database account. Oracle fixed the issue in its monthly security update, and the discovering firm calls it Oracle24Shell.",
+          "why_it_matters": "Unauthenticated command execution on database hosts could expose both the database environment and the underlying server.",
+          "recommended_attention": "Apply Oracle’s security update and restrict network access to affected database services."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+        "published_at": "2026-12-15T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+        "category": "Active exploitation",
+        "summary": "CISA added CVE-2026-123903 affecting VMware vCenter Server and CVE-2026-142119 affecting ONLYOFFICE Workspace to its Known Exploited Vulnerabilities catalog, citing active exploitation.",
+        "why_it_matters": "The catalog additions identify both vulnerabilities as active exploitation risks and require heightened remediation priority for affected federal environments."
+      },
+      {
+        "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+        "published_at": "2026-12-15T09:27:30+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+        "category": "Malware and exploitation",
+        "summary": "Researchers disclosed a self-spreading worm exploiting CVE-2026-142748, also known as NemesIIS, to breach vulnerable Microsoft IIS servers. Related reporting said attackers were automating exploitation.",
+        "why_it_matters": "The flaw allows unauthenticated remote code execution, while self-spreading behavior increases the risk of rapid compromise across exposed systems."
+      },
+      {
+        "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+        "published_at": "2026-12-16T09:34:00+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+        "category": "Incident response",
+        "summary": "Allstate blamed service disruptions that began in mid-November on artificial intelligence-driven cyberattacks.",
+        "why_it_matters": "The incident affected a major insurer and demonstrates the operational impact associated with the reported attack activity."
+      },
+      {
+        "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+        "published_at": "2026-12-16T07:19:18+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+        "category": "Data breach",
+        "summary": "MetLife confirmed that attackers breached its U.S. group benefits portals and that some systems were taken offline.",
+        "why_it_matters": "The incident involves a major financial services company and potentially affected customer-facing benefits systems."
+      },
+      {
+        "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+        "published_at": "2026-12-15T20:53:52+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+        "category": "Payment security",
+        "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards.",
+        "why_it_matters": "The reported scale makes this a significant payment-sector incident with potential effects across many cardholders and merchants."
+      },
+      {
+        "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+        "published_at": "2026-12-15T20:00:03+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+        "category": "Supply-chain compromise",
+        "summary": "Attackers compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. Hundreds of organizations were reportedly affected.",
+        "why_it_matters": "The incident is a software supply-chain compromise in which trusted updates were used to distribute malware."
+      },
+      {
+        "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+        "published_at": "2026-12-14T16:52:05+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+        "category": "Ransomware",
+        "summary": "An operation called Dystopia seized more than 300 servers and domains associated with Akira ransomware, involving €3 million and the arrest of a 25-year-old Ukrainian citizen in Romania.",
+        "why_it_matters": "The action disrupted infrastructure associated with a ransomware group described as responsible for hundreds of victims and hundreds of millions of dollars in extorted funds."
+      },
+      {
+        "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+        "published_at": "2026-12-15T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+        "category": "Industrial control systems",
+        "summary": "Schneider Electric reported that CVE-2026-127148, a critical vulnerability affecting the CODESYS Control runtime, impacts multiple Modicon, PacDrive, EcoStruxure Microgrid, and battery-energy-storage products. The vulnerability could allow unauthenticated remote code execution.",
+        "why_it_matters": "The affected products include industrial-control and energy-related systems, and exploitation could disrupt operations or compromise systems."
+      },
+      {
+        "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+        "published_at": "2026-12-15T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+        "category": "Industrial control systems",
+        "summary": "CISA reported that Siemens SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432, a use-after-free vulnerability in Linux kernel IPv4 TCP handling. An unauthenticated remote attacker could cause memory corruption, denial of service, or potentially execute arbitrary code.",
+        "why_it_matters": "The advisory carries a CVSS score of 9.8 and affects an energy and critical-manufacturing device."
+      },
+      {
+        "title": "Siemens SICAM FCM Configurator",
+        "published_at": "2026-12-15T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+        "category": "Industrial control systems",
+        "summary": "CISA reported that Siemens SICAM FCM Configurator contains CVE-2026-121879, a directory path-traversal vulnerability that can overwrite local files and lead to arbitrary code execution. No fix is currently available.",
+        "why_it_matters": "The vulnerability has a CVSS score of 9.8, requires no authentication according to the supplied vector, and currently lacks a vendor fix."
+      },
+      {
+        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+        "published_at": "2026-12-16T10:24:02+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "category": "Enterprise software",
+        "summary": "Threat actors are actively exploiting CVE-2026-120017, a patched SAP NetWeaver AS ABAP and ABAP Platform missing-authentication vulnerability with a CVSS score of 10.0, to target privileged accounts.",
+        "why_it_matters": "The combination of active exploitation, maximum severity, and privileged-account targeting creates a high-priority enterprise risk."
+      },
+      {
+        "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+        "published_at": "2026-12-16T06:26:32+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+        "category": "Database security",
+        "summary": "A flaw in Oracle Database allows an attacker with network access to run operating-system commands on the hosting server without a database account. Oracle fixed the issue in its monthly security update, and the discovering firm calls it Oracle24Shell.",
+        "why_it_matters": "Unauthenticated command execution on database hosts could expose both the database environment and the underlying server."
+      }
+    ],
+    "generated_at": "2026-12-16T13:00:03.388580+00:00",
+    "window_start": "2026-12-14T13:00:03.388580+00:00",
+    "window_end": "2026-12-16T13:00:03.388580+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity briefing. The biggest priority is active exploitation. CISA, the Cybersecurity and Infrastructure Security Agency, added VMware vCenter and ONLYOFFICE flaws to its Known Exploited Vulnerabilities catalog. At the same time, a self-spreading worm is targeting Microsoft IIS servers through the critical NemesIIS flaw, which enables remote code execution. Major organizations also reported serious incidents: Allstate linked service disruptions to artificial intelligence-driven cyberattacks, MetLife disclosed a breach of U.S. benefits portals, and payment processor Redsys reported exposure involving 500,000 cards. A supply-chain attack also hijacked DEUTZ SerDia updates to deliver information-stealing malware. On the industrial side, Schneider Electric products face a critical CODESYS vulnerability, while Siemens reported critical flaws affecting SENTRON and SICAM systems. Finally, attackers are exploiting a maximum-severity SAP NetWeaver authentication flaw targeting privileged accounts, and an Oracle Database issue can enable server-command execution without a login. The practical takeaway is straightforward: prioritize exposed systems, apply available fixes, investigate signs of compromise, and pay special attention to trusted software updates and industrial-control environments."
+  }
+}
