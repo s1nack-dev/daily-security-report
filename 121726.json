@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing",
+    "overview": {
+      "executive_summary": "The most consequential developments include active exploitation of major firewall, enterprise platform, database, and content-management flaws; destructive malware activity; and software supply-chain compromise. Several incidents involve vulnerabilities added to CISA's Known Exploited Vulnerabilities catalog or confirmed exploitation in the wild.",
+      "sections": [
+        {
+          "heading": "CISA adds 22 exploited vulnerabilities",
+          "what_happened": "CISA added 22 vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation.",
+          "why_it_matters": "The catalog spans products including Zyxel firewalls, Apple products, Apache Tomcat, Chromium, Argo CD, Grafana, Liferay, Next.js, and others.",
+          "recommended_attention": "Review affected assets and prioritize remediation for systems matching the listed vulnerabilities."
+        },
+        {
+          "heading": "Cisco ASA and FTD VPN flaw exploited",
+          "what_happened": "Cisco disclosed an actively exploited CVSS 10.0 vulnerability in Secure Firewall ASA and FTD software. An unauthenticated remote attacker could run code as root or crash the device when the remote-access VPN web server is enabled.",
+          "why_it_matters": "Successful exploitation could give attackers complete control of affected firewall devices.",
+          "recommended_attention": "Identify exposed ASA and FTD systems with remote-access VPN enabled and apply Cisco's available remediation."
+        },
+        {
+          "heading": "FortiWeb attackers plant administrator backdoors",
+          "what_happened": "Attackers exploited a critical Fortinet FortiWeb path-traversal flaw to bypass authentication and execute requests as an administrator. The attacks were used to create rogue accounts, steal configurations, and access internal applications.",
+          "why_it_matters": "Malicious administrator accounts may survive patching and provide persistent access.",
+          "recommended_attention": "Patch affected FortiWeb systems and investigate administrator accounts, configurations, and internal access."
+        },
+        {
+          "heading": "U.S. Justice Department emergency alert system breached",
+          "what_happened": "Hackers breached a U.S. Justice Department system used to send emergency alerts to federal personnel using AI-assisted attack tools. Files believed to include employee phone numbers and text communications were copied, and the system was taken offline.",
+          "why_it_matters": "The incident affected a system handling sensitive employee communications and emergency alerts.",
+          "recommended_attention": "Treat the incident as a potential exposure of employee contact and message data."
+        },
+        {
+          "heading": "VMware vCenter and ONLYOFFICE flaws added to KEV",
+          "what_happened": "CISA added critical vulnerabilities affecting VMware vCenter Server and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities catalog, citing active exploitation. The flaws can enable unauthenticated access and arbitrary command execution.",
+          "why_it_matters": "These products may provide attackers a path into enterprise environments without valid credentials.",
+          "recommended_attention": "Locate affected deployments and prioritize patching and exposure reduction."
+        },
+        {
+          "heading": "Oracle24Shell enables unauthenticated server commands",
+          "what_happened": "A flaw in Oracle Database's XML DB allows an attacker with network access to run operating-system commands on the host without a database account. Oracle fixed the issue in its monthly security update.",
+          "why_it_matters": "The 24-year-old flaw could enable remote command execution with system privileges.",
+          "recommended_attention": "Apply Oracle's security update and review network exposure for Oracle Database systems."
+        },
+        {
+          "heading": "Drupal JSON:API flaw actively exploited",
+          "what_happened": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data. Fixed versions were released for supported branches and, as an exception, Drupal 10.",
+          "why_it_matters": "Affected sites with the module installed may expose data that should be restricted.",
+          "recommended_attention": "Determine whether JSON:API is installed and update to a fixed Drupal version."
+        },
+        {
+          "heading": "Barracuda email gateways compromised",
+          "what_happened": "Attackers exploited a critical flaw in Barracuda Email Security Gateway appliances to gain root access, install persistent malicious files, and remove log entries. Barracuda identified exploitation affecting a limited number of appliances and released a patch.",
+          "why_it_matters": "Email security gateways sit at a sensitive control point, and log removal can hinder investigation.",
+          "recommended_attention": "Patch affected appliances and inspect them for persistence and altered logs."
+        },
+        {
+          "heading": "RandReaper UEFI wiper destroys disk data",
+          "what_happened": "A Rust-based UEFI wiper called RandReaper was deployed against an Israeli company with defense-industry connections. It was designed to erase fixed and removable drives while appearing to run Windows CHKDSK.",
+          "why_it_matters": "UEFI-level destructive malware can render systems inoperable and disguise the destructive activity.",
+          "recommended_attention": "Review destructive-attack detections and protect recovery assets and removable media."
+        },
+        {
+          "heading": "Redis engineering accounts hijacked",
+          "what_happened": "An attacker used two Redis engineers' GitHub accounts to push secret-dumping workflows to nine Redis repositories. The workflows reached toward the build system holding the key used to sign Redis Linux packages, and the attacker obtained secrets.",
+          "why_it_matters": "Compromise of development accounts and signing infrastructure creates software supply-chain risk.",
+          "recommended_attention": "Audit repository workflows, rotate exposed secrets, and verify package-signing controls."
+        },
+        {
+          "heading": "SAP NetWeaver maximum-severity flaw exploited",
+          "what_happened": "Threat actors are actively exploiting a patched CVSS 10.0 missing-authentication flaw in SAP NetWeaver AS ABAP and ABAP Platform to target privileged accounts.",
+          "why_it_matters": "SAP systems often contain sensitive business processes and privileged access paths.",
+          "recommended_attention": "Confirm that the relevant SAP update is installed and review privileged-account activity."
+        },
+        {
+          "heading": "Linux Dirty Wrap enables local root access",
+          "what_happened": "A newly disclosed Linux kernel flaw in kTLS lets an unprivileged local user gain root on affected systems. A researcher also reported using it to escape from Docker containers to the host under certain conditions.",
+          "why_it_matters": "The flaw can enable privilege escalation and may increase container-to-host risk.",
+          "recommended_attention": "Identify affected kernel versions and prioritize updates for multi-user and containerized systems."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+        "published_at": "2026-12-16T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+        "category": "Vulnerability exploitation",
+        "summary": "CISA added 22 new vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation.",
+        "why_it_matters": "The additions affect a broad set of widely used products, including firewalls, browsers, servers, enterprise platforms, and development tools."
+      },
+      {
+        "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+        "published_at": "2026-12-16T18:49:03+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "category": "Network security",
+        "summary": "Cisco warned that an actively exploited CVSS 10.0 flaw in Secure Firewall ASA and FTD software could let unauthenticated remote attackers run code as root or crash devices when remote-access VPN is enabled.",
+        "why_it_matters": "Firewall takeover could expose internal networks and provide attackers complete control of affected devices."
+      },
+      {
+        "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+        "published_at": "2026-12-17T05:16:22+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "category": "Network security",
+        "summary": "Attackers are exploiting a critical FortiWeb path-traversal flaw to bypass authentication and execute requests as an administrator, including planting backdoors and creating rogue accounts.",
+        "why_it_matters": "Backdoors and stolen configurations can preserve access even after the underlying vulnerability is patched."
+      },
+      {
+        "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+        "published_at": "2026-12-17T08:01:26+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+        "category": "Data breach",
+        "summary": "Hackers breached a U.S. Justice Department system used to send emergency alerts to federal personnel. Files believed to include phone numbers and text communications were copied, and the system was taken offline.",
+        "why_it_matters": "The incident involved sensitive employee communications and a system supporting emergency alerts."
+      },
+      {
+        "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+        "published_at": "2026-12-16T05:46:48+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+        "category": "Vulnerability exploitation",
+        "summary": "CISA added critical VMware vCenter Server and ONLYOFFICE Workspace flaws to its Known Exploited Vulnerabilities catalog, citing active exploitation and risks including unauthenticated access and arbitrary command execution.",
+        "why_it_matters": "These enterprise platforms can provide attackers access to sensitive environments without valid credentials."
+      },
+      {
+        "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+        "published_at": "2026-12-16T06:26:32+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+        "category": "Database security",
+        "summary": "A flaw in Oracle Database's XML DB allows attackers with network access to run operating-system commands on the hosting server without a database account. Oracle fixed the flaw in its monthly security update.",
+        "why_it_matters": "Unauthenticated remote command execution with system privileges creates a serious risk for exposed database servers."
+      },
+      {
+        "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+        "published_at": "2026-12-17T07:14:15+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+        "category": "Web application security",
+        "summary": "Attackers are exploiting a critical Drupal core JSON:API vulnerability that can expose restricted site data. Fixed versions were released for supported branches.",
+        "why_it_matters": "Any affected site with the module installed may disclose data that should remain restricted."
+      },
+      {
+        "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+        "published_at": "2026-12-17T08:36:28+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+        "category": "Network security",
+        "summary": "Attackers exploited a critical Barracuda Email Security Gateway flaw to gain root access, install persistent malicious files, and remove log entries. Barracuda released a patch and identified exploitation on a limited number of appliances.",
+        "why_it_matters": "Compromise of email gateways can affect a key security boundary, while erased logs complicate incident response."
+      },
+      {
+        "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+        "published_at": "2026-12-16T07:14:09+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+        "category": "Destructive malware",
+        "summary": "A Rust-based UEFI wiper called RandReaper targeted an Israeli company with military ties and was designed to destroy disk data while appearing to perform a legitimate Windows CHKDSK operation.",
+        "why_it_matters": "UEFI-level wiping can render systems inoperable and obscure the nature of a destructive attack."
+      },
+      {
+        "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+        "published_at": "2026-12-16T12:54:08+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "category": "Supply-chain security",
+        "summary": "An attacker used two Redis engineers' GitHub accounts to push secret-dumping workflows to nine repositories and reached toward the build system holding the Linux package-signing key. The attacker obtained secrets.",
+        "why_it_matters": "Developer-account compromise and access to signing infrastructure can undermine software distribution trust."
+      },
+      {
+        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+        "published_at": "2026-12-16T10:24:02+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "category": "Enterprise security",
+        "summary": "Threat actors are actively exploiting a patched CVSS 10.0 missing-authentication flaw in SAP NetWeaver AS ABAP and ABAP Platform to target privileged accounts.",
+        "why_it_matters": "Compromise of SAP systems can expose sensitive business operations and privileged access."
+      },
+      {
+        "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+        "published_at": "2026-12-16T19:26:51+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+        "category": "Operating system security",
+        "summary": "A newly disclosed Linux kernel flaw in kTLS lets an unprivileged local user gain root on affected systems, with reported Docker container escape to the host under certain conditions.",
+        "why_it_matters": "The vulnerability creates a privilege-escalation risk for multi-user and containerized Linux environments."
+      }
+    ],
+    "generated_at": "2026-12-17T13:00:03.181793+00:00",
+    "window_start": "2026-12-15T13:00:03.181793+00:00",
+    "window_end": "2026-12-17T13:00:03.181793+00:00"
+  },
+  "tts": {
+    "text": "Here is your cybersecurity briefing. CISA, the Cybersecurity and Infrastructure Security Agency, added 22 actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog. Among the most urgent stories, Cisco reported active exploitation of a maximum-severity firewall flaw that can let attackers run code as root through remote-access VPNs. FortiWeb attackers are planting administrator backdoors that may survive patching. A U.S. Justice Department emergency-alert system was breached, with phone numbers and text communications believed to have been copied. CISA also flagged exploited VMware vCenter and ONLYOFFICE flaws. Oracle fixed Oracle24Shell, a 24-year-old issue that allowed unauthenticated server command execution. Drupal warned that its JSON API flaw is exposing restricted data. Barracuda email gateways were compromised, with attackers gaining root access and erasing logs. A UEFI, or Unified Extensible Firmware Interface, wiper destroyed disk data while mimicking CHKDSK. Redis developer accounts were hijacked in an attack reaching toward package-signing infrastructure. Finally, actively exploited SAP NetWeaver and Linux kernel flaws put privileged systems and containers at risk. Prioritize exposed systems, patching, and investigation of persistence."
+  }
+}
