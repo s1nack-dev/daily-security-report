@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 18, 2026",
+    "overview": {
+      "executive_summary": "Today’s most consequential developments center on active exploitation of critical enterprise and network-device flaws, major data breaches, and emerging risks involving artificial intelligence and Android malware.",
+      "sections": [
+        {
+          "heading": "Barracuda ESG zero-day",
+          "what_happened": "Attackers exploited a critical Email Security Gateway vulnerability to gain root access, install persistent files, and erase logs.",
+          "why_it_matters": "Email security appliances can provide attackers with privileged access and concealment.",
+          "recommended_attention": "Apply Barracuda’s patch and investigate affected appliances for persistence and log tampering."
+        },
+        {
+          "heading": "SonicWall SMA 1000 exploitation",
+          "what_happened": "SonicWall warned that attackers are targeting a critical authentication-bypass flaw in SMA 1000 appliances.",
+          "why_it_matters": "Authentication bypass can expose remote-management infrastructure to unauthorized access.",
+          "recommended_attention": "Prioritize the vendor’s security fixes and review authentication logs."
+        },
+        {
+          "heading": "Cisco firewall VPN flaw",
+          "what_happened": "Cisco disclosed active exploitation of a CVSS 10.0 vulnerability in Secure Firewall ASA and FTD software that can enable unauthenticated code execution as root.",
+          "why_it_matters": "Internet-facing VPN infrastructure is a high-value target and exploitation requires no login.",
+          "recommended_attention": "Patch urgently and assess exposed remote-access VPN systems."
+        },
+        {
+          "heading": "FortiWeb administrative backdoors",
+          "what_happened": "Attackers exploited a critical FortiWeb path-traversal flaw to bypass authentication and execute requests as an administrator.",
+          "why_it_matters": "Attackers can plant administrative backdoors that survive later patching.",
+          "recommended_attention": "Patch FortiWeb and inspect systems for unauthorized administrator access and persistence."
+        },
+        {
+          "heading": "Drupal JSON:API flaw",
+          "what_happened": "Attackers exploited a critical Drupal JSON:API vulnerability that can expose restricted site data.",
+          "why_it_matters": "Affected public websites may disclose information without requiring full system compromise.",
+          "recommended_attention": "Install fixed Drupal versions and verify that JSON:API exposure is intentional."
+        },
+        {
+          "heading": "ServiceNow AI Platform flaw",
+          "what_happened": "ServiceNow fixed a critical sandbox-escape vulnerability that could let an unauthenticated user execute arbitrary code on an instance, and the flaw was reported as exploited in attacks.",
+          "why_it_matters": "A cloud service platform compromise could expose business workflows and data.",
+          "recommended_attention": "Apply the updates and review instance activity for suspicious unauthenticated requests."
+        },
+        {
+          "heading": "LiteLLM proxy vulnerabilities",
+          "what_happened": "Five advisories disclosed flaws that could let anyone with a valid key take administrative control of the LiteLLM gateway and read stored secrets, including provider keys and the master key.",
+          "why_it_matters": "AI gateways centralize credentials for multiple model providers, making them attractive targets.",
+          "recommended_attention": "Update LiteLLM, rotate exposed keys, and review administrative access."
+        },
+        {
+          "heading": "Deloitte payroll-data breach",
+          "what_happened": "Deloitte said attackers stole payroll data belonging to nearly 390,000 employees during a September breach.",
+          "why_it_matters": "Payroll information can support identity theft, fraud, and targeted social engineering.",
+          "recommended_attention": "Assess exposed data, notify affected individuals as required, and monitor for follow-on attacks."
+        },
+        {
+          "heading": "1Password developer compromise",
+          "what_happened": "A fake job interview led to malware on a developer’s personal computer; attackers then used a stolen token to push code and download customer account records.",
+          "why_it_matters": "Software-development compromises can affect customer data even when encrypted vaults are not accessed.",
+          "recommended_attention": "Rotate potentially exposed credentials and review production deployment controls."
+        },
+        {
+          "heading": "Justice Department alert-system breach",
+          "what_happened": "Hackers breached a U.S. Justice Department system used for emergency alerts and may have copied employee phone numbers and text communications.",
+          "why_it_matters": "Compromise of an emergency communications system can expose sensitive personnel information and disrupt trust in alerts.",
+          "recommended_attention": "Treat related communications as potentially exposed and validate alternate alerting procedures."
+        },
+        {
+          "heading": "Tycon power-control vulnerabilities",
+          "what_happened": "CISA reported five vulnerabilities in Tycon TPDIN-SC48-20 firmware, including missing authentication and hard-coded credentials, with a CVSS score of 10.0.",
+          "why_it_matters": "Successful exploitation could allow unauthorized relay and power operations, credential disclosure, denial of service, or arbitrary code execution.",
+          "recommended_attention": "Identify affected devices, restrict access, and upgrade to firmware 3.2.0 or later."
+        },
+        {
+          "heading": "GhostBroker Android malware",
+          "what_happened": "A new Android malware family distributed through a fraudulent investment platform uses more than 100 exploits to root devices.",
+          "why_it_matters": "Root access gives malware extensive control over affected devices and data.",
+          "recommended_attention": "Avoid unofficial investment applications, enforce mobile application controls, and investigate suspected infections."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+        "published_at": "2026-12-18T11:24:48+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "category": "Active exploitation",
+        "summary": "Barracuda Networks released patches for an Email Security Gateway vulnerability exploited in command-injection attacks.",
+        "why_it_matters": "Compromised email-security appliances can provide privileged access and allow attackers to maintain persistence."
+      },
+      {
+        "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+        "published_at": "2026-12-18T09:16:32+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+        "category": "Active exploitation",
+        "summary": "SonicWall warned that attackers are targeting a critical SMA1000 authentication-bypass vulnerability patched on Thursday.",
+        "why_it_matters": "Internet-facing remote-access appliances are high-value targets, and authentication bypass can enable unauthorized entry."
+      },
+      {
+        "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+        "published_at": "2026-12-16T18:49:03+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "category": "Network security",
+        "summary": "Cisco reported active exploitation of CVE-2026-131524, a CVSS 10.0 flaw in Secure Firewall ASA and FTD software that can let unauthenticated attackers run code as root or crash the device.",
+        "why_it_matters": "The flaw affects VPN infrastructure and requires no login, creating a serious risk for exposed firewalls."
+      },
+      {
+        "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+        "published_at": "2026-12-17T05:16:22+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "category": "Active exploitation",
+        "summary": "Attackers exploited CVE-2026-142383, a critical FortiWeb path-traversal flaw that bypasses authentication and allows administrator-level requests.",
+        "why_it_matters": "Attackers can establish administrative persistence that may remain after the original vulnerability is patched."
+      },
+      {
+        "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+        "published_at": "2026-12-17T07:14:15+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+        "category": "Web application security",
+        "summary": "Attackers are exploiting a critical vulnerability in Drupal’s core JSON:API module that can expose restricted site data.",
+        "why_it_matters": "Public-facing Drupal sites with the affected module may disclose protected information."
+      },
+      {
+        "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+        "published_at": "2026-12-18T05:21:43+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+        "category": "Cloud and enterprise security",
+        "summary": "ServiceNow fixed three AI Platform flaws, including CVE-2026-138442, a critical sandbox-escape vulnerability that could allow unauthenticated arbitrary code execution and was reported as exploited in attacks.",
+        "why_it_matters": "A vulnerable enterprise service instance could expose workflows, integrations, and business data."
+      },
+      {
+        "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+        "published_at": "2026-12-18T12:02:23+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "category": "Artificial intelligence security",
+        "summary": "Five advisories described LiteLLM proxy flaws that could let a caller with any valid key take administrative control and read stored AI provider and master keys.",
+        "why_it_matters": "AI gateways concentrate sensitive credentials and control access to multiple model providers."
+      },
+      {
+        "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+        "published_at": "2026-12-18T10:20:40+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+        "category": "Data breach",
+        "summary": "Deloitte disclosed that attackers stole payroll data belonging to nearly 390,000 employees during a September hack.",
+        "why_it_matters": "Large-scale payroll exposure can enable identity theft, fraud, and targeted social engineering."
+      },
+      {
+        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+        "published_at": "2026-12-18T06:04:58+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+        "category": "Supply-chain security",
+        "summary": "A fake job interview led to malware on a developer’s personal computer; attackers used a stolen developer token to push code and download customer account records.",
+        "why_it_matters": "The incident shows how developer compromise and stolen production tokens can affect customer data."
+      },
+      {
+        "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+        "published_at": "2026-12-17T08:01:26+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+        "category": "Government security",
+        "summary": "Hackers breached a U.S. Justice Department system used to send emergency alerts; copied files may have included employee phone numbers and text communications.",
+        "why_it_matters": "Sensitive personnel information may be exposed, and compromise of an alerting system can undermine confidence in emergency communications."
+      },
+      {
+        "title": "Tycon Systems TPDIN-SC48-20",
+        "published_at": "2026-12-17T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+        "category": "Operational technology",
+        "summary": "CISA reported five vulnerabilities in Tycon TPDIN-SC48-20 firmware, including missing authentication, hard-coded credentials, and cryptographic weaknesses. The advisory lists a CVSS score of 10.0.",
+        "why_it_matters": "Exploitation could enable unauthorized relay and power operations, credential disclosure, denial of service, or arbitrary code execution."
+      },
+      {
+        "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+        "published_at": "2026-12-17T10:00:00+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+        "category": "Mobile malware",
+        "summary": "GhostBroker, distributed through a fraudulent investment platform, uses more than 100 exploits to root Android devices.",
+        "why_it_matters": "Root access can give malware extensive control over devices, applications, and stored information."
+      }
+    ],
+    "generated_at": "2026-12-18T13:00:03.732245+00:00",
+    "window_start": "2026-12-16T13:00:03.732245+00:00",
+    "window_end": "2026-12-18T13:00:03.732245+00:00"
+  },
+  "tts": {
+    "text": "Here’s today’s cybersecurity briefing. The biggest theme is active exploitation of internet-facing systems. Barracuda, SonicWall, Cisco, FortiWeb, and Drupal all have vulnerabilities being targeted or exploited, so organizations should prioritize patching and check for signs of persistence. Cisco’s firewall issue is especially serious because it carries a Common Vulnerability Scoring System score of 10.0 and can allow unauthenticated code execution as root. ServiceNow also fixed a critical AI Platform sandbox escape that could allow unauthenticated code execution. In the artificial intelligence space, LiteLLM flaws could let anyone with a valid key take over the gateway and steal provider credentials. On the breach front, Deloitte reported payroll data exposure affecting nearly 390,000 employees, while 1Password linked its incident to a fake job interview and stolen developer token. Hackers also breached a Justice Department emergency-alert system. Finally, CISA highlighted critical Tycon power-control vulnerabilities, and GhostBroker Android malware is using more than 100 exploits to root devices. The immediate priorities are patching exposed systems, rotating credentials, and checking logs for unauthorized access."
+  }
+}
