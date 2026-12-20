@@ -1,0 +1,168 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing",
+    "overview": {
+      "executive_summary": "The most consequential verified candidates involve active exploitation, malware delivery through trusted developer workflows, major breaches affecting personal and health data, and disruptions to business and energy operations. Several vulnerabilities require urgent attention because exploitation has been reported or a fix is available.",
+      "sections": [
+        {
+          "heading": "Fake fixes in developer GitHub Issues push malware",
+          "what_happened": "Threat actors replied to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command installing malware, including in OpenAI Codex and Anthropic Claude Code repositories.",
+          "why_it_matters": "The campaign abuses trusted project discussions and can turn routine troubleshooting into malware execution.",
+          "recommended_attention": "Treat issue-comment fixes as untrusted and verify commands before running them."
+        },
+        {
+          "heading": "Konami breach affects up to 2.24 million accounts",
+          "what_happened": "Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its Konami Style online store.",
+          "why_it_matters": "The incident may affect a large number of accounts and involves long-retained customer data.",
+          "recommended_attention": "Affected organizations should review exposed account data and retention practices."
+        },
+        {
+          "heading": "Quest Diagnostics breach exposes health data",
+          "what_happened": "Quest Diagnostics confirmed that a breach disclosed in October exposed personal and medical information belonging to approximately 2.45 million individuals.",
+          "why_it_matters": "Medical information is highly sensitive and can create significant privacy and fraud risks for affected individuals.",
+          "recommended_attention": "Prioritize patient notification, exposure assessment, and protection of medical data."
+        },
+        {
+          "heading": "FreshBooks takes accounting platform offline",
+          "what_happened": "FreshBooks took its systems offline after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.",
+          "why_it_matters": "The disruption affected a cloud accounting and invoicing platform that customers rely on for business operations.",
+          "recommended_attention": "Monitor service availability and review continuity plans for dependent cloud platforms."
+        },
+        {
+          "heading": "Cyberattacks disrupt Polish energy firms",
+          "what_happened": "Orlen and Tauron were hit by cyberattacks that disrupted gas station sales and may have compromised data.",
+          "why_it_matters": "The attacks affected major energy companies and caused operational disruption.",
+          "recommended_attention": "Energy-sector organizations should assess operational resilience and potential data compromise."
+        },
+        {
+          "heading": "1Password browser extension side channel could expose vault data",
+          "what_happened": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, names, and credit card data to websites visited while a vault is unlocked.",
+          "why_it_matters": "The issue could expose sensitive information during ordinary web browsing.",
+          "recommended_attention": "Review the extension configuration and apply available mitigations or updates."
+        },
+        {
+          "heading": "Linux kernel flaw triggered over ordinary TCP",
+          "what_happened": "Google Project Zero demonstrated that a critical Linux kernel TCP flaw could be triggered over a single ordinary TCP connection, even without Multipath TCP. A kernel fix has been available since October.",
+          "why_it_matters": "Servers may remain exposed even when Multipath TCP is disabled.",
+          "recommended_attention": "Prioritize deployment of the available kernel fix and verify affected systems."
+        },
+        {
+          "heading": "Acronis backup plugin flaws actively exploited",
+          "what_happened": "The Cybersecurity and Infrastructure Security Agency, or CISA, added two high-severity vulnerabilities affecting the Acronis Backup plugin for cPanel and WebHost Manager for Linux to its Known Exploited Vulnerabilities catalog after reports of active exploitation.",
+          "why_it_matters": "Active exploitation threatens Linux hosting servers and backup infrastructure.",
+          "recommended_attention": "Identify affected installations and apply vendor mitigations or updates urgently."
+        },
+        {
+          "heading": "Mitel flaws exploited, including critical remote code execution bugs",
+          "what_happened": "Mitel confirmed that threat actors were exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance after releasing an updated hardening script.",
+          "why_it_matters": "The set includes critical remote code execution vulnerabilities in communications infrastructure.",
+          "recommended_attention": "Apply Mitel guidance and hardening measures, and investigate exposed systems."
+        },
+        {
+          "heading": "SUOMIRAT backdoor delivered through ClickFix attacks",
+          "what_happened": "ClickFix social-engineering lures on compromised WordPress sites, delivered through the KongTuke traffic distribution system, were used to deploy a new Rust-based backdoor called SUOMIRAT.",
+          "why_it_matters": "The campaign combines compromised websites, social engineering, and a backdoor with worming capabilities.",
+          "recommended_attention": "Inspect WordPress environments, user activity, and endpoint detections for related delivery behavior."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+        "published_at": "2026-12-19T15:26:32+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+        "category": "Malware and social engineering",
+        "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
+        "why_it_matters": "The campaign abuses trusted project discussions and can turn routine troubleshooting into malware execution."
+      },
+      {
+        "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+        "published_at": "2026-12-19T15:17:34+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "category": "Data breach",
+        "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style.",
+        "why_it_matters": "The incident may affect a large number of accounts and involves long-retained customer data."
+      },
+      {
+        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+        "published_at": "2026-12-18T22:41:27+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+        "category": "Healthcare data breach",
+        "summary": "Quest Diagnostics confirmed that a breach disclosed in October exposed the personal and medical information of approximately 2.45 million individuals.",
+        "why_it_matters": "Medical information is highly sensitive and can create significant privacy and fraud risks for affected individuals."
+      },
+      {
+        "title": "FreshBooks takes accounting platform offline after security threat",
+        "published_at": "2026-12-18T21:11:31+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+        "category": "Cybersecurity incident",
+        "summary": "FreshBooks took its systems offline after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.",
+        "why_it_matters": "The disruption affected a cloud accounting and invoicing platform that customers rely on for business operations."
+      },
+      {
+        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "published_at": "2026-12-18T20:12:09+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "category": "Critical infrastructure",
+        "summary": "Two major Polish energy firms, Orlen and Tauron, were hit by cyberattacks that disrupted operations and may have compromised data.",
+        "why_it_matters": "The attacks affected major energy companies and caused operational disruption."
+      },
+      {
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "published_at": "2026-12-18T19:54:51+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "category": "Vulnerability",
+        "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website visited while a password vault is unlocked.",
+        "why_it_matters": "The issue could expose sensitive information during ordinary web browsing."
+      },
+      {
+        "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+        "published_at": "2026-12-19T07:23:54+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+        "category": "Vulnerability",
+        "summary": "Google Project Zero demonstrated that a critical Linux kernel TCP flaw could be triggered over a single ordinary TCP connection, even without Multipath TCP. A kernel fix has been available since October.",
+        "why_it_matters": "Servers may remain exposed even when Multipath TCP is disabled."
+      },
+      {
+        "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+        "published_at": "2026-12-19T06:49:06+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "category": "Active exploitation",
+        "summary": "CISA added two high-severity vulnerabilities affecting the Acronis Backup plugin for cPanel and WebHost Manager for Linux to its Known Exploited Vulnerabilities catalog after reports of active exploitation.",
+        "why_it_matters": "Active exploitation threatens Linux hosting servers and backup infrastructure."
+      },
+      {
+        "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+        "published_at": "2026-12-18T17:44:35+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "category": "Active exploitation",
+        "summary": "Mitel confirmed that threat actors were exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance, after releasing an updated hardening script.",
+        "why_it_matters": "The set includes critical remote code execution vulnerabilities in communications infrastructure."
+      },
+      {
+        "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+        "published_at": "2026-12-18T17:45:31+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+        "category": "Malware",
+        "summary": "ClickFix social-engineering lures on compromised WordPress sites, delivered through the KongTuke traffic distribution system, were used to deploy a new Rust-based backdoor called SUOMIRAT.",
+        "why_it_matters": "The campaign combines compromised websites, social engineering, and a backdoor with worming capabilities."
+      }
+    ],
+    "generated_at": "2026-12-20T13:00:06.086624+00:00",
+    "window_start": "2026-12-18T13:00:06.086624+00:00",
+    "window_end": "2026-12-20T13:00:06.086624+00:00"
+  },
+  "tts": {
+    "text": "Here is today’s cybersecurity briefing. The biggest themes are active exploitation, malware delivered through trusted developer channels, and large data breaches. Threat actors are posting fake fixes in GitHub Issues for projects including Codex and Claude Code, tricking users into running PowerShell commands that install malware. Konami reported unauthorized access to account data affecting up to 2.24 million accounts, while Quest Diagnostics said personal and medical information for about 2.45 million people was exposed. FreshBooks took its accounting platform offline for more than 24 hours after detecting a security threat. In Poland, attacks on Orlen and Tauron disrupted gas station sales. Security teams should also prioritize the Linux kernel flaw, which can be triggered over ordinary TCP, and two actively exploited Acronis backup plugin vulnerabilities listed by the Cybersecurity and Infrastructure Security Agency, or CISA. Mitel also confirmed exploitation of eight flaws, including remote code execution bugs. Finally, researchers reported the SUOMIRAT backdoor being delivered through ClickFix lures on compromised WordPress sites."
+  }
+}
