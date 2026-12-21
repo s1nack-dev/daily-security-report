@@ -1,0 +1,153 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 21, 2026",
+    "overview": {
+      "executive_summary": "Today’s verified candidates highlight major data breaches, account-takeover risks, mobile malware targeting cryptocurrency users, attacks on critical infrastructure, and social-engineering campaigns targeting software developers and blockchain companies.",
+      "sections": [
+        {
+          "heading": "Nestlé data breach",
+          "what_happened": "Have I Been Pwned says attackers stole email addresses and other personal information from more than 1 million Nestlé accounts.",
+          "why_it_matters": "The incident involves a large volume of personal information from a major global company.",
+          "recommended_attention": "Organizations should assess exposure and review account-security measures."
+        },
+        {
+          "heading": "Eurostar data breach",
+          "what_happened": "Eurostar disclosed that hackers stole information belonging to an undisclosed number of customers.",
+          "why_it_matters": "The breach affects a major European railway operator and customer data.",
+          "recommended_attention": "Customers and organizations connected to Eurostar should monitor for related security notifications."
+        },
+        {
+          "heading": "Keycloak authentication bypass",
+          "what_happened": "A critical Keycloak flaw is reportedly being exploited to take over user accounts, including administrator accounts, without passwords or completion of multi-factor authentication.",
+          "why_it_matters": "Successful exploitation could enable account takeovers with elevated privileges.",
+          "recommended_attention": "Keycloak deployments should receive urgent security review."
+        },
+        {
+          "heading": "Russian-backed attacks on U.S. energy sector",
+          "what_happened": "A hacker was sentenced to 100 months in prison for working with a Russian state-sponsored group to breach and disrupt oil and gas infrastructure in the United States.",
+          "why_it_matters": "The case concerns attacks against critical energy infrastructure.",
+          "recommended_attention": "Energy-sector organizations should maintain attention on state-sponsored intrusion and disruption risks."
+        },
+        {
+          "heading": "Fake fixes target Codex and Claude Code users",
+          "what_happened": "Threat actors posted tailored fake fixes in GitHub issue discussions, tricking users into running a PowerShell command that installs malware.",
+          "why_it_matters": "The campaign abuses trusted developer workflows and targets users of software repositories.",
+          "recommended_attention": "Developers should treat issue-comment fixes as untrusted and avoid running commands without verification."
+        },
+        {
+          "heading": "Konami breach affects up to 2.24 million accounts",
+          "what_happened": "Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style.",
+          "why_it_matters": "The potential impact reaches up to 2.24 million accounts and spans long-retained data.",
+          "recommended_attention": "Affected users should watch for breach notifications and suspicious account activity."
+        },
+        {
+          "heading": "AuroraEx mobile malware campaign",
+          "what_happened": "Researchers described two malware families distributed through a fraudulent online investment platform: GhostBroker on Android devices and DarkSwordBroker on iPhones, targeting more than 150 cryptocurrency wallet apps.",
+          "why_it_matters": "The campaign combines investment fraud, mobile malware, and cryptocurrency-wallet targeting.",
+          "recommended_attention": "Cryptocurrency users should avoid untrusted investment platforms and review mobile-app activity."
+        },
+        {
+          "heading": "Post-quantum migration deadlines",
+          "what_happened": "The candidate reports that the National Institute of Standards and Technology plans an earlier post-quantum deadline, while Chrome has set March 15, 2027, as one deadline. It also says a theoretical attack does not break the relevant standards and that NIST remains confident in them.",
+          "why_it_matters": "Organizations may face earlier planning milestones for post-quantum migration.",
+          "recommended_attention": "Security teams should track deadlines and prepare migration planning."
+        },
+        {
+          "heading": "FBI warning on North Korea-linked blockchain campaign",
+          "what_happened": "The Federal Bureau of Investigation warned that TraderTraitor actors operated a fictitious company called CITA to target blockchain and cryptocurrency company development-operations employees and steal virtual assets.",
+          "why_it_matters": "The campaign uses social engineering against technical staff in a high-value sector.",
+          "recommended_attention": "Blockchain companies should strengthen verification procedures for recruitment, vendor, and collaboration contacts."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "Nestlé data breach exposed information of 1 million accounts",
+        "published_at": "2026-12-21T12:56:24+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+        "category": "Data breach",
+        "summary": "Have I Been Pwned says attackers who breached Nestlé systems stole email addresses and other personal information from more than 1 million accounts.",
+        "why_it_matters": "The breach involves personal information from a large number of accounts at a major global company."
+      },
+      {
+        "title": "European railway operator Eurostar discloses data breach",
+        "published_at": "2026-12-21T11:38:02+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+        "category": "Data breach",
+        "summary": "Eurostar disclosed a data breach after hackers stole information belonging to an undisclosed number of customers.",
+        "why_it_matters": "The incident affects customer data held by a major European railway operator."
+      },
+      {
+        "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+        "published_at": "2026-12-21T03:53:54+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+        "category": "Vulnerability",
+        "summary": "A critical Keycloak authentication bypass is reportedly being exploited to take over user and administrator accounts without passwords or completion of multi-factor authentication.",
+        "why_it_matters": "The reported exploitation creates a direct account-takeover risk, including for administrators."
+      },
+      {
+        "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+        "published_at": "2026-12-20T15:26:44+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+        "category": "Critical infrastructure",
+        "summary": "A hacker received a 100-month prison sentence for working with a Russian state-sponsored group to breach and disrupt U.S. oil and gas infrastructure.",
+        "why_it_matters": "The case involves state-sponsored attacks against critical energy systems."
+      },
+      {
+        "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+        "published_at": "2026-12-19T15:26:32+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+        "category": "Malware",
+        "summary": "Threat actors are posting tailored fake fixes in GitHub bug reports that trick users into running a PowerShell command that installs malware.",
+        "why_it_matters": "The campaign exploits trusted developer workflows and issue discussions."
+      },
+      {
+        "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+        "published_at": "2026-12-19T15:17:34+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "category": "Data breach",
+        "summary": "Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its Konami Style online store.",
+        "why_it_matters": "The potential scope reaches up to 2.24 million accounts and includes long-retained data."
+      },
+      {
+        "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+        "published_at": "2026-12-21T11:30:25+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+        "category": "Mobile malware",
+        "summary": "Researchers described GhostBroker for Android and DarkSwordBroker for iPhones, distributed through the fraudulent AuroraEx investment platform and targeting more than 150 cryptocurrency wallet apps.",
+        "why_it_matters": "The campaign combines investment fraud with mobile malware aimed at cryptocurrency users."
+      },
+      {
+        "title": "Your Post-Quantum Migration Needs Five Deadlines",
+        "published_at": "2026-12-21T11:30:00+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+        "category": "Cryptography",
+        "summary": "The candidate reports that the National Institute of Standards and Technology plans an earlier post-quantum deadline and that Chrome has set March 15, 2027, as one deadline. It says a theoretical attack does not break the standards and that the institute remains confident in them.",
+        "why_it_matters": "Organizations may need to plan for earlier post-quantum migration milestones."
+      },
+      {
+        "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+        "published_at": "2026-12-21T07:27:23+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+        "category": "Social engineering",
+        "summary": "The Federal Bureau of Investigation warned that TraderTraitor actors operated a fictitious company called CITA to target blockchain and cryptocurrency company development-operations employees and steal virtual assets.",
+        "why_it_matters": "The campaign targets technical employees in a high-value sector through a deceptive company persona."
+      }
+    ],
+    "generated_at": "2026-12-21T13:00:03.486636+00:00",
+    "window_start": "2026-12-19T13:00:03.486636+00:00",
+    "window_end": "2026-12-21T13:00:03.486636+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity briefing for December 21, 2026. Nestlé reportedly suffered a breach affecting more than one million accounts, while Eurostar disclosed that hackers stole customer information. A critical Keycloak authentication flaw is reportedly being exploited to hijack accounts, including administrator accounts, without passwords or multi-factor authentication. In the energy sector, a hacker received a 100-month sentence for Russian-backed attacks against United States oil and gas infrastructure. Developers are also being targeted through fake fixes in GitHub issues that install malware through PowerShell. Konami disclosed a breach potentially affecting up to 2.24 million accounts dating back to 2003. Researchers described Android and iPhone malware distributed through the fraudulent AuroraEx investment platform and targeting more than 150 cryptocurrency wallet apps. The National Institute of Standards and Technology and Chrome are pointing to earlier post-quantum migration deadlines, including March 15, 2027. Finally, the Federal Bureau of Investigation warned about a North Korea-linked fake blockchain firm targeting development-operations employees to steal virtual assets."
+  }
+}
