@@ -1,0 +1,168 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 22, 2026",
+    "overview": {
+      "executive_summary": "Today’s most consequential developments include an AI-assisted attack that forced Ivanti to suspend cloud ITSM services, Apple’s patch for an exploited MobileBackup zero-day, a reportedly exploited Keycloak authentication bypass, major data breaches, and law-enforcement action against ShinyHunters and a dark web marketplace administrator.",
+      "sections": [
+        {
+          "heading": "Ivanti suspends cloud ITSM services after attack",
+          "what_happened": "Ivanti suspended its cloud-hosted IT Service Management (ITSM) environments after attackers accessed customer-shared credentials. Some harvested credentials were used against a limited number of customer environments.",
+          "why_it_matters": "The incident affected a cloud service and exposed credentials that could be reused against customers.",
+          "recommended_attention": "Customers should review credentials shared with Ivanti and monitor related environments."
+        },
+        {
+          "heading": "Apple patches exploited MobileBackup zero-day",
+          "what_happened": "Apple released updates for a high-severity MobileBackup flaw that may allow arbitrary code execution when processing a maliciously crafted SQLite database. Apple said the flaw was exploited in sophisticated targeted attacks.",
+          "why_it_matters": "The vulnerability was reportedly exploited, increasing the urgency of applying Apple’s security updates.",
+          "recommended_attention": "Prioritize the relevant iOS and iPadOS updates for affected devices."
+        },
+        {
+          "heading": "Keycloak authentication bypass reportedly exploited",
+          "what_happened": "A critical Keycloak flaw reportedly allowed attackers to take over user accounts, including administrator accounts, without passwords or completing multi-factor authentication (MFA).",
+          "why_it_matters": "Account takeover at the authentication layer can affect privileged users and connected applications.",
+          "recommended_attention": "Review Keycloak deployments and investigate suspicious authentication activity."
+        },
+        {
+          "heading": "Yazio breach exposes data of 26.5 million users",
+          "what_happened": "Calorie-tracking app Yazio suffered a breach in an internal data analytics environment, exposing personal information of more than 26 million users.",
+          "why_it_matters": "The scale of the exposed user data creates a substantial privacy and follow-on attack concern.",
+          "recommended_attention": "Users should be alert for phishing and other messages linked to the exposed information."
+        },
+        {
+          "heading": "Coinbase vendor breach exposes KYC information",
+          "what_happened": "Coinbase said attackers who breached identity verification provider AU10TIX stole some customers’ Know Your Customer (KYC) verification information.",
+          "why_it_matters": "Identity verification data can be sensitive and useful in impersonation or social-engineering attempts.",
+          "recommended_attention": "Affected customers should watch for targeted identity-related scams."
+        },
+        {
+          "heading": "ARTEX attacks target U.S. chipmakers and agencies",
+          "what_happened": "An operation believed to serve China’s interests used the ARTEX offensive framework to target U.S. semiconductor manufacturers, federal organizations, and media entities.",
+          "why_it_matters": "The campaign spans strategically important technology, government, and media targets.",
+          "recommended_attention": "Organizations in the named sectors should review relevant intrusion indicators and access controls."
+        },
+        {
+          "heading": "U.S. unseals ShinyHunters indictment",
+          "what_happened": "The U.S. Department of Justice charged two French nationals over alleged involvement in the ShinyHunters extortion group and operation of the BreachForums cybercrime forum. The indictment concerns alleged hacks of more than 60 companies.",
+          "why_it_matters": "The action targets infrastructure and individuals associated with a major cybercrime group.",
+          "recommended_attention": "Organizations should assess exposure to ShinyHunters-related activity and preserve relevant evidence."
+        },
+        {
+          "heading": "OpenWrt fixes 13-year-old root-access flaw",
+          "what_happened": "OpenWrt released version 25.12.7 to fix a critical uhttpd flaw that could let anyone able to reach a router’s web interface run commands as root without logging in.",
+          "why_it_matters": "Root access on routers can provide complete control of affected devices, although the default firewall blocks internet access to the web server.",
+          "recommended_attention": "Update OpenWrt devices and verify that management interfaces are not unnecessarily reachable."
+        },
+        {
+          "heading": "Fake AI agent skills spread a Windows infostealer",
+          "what_happened": "More than 9,000 fake skills flooded skills.sh rankings and were designed to install an information stealer on Windows machines. The campaign used apparently artificial install counts to raise rankings.",
+          "why_it_matters": "AI coding agents can become a software supply-chain path for malware installation.",
+          "recommended_attention": "Review installed agent skills and restrict installation to trusted sources."
+        },
+        {
+          "heading": "FBI warns of North Korea-linked crypto campaign",
+          "what_happened": "The Federal Bureau of Investigation (FBI) warned that TraderTraitor actors operated a fictitious blockchain company to target DevOps employees at cryptocurrency companies and steal virtual assets.",
+          "why_it_matters": "The campaign uses social engineering against employees with access to cryptocurrency development operations.",
+          "recommended_attention": "Strengthen verification of recruiting and business contacts and protect high-value development access."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+        "published_at": "2026-12-22T11:11:31+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+        "category": "Cloud security",
+        "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments after an AI-powered cyberattack first affected the Washington data center region. Attackers accessed customer-shared credentials, and some were used against a limited number of customer environments.",
+        "why_it_matters": "The incident combines cloud-service disruption with credential exposure affecting customers."
+      },
+      {
+        "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+        "published_at": "2026-12-22T10:05:05+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+        "category": "Vulnerability",
+        "summary": "Apple released security updates for a high-severity MobileBackup zero-day exploited in extremely sophisticated targeted attacks against iOS devices.",
+        "why_it_matters": "An exploited zero-day affecting mobile devices warrants prompt security updating."
+      },
+      {
+        "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+        "published_at": "2026-12-21T03:53:54+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+        "category": "Vulnerability",
+        "summary": "A critical Keycloak authentication bypass was reportedly exploited to take over user accounts, including administrator accounts, without passwords or completing multi-factor authentication (MFA).",
+        "why_it_matters": "The flaw can undermine authentication and expose privileged accounts."
+      },
+      {
+        "title": "Yazio data breach exposes personal data of 26.5 million users",
+        "published_at": "2026-12-21T23:00:16+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+        "category": "Data breach",
+        "summary": "Yazio suffered a breach in an internal data analytics environment, exposing personal information of more than 26 million users.",
+        "why_it_matters": "The large volume of exposed personal information could support phishing and other abuse."
+      },
+      {
+        "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+        "published_at": "2026-12-21T15:26:55+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+        "category": "Data breach",
+        "summary": "Coinbase said attackers who breached identity verification provider AU10TIX stole some customers’ Know Your Customer (KYC) verification information.",
+        "why_it_matters": "Sensitive identity verification information can enable targeted impersonation and social engineering."
+      },
+      {
+        "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+        "published_at": "2026-12-21T19:02:59+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+        "category": "Nation-state activity",
+        "summary": "An operation believed to serve China’s interests used the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities.",
+        "why_it_matters": "The campaign targets strategically important technology, government, and media organizations."
+      },
+      {
+        "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+        "published_at": "2026-12-22T09:01:11+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+        "category": "Cybercrime",
+        "summary": "The U.S. Department of Justice charged two French nationals over alleged involvement in the ShinyHunters extortion group and operation of the BreachForums cybercrime forum.",
+        "why_it_matters": "The charges target people and infrastructure associated with a major cybercrime operation."
+      },
+      {
+        "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+        "published_at": "2026-12-22T08:51:20+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+        "category": "Vulnerability",
+        "summary": "OpenWrt version 25.12.7 fixes a critical uhttpd flaw that could let anyone able to reach a router’s web interface run commands as root without logging in. The default firewall blocks internet access to the web server.",
+        "why_it_matters": "An attacker reaching the management interface could obtain complete control of an affected router."
+      },
+      {
+        "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+        "published_at": "2026-12-21T12:29:54+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "category": "Supply-chain security",
+        "summary": "Thousands of fake skills for AI coding agents flooded skills.sh rankings and were built to install an information stealer on Windows machines, using apparently artificial install counts to increase visibility.",
+        "why_it_matters": "Agent skill directories can become a new software supply-chain route for malware."
+      },
+      {
+        "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+        "published_at": "2026-12-21T07:27:23+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+        "category": "Social engineering",
+        "summary": "The Federal Bureau of Investigation (FBI) warned that North Korea-linked TraderTraitor actors operated a fictitious company to target DevOps employees at blockchain and cryptocurrency companies and steal virtual assets.",
+        "why_it_matters": "The campaign targets employees with potentially valuable development and cryptocurrency access."
+      }
+    ],
+    "generated_at": "2026-12-22T13:00:03.585553+00:00",
+    "window_start": "2026-12-20T13:00:03.585553+00:00",
+    "window_end": "2026-12-22T13:00:03.585553+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity briefing for December 22, 2026. Ivanti has suspended its cloud IT Service Management, or ITSM, environments after an AI-powered attack exposed customer-shared credentials, some of which were used against customer systems. Apple patched a MobileBackup zero-day exploited in sophisticated targeted attacks, so affected iPhone and iPad users should update promptly. A critical Keycloak authentication bypass was reportedly exploited to take over accounts, including administrators, without passwords or multi-factor authentication. Yazio reported a breach exposing personal information from more than 26 million users, while Coinbase disclosed that a vendor breach exposed some Know Your Customer, or KYC, verification data. An operation using the ARTEX offensive framework targeted U.S. chipmakers, federal agencies, and media organizations. The U.S. Department of Justice charged two alleged ShinyHunters members tied to BreachForums. OpenWrt fixed a long-standing router flaw that could provide root access. Finally, thousands of fake AI agent skills were used to spread a Windows information stealer, and the FBI warned about a North Korea-linked campaign targeting cryptocurrency developers."
+  }
+}
