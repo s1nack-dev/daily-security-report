@@ -1,0 +1,192 @@
+{
+  "summary": {
+    "title": "Top Cybersecurity Stories",
+    "overview": {
+      "executive_summary": "The most consequential developments include actively exploited zero-days affecting ServiceNow and Apple, a major Ivanti cloud compromise involving customer credentials, large-scale data exposures, and supply-chain attacks targeting AI and developer ecosystems.",
+      "sections": [
+        {
+          "heading": "ServiceNow AI Platform zero-day",
+          "what_happened": "ServiceNow warned that threat actors are exploiting a critical zero-day vulnerability in its AI Platform.",
+          "why_it_matters": "The flaw is under active exploitation and is also listed in CISA’s Known Exploited Vulnerabilities catalog.",
+          "recommended_attention": "ServiceNow customers should prioritize available security updates and assess systems for compromise."
+        },
+        {
+          "heading": "Apple MobileBackup zero-day",
+          "what_happened": "Apple patched CVE-2026-145459, a MobileBackup flaw that may allow arbitrary code execution when processing a malicious SQLite database.",
+          "why_it_matters": "Apple said the vulnerability may have been exploited in sophisticated targeted attacks.",
+          "recommended_attention": "Install the relevant iOS and iPadOS security updates promptly."
+        },
+        {
+          "heading": "Ivanti cloud ITSM compromise",
+          "what_happened": "Ivanti suspended its cloud-hosted IT Service Management service after attackers accessed customer-shared credentials; stolen credentials were used against a limited number of customer environments.",
+          "why_it_matters": "Attackers also created application secrets in Microsoft environments, meaning replacing stolen credentials alone may not remove access.",
+          "recommended_attention": "Customers should review application credentials, secrets, service principals, and related sign-ins."
+        },
+        {
+          "heading": "Sompo breach",
+          "what_happened": "Sompo Japan Insurance said a cybersecurity incident may have exposed up to 27.57 million customer data records.",
+          "why_it_matters": "The potential scale makes this one of the largest disclosed data exposures among the candidates.",
+          "recommended_attention": "Affected organizations should monitor for follow-on fraud and provide clear customer guidance."
+        },
+        {
+          "heading": "Yazio data breach",
+          "what_happened": "Calorie-tracking app Yazio suffered a breach in an internal data analytics environment exposing personal information of more than 26 million users.",
+          "why_it_matters": "The incident affects a very large user population and involved personal data.",
+          "recommended_attention": "Users should watch for targeted scams and reuse-related account risks."
+        },
+        {
+          "heading": "Voya advisor data breach",
+          "what_happened": "Voya Financial disclosed that attackers breached its online portals and stole personal information belonging to thousands of financial advisors.",
+          "why_it_matters": "The breach affects a financial services company and exposed advisor information.",
+          "recommended_attention": "Potentially affected advisors should follow Voya’s incident guidance and monitor for misuse."
+        },
+        {
+          "heading": "Dicker Data cloud partner breach",
+          "what_happened": "Dicker Data confirmed that hackers breached its Microsoft Cloud Solution Provider management environments and accessed several tenancies.",
+          "why_it_matters": "A cloud-partner compromise can expose multiple customer environments through shared administrative access.",
+          "recommended_attention": "Cloud customers should review tenant activity and partner administrative access."
+        },
+        {
+          "heading": "Malicious AI skills removed from Vercel",
+          "what_happened": "Vercel removed 9,100 malicious AI agent skills that were designed to deliver Windows malware stealing browser data, cryptocurrency wallets, and gaming sessions.",
+          "why_it_matters": "The campaign shows how AI agent extensions can become a distribution channel for credential and data theft.",
+          "recommended_attention": "Review installed AI skills and remove untrusted or unnecessary extensions."
+        },
+        {
+          "heading": "PyMilvus software supply-chain attack",
+          "what_happened": "Attackers abused the PyMilvus release pipeline, causing version 3.0.6 of the Python package to ship with a credential stealer targeting cloud and AI developer credentials.",
+          "why_it_matters": "Compromising an official software release can spread malware directly to developers and build environments.",
+          "recommended_attention": "Check PyMilvus installations and rotate credentials that may have been exposed."
+        },
+        {
+          "heading": "W3C network breach",
+          "what_happened": "An attacker entered the World Wide Web Consortium network through its public HTML validator, copied hashed account passwords, and moved through internal systems for 32 hours.",
+          "why_it_matters": "The breach affected a major web standards organization and exposed account password hashes.",
+          "recommended_attention": "Reset affected credentials and ensure reused passwords are changed elsewhere."
+        },
+        {
+          "heading": "Demon Cookies phishing kit",
+          "what_happened": "Researchers disclosed Demon Cookies, an adversary-in-the-middle phishing kit that steals Microsoft 365 access even when multi-factor authentication is enabled.",
+          "why_it_matters": "The campaign demonstrates that multi-factor authentication alone may not stop session or credential theft through convincing phishing.",
+          "recommended_attention": "Strengthen phishing-resistant authentication and train users to verify unusual sign-in requests."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "published_at": "2026-12-23T09:34:17+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "category": "Vulnerability",
+        "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
+        "why_it_matters": "Active exploitation and inclusion in CISA’s Known Exploited Vulnerabilities catalog make this a high-priority remediation item."
+      },
+      {
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "published_at": "2026-12-22T02:39:40+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "category": "Vulnerability",
+        "summary": "Apple released iOS and iPadOS updates for CVE-2026-145459, a MobileBackup flaw that could allow arbitrary code execution when processing a malicious SQLite database.",
+        "why_it_matters": "Apple said the issue may have been exploited in sophisticated attacks."
+      },
+      {
+        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+        "published_at": "2026-12-21T18:53:31+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "category": "Cloud Security",
+        "summary": "Ivanti suspended its cloud-hosted IT Service Management service after attackers accessed a database of customer-shared credentials, which were later used against a limited number of customer environments.",
+        "why_it_matters": "The compromise created risks across customer environments and was followed by abuse of application credentials and secrets."
+      },
+      {
+        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+        "published_at": "2026-12-22T22:32:06+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+        "category": "Data Breach",
+        "summary": "Sompo Japan Insurance said a cybersecurity incident may have exposed up to 27.57 million customer data records.",
+        "why_it_matters": "The potential size of the exposure creates significant privacy and downstream fraud concerns."
+      },
+      {
+        "title": "Yazio data breach exposes personal data of 26.5 million users",
+        "published_at": "2026-12-21T23:00:16+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+        "category": "Data Breach",
+        "summary": "Yazio suffered a breach in an internal data analytics environment, exposing personal information of more than 26 million users.",
+        "why_it_matters": "The breach affects a very large user base and exposes personal data."
+      },
+      {
+        "title": "Financial services giant Voya discloses data breach affecting advisors",
+        "published_at": "2026-12-23T10:40:05+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+        "category": "Data Breach",
+        "summary": "Voya Financial disclosed that attackers breached its online portals and stole personal information belonging to thousands of financial advisors.",
+        "why_it_matters": "The incident affects a financial services company and exposed advisor information."
+      },
+      {
+        "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+        "published_at": "2026-12-22T21:25:12+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+        "category": "Cloud Security",
+        "summary": "Dicker Data confirmed that hackers breached its Microsoft Cloud Solution Provider management environments and accessed several tenancies.",
+        "why_it_matters": "A partner-management compromise can create access risks across multiple customer environments."
+      },
+      {
+        "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+        "published_at": "2026-12-22T15:36:47+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+        "category": "Government Security",
+        "summary": "The United States Postal Service confirmed a cybersecurity incident after The Cabal claimed to have stolen customer, employee, and financial data.",
+        "why_it_matters": "The reported target is a major public service organization, with potentially broad data implications."
+      },
+      {
+        "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+        "published_at": "2026-12-22T16:32:08+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+        "category": "Artificial Intelligence Security",
+        "summary": "Vercel removed 9,100 malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and gaming sessions.",
+        "why_it_matters": "AI agent skills are emerging as a distribution channel for malware and credential theft."
+      },
+      {
+        "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+        "published_at": "2026-12-22T14:53:38+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+        "category": "Supply Chain Security",
+        "summary": "Attackers abused the PyMilvus release pipeline, causing version 3.0.6 of the Python package to ship with a credential stealer targeting cloud and AI developer credentials.",
+        "why_it_matters": "A compromised official release can spread malware directly into developer and build environments."
+      },
+      {
+        "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+        "published_at": "2026-12-22T17:42:41+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "category": "Data Breach",
+        "summary": "An attacker entered the World Wide Web Consortium network through its public HTML validator, copied hashed account passwords, and moved through internal systems for 32 hours.",
+        "why_it_matters": "The breach affected a major web standards organization and exposed account password hashes."
+      },
+      {
+        "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+        "published_at": "2026-12-22T17:31:20+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+        "category": "Phishing",
+        "summary": "Researchers disclosed Demon Cookies, an adversary-in-the-middle phishing kit used to steal Microsoft 365 accounts even when multi-factor authentication is enabled.",
+        "why_it_matters": "The kit shows how phishing can bypass the protection users often expect from multi-factor authentication."
+      }
+    ],
+    "generated_at": "2026-12-23T13:00:03.297398+00:00",
+    "window_start": "2026-12-21T13:00:03.297398+00:00",
+    "window_end": "2026-12-23T13:00:03.297398+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity news briefing. First, ServiceNow and Apple both addressed serious zero-day vulnerabilities that were reportedly exploited in attacks. ServiceNow’s flaw affects its AI Platform, while Apple’s MobileBackup issue could allow code execution through a malicious database. Ivanti also took its cloud IT Service Management platform offline after attackers accessed customer credentials and used them against Microsoft environments. On the data breach front, Sompo warned that up to 27.57 million records may be exposed, and Yazio reported personal data affecting more than 26 million users. Voya disclosed a breach affecting financial advisors, while Dicker Data reported unauthorized access to several cloud customer environments. Vercel removed 9,100 malicious artificial intelligence agent skills, and a PyMilvus supply-chain attack targeted developer credentials. The World Wide Web Consortium reset passwords after a network breach. Finally, the Demon Cookies phishing kit shows that multi-factor authentication can still be defeated through session and credential theft."
+  }
+}
