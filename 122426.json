@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing: Active Exploitation, Critical Vulnerabilities, and Supply-Chain Risk",
+    "overview": {
+      "executive_summary": "This briefing highlights active exploitation of critical vulnerabilities, serious access-control flaws, major data exposures, and attacks targeting software and AI ecosystems. Organizations should prioritize remediation of vulnerabilities with evidence of exploitation, review exposed credentials and cloud access, and assess third-party and developer-tool risks.",
+      "sections": [
+        {
+          "heading": "CISA adds four vulnerabilities to its exploited-vulnerability catalog",
+          "what_happened": "The Cybersecurity and Infrastructure Security Agency added four vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities catalog, citing evidence of active exploitation.",
+          "why_it_matters": "The catalog identifies vulnerabilities posing significant risks and requiring rapid remediation for federal civilian agencies.",
+          "recommended_attention": "Prioritize remediation of the listed vulnerabilities, especially on publicly exposed assets."
+        },
+        {
+          "heading": "Unpatched Windows SMB flaw can expose shared files",
+          "what_happened": "Microsoft warned of an unpatched flaw in the Server Message Block network file-sharing protocol that can allow attackers to read, modify, or delete shared files without valid credentials.",
+          "why_it_matters": "The flaw can affect the confidentiality and integrity of files accessible to a signed-in user.",
+          "recommended_attention": "Apply Microsoft mitigations and review SMB exposure and signing configurations."
+        },
+        {
+          "heading": "Attackers exploit critical Trellix HX appliance flaws",
+          "what_happened": "European cybersecurity agencies warned that three critical vulnerabilities in Trellix HX appliances are under active exploitation, including an authentication-bypass flaw with a CVSS score of 9.2.",
+          "why_it_matters": "Active exploitation of security appliances can provide attackers with access to protected information.",
+          "recommended_attention": "Check Trellix HX systems for affected versions and prioritize vendor guidance and remediation."
+        },
+        {
+          "heading": "MongoDB Ops Manager flaw allows admin password resets",
+          "what_happened": "MongoDB warned that a critical Ops Manager vulnerability can let an unauthenticated attacker reset the password of the Global Owner account and gain full administrative privileges.",
+          "why_it_matters": "The flaw can enable complete control of the management console where self-registration is allowed by default.",
+          "recommended_attention": "Patch affected Ops Manager installations and review self-registration and privileged-account activity."
+        },
+        {
+          "heading": "ServiceNow warns of an exploited AI Platform zero-day",
+          "what_happened": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
+          "why_it_matters": "A zero-day under active exploitation creates immediate risk for organizations using the affected platform.",
+          "recommended_attention": "Apply ServiceNow’s patch or mitigation guidance and investigate potentially exposed systems."
+        },
+        {
+          "heading": "W3C resets passwords after a breach",
+          "what_happened": "The World Wide Web Consortium disclosed that an attacker entered through its public HTML validator, moved through internal systems for 32 hours, and copied hashed account passwords along with other information.",
+          "why_it_matters": "The breach affected account credentials and internal data at a major web standards organization.",
+          "recommended_attention": "Reset affected credentials, review related accounts, and investigate systems connected to the HTML validator."
+        },
+        {
+          "heading": "Sompo warns that 27.57 million records may be exposed",
+          "what_happened": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier in the month may have exposed up to 27.57 million customer data records.",
+          "why_it_matters": "The potential scale makes this a significant customer-data exposure involving a major insurance company.",
+          "recommended_attention": "Monitor further disclosures and assess customer-notification, identity-protection, and incident-response needs."
+        },
+        {
+          "heading": "Hackers breach Dicker Data cloud-partner environments",
+          "what_happened": "Dicker Data confirmed that hackers breached its Microsoft Cloud Solution Provider management environments and accessed several tenancies.",
+          "why_it_matters": "Access to cloud-partner management environments can affect multiple customer tenancies.",
+          "recommended_attention": "Review affected tenants, cloud credentials, access tokens, and administrative activity."
+        },
+        {
+          "heading": "Vercel removes 9,100 malicious AI skills",
+          "what_happened": "Vercel removed thousands of malicious AI agent skills from skills.sh rankings after threat actors used them to deliver Windows malware targeting browser data, cryptocurrency wallets, and gaming sessions.",
+          "why_it_matters": "The campaign shows how AI-agent skill ecosystems can be used to distribute credential- and data-stealing malware.",
+          "recommended_attention": "Audit installed AI skills, remove untrusted components, and monitor endpoints for the described theft activity."
+        },
+        {
+          "heading": "PyMilvus release pipeline abused to steal developer credentials",
+          "what_happened": "Researchers reported a software supply-chain attack in which version 3.0.6 of the PyMilvus Python package shipped with a credential stealer through the project’s release pipeline.",
+          "why_it_matters": "Compromised developer packages can expose cloud and AI credentials across downstream environments.",
+          "recommended_attention": "Check for the affected package version, rotate potentially exposed credentials, and review package provenance."
+        },
+        {
+          "heading": "WA Sync malware targets WhatsApp Web sessions",
+          "what_happened": "Researchers described a large account-theft operation targeting small and medium businesses in the Asia-Pacific region, using malware to steal WhatsApp Web sessions, browser cookies, saved passwords, and further account access.",
+          "why_it_matters": "Compromised messaging accounts can be used for impersonation, fraudulent invoices, and additional credential theft.",
+          "recommended_attention": "Inspect endpoints for the malware, protect browser-stored credentials, and verify unusual WhatsApp activity."
+        },
+        {
+          "heading": "DNSSEC validation flaw enables forged authenticated answers",
+          "what_happened": "A flaw in DNSSEC validation allowed BIND, Knot Resolver, and PowerDNS Recursor to return forged addresses for nonexistent names and mark those answers as authenticated.",
+          "why_it_matters": "Forged authenticated DNS answers can direct users or systems to incorrect destinations while appearing trustworthy.",
+          "recommended_attention": "Identify affected resolver versions and apply available fixes or mitigations."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "published_at": "2026-12-23T12:00:00+00:00",
+        "source": "CISA",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "category": "Vulnerability and exploitation",
+        "summary": "CISA added four vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation.",
+        "why_it_matters": "CISA says these vulnerabilities are frequent attack vectors and pose significant risks to the federal enterprise, requiring rapid remediation by covered federal agencies."
+      },
+      {
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "published_at": "2026-12-24T10:50:25+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "category": "Vulnerability and exploitation",
+        "summary": "Microsoft warned of an unpatched flaw in the Server Message Block network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+        "why_it_matters": "The flaw can compromise files accessible to a signed-in user and affects a widely used Windows file-sharing protocol."
+      },
+      {
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "published_at": "2026-12-24T09:24:16+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "category": "Vulnerability and exploitation",
+        "summary": "European cybersecurity agencies warned that three critical Trellix HX appliance vulnerabilities are under active exploitation, including an authentication-bypass vulnerability with a CVSS score of 9.2.",
+        "why_it_matters": "Active exploitation of network security appliances can expose protected information and increase the risk to organizations relying on those devices."
+      },
+      {
+        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+        "published_at": "2026-12-23T16:09:00+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+        "category": "Vulnerability and exploitation",
+        "summary": "A critical MongoDB Ops Manager flaw lets an attacker without a login set the password of another local user, including the Global Owner, when self-registration is enabled.",
+        "why_it_matters": "An attacker could gain the management console’s highest privileges and potentially control the affected installation."
+      },
+      {
+        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "published_at": "2026-12-23T09:34:17+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "category": "Vulnerability and exploitation",
+        "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild.",
+        "why_it_matters": "The combination of zero-day status and active exploitation creates an immediate risk for affected ServiceNow customers."
+      },
+      {
+        "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+        "published_at": "2026-12-22T17:42:41+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "category": "Data breach",
+        "summary": "The World Wide Web Consortium said an attacker entered through its public HTML validator, moved through internal systems for 32 hours, copied hashed account passwords, and read additional internal information.",
+        "why_it_matters": "The breach exposed account credentials and internal data, prompting the organization to reset every account password."
+      },
+      {
+        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+        "published_at": "2026-12-22T22:32:06+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+        "category": "Data breach",
+        "summary": "Sompo Japan Insurance said a cybersecurity incident may have exposed up to 27.57 million customer data records.",
+        "why_it_matters": "The potential exposure is exceptionally large and could affect a substantial number of insurance customers."
+      },
+      {
+        "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+        "published_at": "2026-12-22T21:25:12+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+        "category": "Cloud security",
+        "summary": "Dicker Data confirmed that hackers breached its Microsoft Cloud Solution Provider management environments and accessed several tenancies.",
+        "why_it_matters": "A breach of cloud-partner management environments can create risk across multiple customer tenancies."
+      },
+      {
+        "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+        "published_at": "2026-12-22T16:32:08+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+        "category": "AI security",
+        "summary": "Threat actors placed thousands of malicious AI agent skills near the top of Vercel’s skills.sh rankings to deliver Windows malware that steals browser data, cryptocurrency wallets, and gaming sessions.",
+        "why_it_matters": "The campaign demonstrates a large-scale abuse of AI-agent skill distribution to spread credential- and data-stealing malware."
+      },
+      {
+        "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+        "published_at": "2026-12-22T14:53:38+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+        "category": "Supply-chain security",
+        "summary": "Researchers reported that version 3.0.6 of the PyMilvus Python package shipped with a credential stealer through the project’s own release pipeline.",
+        "why_it_matters": "A compromised software package can spread credential theft into developer, cloud, and AI environments that consume it."
+      },
+      {
+        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+        "published_at": "2026-12-23T16:50:51+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+        "category": "Malware and account theft",
+        "summary": "Researchers described an account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly Southeast Asia, with malware that steals WhatsApp Web sessions, browser cookies, and saved passwords.",
+        "why_it_matters": "Compromised WhatsApp accounts can be used to take over business communications, send fake invoices, and steal additional accounts."
+      },
+      {
+        "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+        "published_at": "2026-12-23T12:56:04+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+        "category": "Infrastructure security",
+        "summary": "A DNSSEC validation flaw allowed BIND, Knot Resolver, and PowerDNS Recursor to return forged addresses for nonexistent names and mark the answers as authenticated.",
+        "why_it_matters": "Attackers could make vulnerable resolvers provide forged DNS results that appear authenticated, potentially redirecting users or systems to incorrect destinations."
+      }
+    ],
+    "generated_at": "2026-12-24T13:00:03.350678+00:00",
+    "window_start": "2026-12-22T13:00:03.350678+00:00",
+    "window_end": "2026-12-24T13:00:03.350678+00:00"
+  },
+  "tts": {
+    "text": "Here is your cybersecurity briefing. CISA, the Cybersecurity and Infrastructure Security Agency, added four actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog. Microsoft also warned about an unpatched SMB, or Server Message Block, flaw that could let attackers read, change, or delete shared files without valid credentials. Three critical Trellix HX appliance flaws are under active exploitation, while ServiceNow reported attacks against a critical AI Platform zero-day. MongoDB warned that an unauthenticated attacker could reset an Ops Manager administrator password. Several major breaches also stand out: W3C reset every account password after an intrusion, and Sompo warned that up to 27.57 million customer records may be exposed. In the software supply chain, PyMilvus version 3.0.6 carried a credential stealer, and Vercel removed 9,100 malicious AI skills targeting Windows data. Finally, researchers reported malware stealing WhatsApp sessions and a DNSSEC flaw that could make forged answers appear authenticated. Organizations should prioritize active-exploitation fixes, rotate exposed credentials, and review cloud, package, and AI-tool access."
+  }
+}
