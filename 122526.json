@@ -1,0 +1,183 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing — December 25, 2026",
+    "overview": {
+      "executive_summary": "Today’s most consequential developments include large-scale customer data breaches, actively exploited vulnerabilities, supply-chain compromises, and attacks involving artificial intelligence infrastructure and tools.",
+      "sections": [
+        {
+          "heading": "Singapore healthcare breach",
+          "what_happened": "Singapore’s NHG Health disclosed a breach affecting approximately 1.1 million people; the health minister said threat actors may have used AI tools.",
+          "why_it_matters": "The incident affects a large healthcare population and raises concerns about AI-assisted attacks against sensitive data.",
+          "recommended_attention": "Healthcare organizations should review breach response plans and monitor for related account or data abuse."
+        },
+        {
+          "heading": "KFC Japan breach",
+          "what_happened": "KFC Japan said hackers breached a third-party cloud-based data analytics service, potentially exposing information belonging to up to 17.45 million customers.",
+          "why_it_matters": "The potential scale is substantial and highlights the risk posed by third-party services holding customer information.",
+          "recommended_attention": "Organizations should reassess third-party access, cloud data exposure, and customer notification procedures."
+        },
+        {
+          "heading": "PaperCut zero-day exploitation",
+          "what_happened": "PaperCut warned that threat actors are actively exploiting multiple unpatched zero-day vulnerabilities in internet-facing NG/MF print management servers through AI-generated, multi-step attacks.",
+          "why_it_matters": "Internet-facing systems are being targeted with multiple unpatched flaws, creating an immediate risk for exposed organizations.",
+          "recommended_attention": "PaperCut NG/MF administrators should apply available guidance and reduce exposure of internet-facing servers."
+        },
+        {
+          "heading": "Unpatched Windows SMB flaw",
+          "what_happened": "Microsoft warned that an unpatched Server Message Block flaw can allow an attacker to forge signed session traffic and read, change, or delete files without an account on the server.",
+          "why_it_matters": "SMB is widely used for file sharing, and the described impact includes unauthorized modification or deletion of accessible files.",
+          "recommended_attention": "Windows administrators should review Microsoft’s mitigations and limit exposure while awaiting a fix."
+        },
+        {
+          "heading": "MongoDB Ops Manager password reset flaw",
+          "what_happened": "MongoDB disclosed a critical flaw that lets unauthenticated attackers reset passwords for local accounts, including the Global Owner, when self-registration is enabled.",
+          "why_it_matters": "An attacker could gain the management console’s highest privileges without logging in first.",
+          "recommended_attention": "Ops Manager administrators should review self-registration settings and apply MongoDB’s remediation guidance."
+        },
+        {
+          "heading": "Payment-page card skimming campaign",
+          "what_happened": "Hackers placed card-skimming loaders on more than 300 payment pages in eight countries, including portals for parking fines, utilities, tax, and Social Security.",
+          "why_it_matters": "The campaign targets payment pages used for essential services and can expose payment-card data at scale.",
+          "recommended_attention": "Organizations should inspect third-party scripts and payment flows for unauthorized code."
+        },
+        {
+          "heading": "Trellix HX exploitation",
+          "what_happened": "European cybersecurity agencies warned that attackers are actively exploiting three critical vulnerabilities in Trellix HX appliances, including a CVSS 10.0 command-execution flaw.",
+          "why_it_matters": "Active exploitation of security appliances can give attackers a path into highly privileged defensive infrastructure.",
+          "recommended_attention": "Trellix HX operators should prioritize vendor guidance, patching, and exposure review."
+        },
+        {
+          "heading": "Linux Anacron backdoor",
+          "what_happened": "Google researchers disclosed a backdoor inserted into Debian’s Anacron package, capable of running a preselected payload with root privileges and affecting versions 2.3-46 through 2.3-53.",
+          "why_it_matters": "A compromised package with root-level execution capability presents a serious software supply-chain risk for affected Linux systems.",
+          "recommended_attention": "Administrators should identify affected Anacron versions and review package integrity and system activity."
+        },
+        {
+          "heading": "Hugging Face repositories target AI infrastructure",
+          "what_happened": "Researchers identified more than 40 Hugging Face repositories used to test attacks against AI model infrastructure, including malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes.",
+          "why_it_matters": "The activity focuses on weaknesses in the infrastructure used to develop and run AI models.",
+          "recommended_attention": "AI teams should scrutinize model repositories and validate files before importing them into infrastructure."
+        },
+        {
+          "heading": "Lazarus BLINDINGCAN backdoor update",
+          "what_happened": "Researchers identified a rewritten generation of the BLINDINGCAN backdoor used by the North Korea-linked Lazarus Group against a machine in Japan in November 2026; it includes tools to decrypt Chrome and Edge passwords.",
+          "why_it_matters": "The malware combines a rewritten backdoor with browser credential access, increasing the potential impact of a successful compromise.",
+          "recommended_attention": "Organizations should monitor for the described backdoor activity and protect browser-stored credentials."
+        },
+        {
+          "heading": "W3C systems breach",
+          "what_happened": "The World Wide Web Consortium disclosed a breach exposing account credentials, internal databases, emails, confidential documents, and source code, and reset all account passwords.",
+          "why_it_matters": "The breadth of exposed information includes credentials and source code, creating risks across accounts and internal systems.",
+          "recommended_attention": "W3C account holders should follow password-reset instructions and review related account activity."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "published_at": "2026-12-24T20:35:45+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "category": "Data breach",
+        "summary": "Singapore’s NHG Health disclosed a data breach affecting approximately 1.1 million people. The health minister indicated that threat actors may have used AI tools in the attack.",
+        "why_it_matters": "The breach affects a large healthcare population and highlights the potential use of AI tools in attacks against sensitive information."
+      },
+      {
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "published_at": "2026-12-24T14:00:43+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "category": "Data breach",
+        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, potentially exposing personal information belonging to up to 17.45 million customers.",
+        "why_it_matters": "The potential scale is substantial and demonstrates how third-party cloud services can expand customer-data exposure."
+      },
+      {
+        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+        "published_at": "2026-12-24T16:02:30+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "category": "Active exploitation",
+        "summary": "PaperCut warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing NG/MF print management software through AI-generated, multi-step attacks.",
+        "why_it_matters": "Exposed PaperCut servers face active exploitation of multiple unpatched flaws, creating an immediate defensive priority."
+      },
+      {
+        "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+        "published_at": "2026-12-24T06:32:03+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "category": "Vulnerability",
+        "summary": "Microsoft warned of an unpatched flaw in Server Message Block, or SMB, signing. An attacker intercepting an AES-GMAC-signed session could forge traffic and read, change, or delete files accessible to the signed-in user without an account on the server.",
+        "why_it_matters": "The flaw could undermine protections for widely used network file-sharing traffic and permit unauthorized file access or changes."
+      },
+      {
+        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+        "published_at": "2026-12-23T16:09:00+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+        "category": "Vulnerability",
+        "summary": "A critical MongoDB Ops Manager flaw allows an attacker without a login to set the password of another local user, including the Global Owner, when self-registration is enabled.",
+        "why_it_matters": "The issue can provide access to the management console’s most privileged account without prior authentication."
+      },
+      {
+        "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+        "published_at": "2026-12-24T14:09:37+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+        "category": "Web skimming",
+        "summary": "A card-stealing operation has affected more than 300 payment pages in eight countries, including portals associated with parking fines, utilities, tax, and Social Security.",
+        "why_it_matters": "The campaign targets payment pages for essential services and can expose card data across a broad set of organizations."
+      },
+      {
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "published_at": "2026-12-24T09:24:16+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "category": "Active exploitation",
+        "summary": "European cybersecurity agencies warned that attackers are actively exploiting three critical vulnerabilities affecting Trellix HX appliances, including a CVSS 10.0 command-execution flaw.",
+        "why_it_matters": "Active attacks against security appliances can threaten highly privileged systems used for organizational defense."
+      },
+      {
+        "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+        "published_at": "2026-12-25T05:46:28+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "category": "Supply-chain compromise",
+        "summary": "Google researchers disclosed a backdoor inserted into Debian’s Anacron package that can run a preselected payload with root privileges. The modification affects versions 2.3-46 through 2.3-53.",
+        "why_it_matters": "A backdoor in a package distributed with Ubuntu and Debian creates a serious software supply-chain risk and can enable root-level execution."
+      },
+      {
+        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+        "published_at": "2026-12-24T09:24:19+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "category": "AI infrastructure security",
+        "summary": "Researchers identified more than 40 Hugging Face repositories used to test attacks on AI model infrastructure, including malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes.",
+        "why_it_matters": "The campaign focuses on the infrastructure supporting AI models and demonstrates risks from untrusted repositories and model files."
+      },
+      {
+        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+        "published_at": "2026-12-25T10:01:01+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+        "category": "Malware",
+        "summary": "Researchers identified a rewritten generation of the BLINDINGCAN backdoor used by the North Korea-linked Lazarus Group against a machine in Japan in November 2026. The updated malware includes tools to decrypt Chrome and Edge passwords.",
+        "why_it_matters": "The combination of a rewritten backdoor and browser credential access increases the potential impact of a successful compromise."
+      },
+      {
+        "title": "W3C resets all account passwords after hackers breach its systems",
+        "published_at": "2026-12-23T18:33:14+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+        "category": "Organizational breach",
+        "summary": "The World Wide Web Consortium disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. It reset all account passwords.",
+        "why_it_matters": "The exposed material spans credentials, internal data, communications, and source code, making the incident broad in scope."
+      }
+    ],
+    "generated_at": "2026-12-25T13:00:04.551048+00:00",
+    "window_start": "2026-12-23T13:00:04.551048+00:00",
+    "window_end": "2026-12-25T13:00:04.551048+00:00"
+  },
+  "tts": {
+    "text": "Here’s today’s cybersecurity briefing. Singapore’s NHG Health disclosed a breach affecting about 1.1 million people, with officials saying attackers may have used artificial intelligence tools. KFC Japan warned that a third-party analytics breach could affect up to 17.45 million customers. PaperCut reported active exploitation of multiple unpatched zero-day flaws in internet-facing print servers, including artificial-intelligence-generated, multi-step attacks. Microsoft also warned about an unpatched Server Message Block, or SMB, flaw that could let attackers read, change, or delete files without an account on the server. MongoDB disclosed a critical Ops Manager flaw allowing unauthenticated password resets for highly privileged accounts. Elsewhere, card skimmers hit more than 300 payment pages, Trellix HX appliances faced active exploitation, and Google found a backdoor in Debian’s Anacron package with root privileges. Researchers also flagged more than 40 repositories testing attacks on artificial intelligence infrastructure. Finally, the World Wide Web Consortium reset all passwords after a broad systems breach."
+  }
+}
