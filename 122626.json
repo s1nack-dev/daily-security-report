@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "title": "Cybersecurity News Briefing",
+    "overview": {
+      "executive_summary": "The leading developments include a Linux backdoor affecting Debian, Ubuntu, and Kali Linux; active exploitation of PaperCut flaws; major healthcare, retail, and payment-data breaches; and large-scale cybercrime enforcement. Supply-chain and software vulnerabilities also remain prominent, including an altered Eclipse Temurin download listing and a critical Adminer flaw.",
+      "sections": [
+        {
+          "heading": "Linux Anacron backdoor",
+          "what_happened": "Google researchers found a backdoor planted in Debian Anacron packages, affecting versions shipped with Debian, Ubuntu, and Kali Linux.",
+          "why_it_matters": "Threat actors with limited access could potentially elevate privileges to root.",
+          "recommended_attention": "Review affected Anacron versions and investigate systems that may have used them."
+        },
+        {
+          "heading": "Singapore healthcare breach",
+          "what_happened": "NHG Health disclosed a breach affecting approximately 1.1 million people.",
+          "why_it_matters": "The incident involves a large volume of healthcare data, and the health minister said attackers may have used AI tools.",
+          "recommended_attention": "Assess exposure and monitor for follow-on misuse of affected information."
+        },
+        {
+          "heading": "KFC Japan breach",
+          "what_happened": "KFC Japan said hackers breached a third-party cloud-based data analytics service used by the company.",
+          "why_it_matters": "Personal information belonging to KFC app users may have been exposed, potentially affecting up to 17.45 million customers.",
+          "recommended_attention": "Review third-party service access and notify potentially affected users as appropriate."
+        },
+        {
+          "heading": "PaperCut active exploitation",
+          "what_happened": "PaperCut warned that threat actors are actively exploiting multiple unpatched zero-day vulnerabilities in internet-facing NG and MF print-management servers through AI-generated, multi-step attacks.",
+          "why_it_matters": "Internet-facing servers are being targeted through complex attack chains.",
+          "recommended_attention": "Prioritize patching, exposure reduction, and investigation of affected PaperCut servers."
+        },
+        {
+          "heading": "Nexi payment-data breach",
+          "what_happened": "Italian payments group Nexi disclosed unauthorized access that allowed attackers to harvest payment transaction data from a limited number of customers, including card details and some CVVs.",
+          "why_it_matters": "The exposed information could affect payment security for impacted transactions.",
+          "recommended_attention": "Identify affected transactions and apply appropriate payment-card monitoring and response measures."
+        },
+        {
+          "heading": "Supré card skimming",
+          "what_happened": "More than 32,000 Supré customers may have had credit-card information stolen after a skimmer was present on the retailer’s checkout page from November 10 through December 24, 2026.",
+          "why_it_matters": "The incident shows the direct payment risk created by compromised online checkout pages.",
+          "recommended_attention": "Review checkout-page integrity and advise affected customers on payment-card precautions."
+        },
+        {
+          "heading": "INTERPOL cyber-fraud operation",
+          "what_happened": "Operation HAECHI-VII identified 5,760 suspects and seized about $142 million in assets during a five-month effort targeting cyber-enabled financial fraud.",
+          "why_it_matters": "The operation reflects the scale of international action against voice phishing, romance fraud, and other cyber-enabled financial crimes.",
+          "recommended_attention": "Track relevant fraud indicators and reinforce controls against financial scams."
+        },
+        {
+          "heading": "University firewall abused in WordPress campaign",
+          "what_happened": "A threat actor used an Indonesian university network firewall as attack infrastructure to scan more than 351,000 WordPress sites.",
+          "why_it_matters": "The campaign demonstrates how compromised or abused infrastructure can support large-scale targeting of websites.",
+          "recommended_attention": "Check WordPress exposure and investigate suspicious scanning or firewall activity."
+        },
+        {
+          "heading": "Coinbase deposit-processing bug",
+          "what_happened": "Attackers exploited a bug in Coinbase’s deposit processing to steal a small amount of the exchange’s corporate cash.",
+          "why_it_matters": "The bug was exploited for financial loss, although Coinbase said customer funds and its systems or accounts were not affected.",
+          "recommended_attention": "Confirm that related processing paths are patched and review controls for similar logic flaws."
+        },
+        {
+          "heading": "Adminer critical remote-code-execution flaw",
+          "what_happened": "Adminer released version 6.3.4 to fix a critical pre-authentication flaw that could let an unauthenticated visitor run code through the login page; the official Docker image still ships the vulnerable version.",
+          "why_it_matters": "The flaw is rated 9.8 out of 10 and can affect exposed database-management installations.",
+          "recommended_attention": "Update Adminer and verify that deployed Docker images no longer contain the vulnerable version."
+        },
+        {
+          "heading": "Lazarus BLINDINGCAN update",
+          "what_happened": "Researchers identified a rewritten BLINDINGCAN backdoor used by the North Korea-linked Lazarus Group against a machine in Japan in November 2026. The malware can decrypt Chrome and Edge passwords.",
+          "why_it_matters": "The rewritten tool retains earlier functionality while adding updated encryption and password-theft capability.",
+          "recommended_attention": "Look for related backdoor activity and protect browser-stored credentials."
+        },
+        {
+          "heading": "Eclipse Adoptium signing-key incident",
+          "what_happened": "A leaked Eclipse Adoptium key was used to sign an altered Temurin 17 marketplace listing that pointed a Linux download URL to an outside web host for just over four minutes.",
+          "why_it_matters": "The altered listing carried signatures that verified against the project’s marketplace signing key, creating a software-distribution trust risk.",
+          "recommended_attention": "Validate download sources and review trust in affected signing and marketplace infrastructure."
+        }
+      ]
+    },
+    "stories": [
+      {
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "published_at": "2026-12-25T15:21:32+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "category": "Linux security",
+        "summary": "Google security researchers discovered a backdoor planted a year ago in Debian’s Anacron packages that could let threat actors with limited access to a Linux system elevate privileges to root.",
+        "why_it_matters": "The affected package is used across Debian, Ubuntu, and Kali Linux, and the backdoor could enable root-level access."
+      },
+      {
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "published_at": "2026-12-24T20:35:45+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "category": "Data breach",
+        "summary": "Singapore’s NHG Health disclosed a data breach affecting approximately 1.1 million people. The country’s health minister indicated that threat actors may have used AI tools in the attack.",
+        "why_it_matters": "The breach affects a large healthcare population and involves potentially sensitive information."
+      },
+      {
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "published_at": "2026-12-24T14:00:43+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "category": "Data breach",
+        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
+        "why_it_matters": "The potential scale reaches up to 17.45 million customers and highlights third-party service exposure."
+      },
+      {
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "published_at": "2026-12-24T13:02:50+00:00",
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "category": "Active exploitation",
+        "summary": "PaperCut warned that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.",
+        "why_it_matters": "Internet-facing print-management systems are being targeted with multi-step attacks involving zero-day vulnerabilities."
+      },
+      {
+        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+        "published_at": "2026-12-26T08:47:44+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "category": "Payment security",
+        "summary": "Italian payments group Nexi disclosed unauthorized access that allowed attackers to harvest sensitive payment transaction data from a limited number of customers, including card details and, in a small number of cases, CVVs.",
+        "why_it_matters": "Payment-card data from about 42,000 transactions was exposed, increasing risk for affected customers and transactions."
+      },
+      {
+        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+        "published_at": "2026-12-26T06:46:11+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "category": "Web skimming",
+        "summary": "More than 32,000 Supré customers may have had their credit-card information stolen after a skimmer was present on the retailer’s checkout page from November 10 until December 24, 2026.",
+        "why_it_matters": "The attack directly targeted online payment data over an extended period."
+      },
+      {
+        "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+        "published_at": "2026-12-25T22:10:54+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+        "category": "Cybercrime enforcement",
+        "summary": "Operation HAECHI-VII identified 5,760 suspects and seized about $142 million in assets during a five-month effort targeting cyber-enabled financial fraud.",
+        "why_it_matters": "The operation demonstrates the scale of coordinated international enforcement against cyber-enabled financial crime."
+      },
+      {
+        "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+        "published_at": "2026-12-25T18:28:52+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+        "category": "Web attacks",
+        "summary": "A threat actor used a firewall belonging to an Indonesian university’s network as attack infrastructure to target WordPress websites, scanning more than 351,000 sites.",
+        "why_it_matters": "The campaign illustrates the scale of abuse possible when network infrastructure is used to conceal or support attacks."
+      },
+      {
+        "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+        "published_at": "2026-12-25T17:19:21+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+        "category": "Cryptocurrency security",
+        "summary": "Attackers exploited a bug in Coinbase’s deposit processing to steal a small amount of the exchange’s corporate cash. Coinbase said the bug was patched, with no access to its systems or accounts and no effect on customer funds.",
+        "why_it_matters": "A processing flaw resulted in direct financial loss, even though customer funds were not affected."
+      },
+      {
+        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+        "published_at": "2026-12-25T15:53:47+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "category": "Vulnerability",
+        "summary": "Adminer released version 6.3.4 to close a critical flaw that allowed an unauthenticated visitor to run code on the web server through the login page. The official Docker image still ships the vulnerable version.",
+        "why_it_matters": "The flaw is rated 9.8 out of 10 and poses a serious risk to exposed database-management tools."
+      },
+      {
+        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+        "published_at": "2026-12-25T10:01:01+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+        "category": "Malware",
+        "summary": "Researchers identified a rewritten BLINDINGCAN backdoor used by the North Korea-linked Lazarus Group against a machine in Japan in November 2026. The tool includes capabilities to decrypt Chrome and Edge passwords.",
+        "why_it_matters": "The updated backdoor combines rewritten code with credential-theft capability."
+      },
+      {
+        "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+        "published_at": "2026-12-25T06:09:38+00:00",
+        "source": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+        "category": "Software supply chain",
+        "summary": "A leaked Eclipse Adoptium key was used to sign an altered marketplace listing for a Linux build of Eclipse Temurin 17, pointing its download link to an outside web host for just over four minutes.",
+        "why_it_matters": "The altered listing carried signatures that verified against the project’s marketplace signing key, creating a serious software-distribution trust concern."
+      }
+    ],
+    "generated_at": "2026-12-26T13:00:03.248360+00:00",
+    "window_start": "2026-12-24T13:00:03.248360+00:00",
+    "window_end": "2026-12-26T13:00:03.248360+00:00"
+  },
+  "tts": {
+    "text": "Here’s your cybersecurity briefing. Google researchers found a year-old backdoor in Anacron packages affecting Debian, Ubuntu, and Kali Linux. The flaw could let attackers with limited access become root, meaning the highest level of control on a Linux system. PaperCut is warning of active exploitation against internet-facing print servers, with attackers using artificial intelligence, or AI, in complex attack chains. Two major breaches stand out: Singapore’s NHG Health reported exposure affecting about 1.1 million people, while KFC Japan warned that up to 17.45 million customers could be affected through a third-party analytics service. Payment data is also at risk: Nexi reported unauthorized access involving about 42,000 transactions, and a skimmer may have stolen Supré customer card data. Separately, an international operation identified 5,760 cyber-fraud suspects and seized about 142 million dollars. Other urgent items include a critical Adminer flaw, a rewritten Lazarus backdoor that can decrypt browser passwords, and a leaked Eclipse Adoptium signing key used on an altered Temurin download listing."
+  }
+}
